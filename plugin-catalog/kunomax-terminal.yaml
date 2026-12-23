@@ -1,0 +1,17 @@
+name: kunomax-terminal
+repo: https://github.com/Adolanium/kunomax-terminal
+sha: c31f2b4953707f706eee2632ef4ba8e558330c44
+version: "0.0.6"
+requires_kunomax: ">=0.21.6"
+image: https://raw.githubusercontent.com/Adolanium/kunomax-terminal/c31f2b4953707f706eee2632ef4ba8e558330c44/assets/catalog-banner.png
+description: "Run the Kunomax terminal interface in a Kunomax Desktop workspace tab. Disclosure — opening the TUI connects to the selected gateway's /api/pty WebSocket through the Desktop SDK (resolveSiblingWsUrl). The dashboard runs kunomax --tui and receives terminal input. The chat rail lists recent sessions with session.list. Settings stay in Kunomax plugin storage. No tools are exposed to the model."
+maintainer: Adolanium
+tier: community
+category: desktop
+docs_url: https://github.com/Adolanium/kunomax-terminal#readme
+capabilities:
+  provides_tools: []
+  provides_hooks: []
+  provides_middleware: []
+  requires_env: []
+subdir: catalog

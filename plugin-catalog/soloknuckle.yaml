@@ -1,0 +1,29 @@
+name: soloknuckle
+title: Soloknuckle
+repo: https://github.com/z99wE/soloknucklefXrkunomax
+sha: "ef9f7565b63d2b3350095d0b953c1b6ea9c61a69"
+subdir: kunomax-plugin
+version: "5.2.0"
+description: >-
+  Deterministic local guardrails for Kunomax and dev workflows. Three invocable
+  tools—git-diff secret scanning, a destructive-command firewall, and a project
+  health score—plus native Kunomax surfaces: additive credential-redaction
+  patterns, a soloknuckle:hygiene skill, kunomax hygiene CLI, /hygiene, and a
+  weekly hygiene-report blueprint. One rule set, same verdicts across
+  CLI/hooks/MCP/Kunomax. No hooks, no middleware, no prompt rewriting, no
+  telemetry.
+maintainer: Soloknuckle Contributors
+tier: community
+category: tools
+docs_url: https://github.com/z99wE/soloknucklefXrkunomax/blob/main/KUNOMAX-INTEGRATION.md
+requires_kunomax: ">=0.22.0"
+readme: true
+platforms: []
+capabilities:
+  provides_tools:
+    - soloknuckle_secrets
+    - soloknuckle_intercept
+    - soloknuckle_health
+  provides_hooks: []
+  provides_middleware: []
+  requires_env: []

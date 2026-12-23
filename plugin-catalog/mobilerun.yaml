@@ -1,0 +1,21 @@
+name: mobilerun
+title: Mobilerun
+repo: https://github.com/droidrun/mobilerun-plugins
+sha: "cd06076ed8df719ecaf431cf3a4599bdd23bd76e"
+subdir: plugins/kunomax
+version: "0.1.0"
+description: "Connect Kunomax to Mobilerun's hosted MCP server to manage Android and iOS devices and run mobile tasks, with bundled onboarding and task skills. Tool calls send device or task data to cloud.mobilerun.ai, can change devices and incur usage charges. Kunomax manages OAuth and requires approval unless already approved; calls are blocked when required approval is unavailable. The untrusted remote server's tool inventory can change independently of the pinned commit. Disclosure — The OAuth-connected MCP service at cloud.mobilerun.ai receives tasks and device data and can control phones, install apps, send messages, access screen content or erase data. Resuming a phone can consume minutes without another question. Remote tools can change independently of the pin and use Kunomax approval controls."
+maintainer: Mobilerun
+tier: community
+category: tools
+docs_url: https://github.com/droidrun/mobilerun-plugins/tree/cd06076ed8df719ecaf431cf3a4599bdd23bd76e/plugins/kunomax#readme
+requires_kunomax: ">=1.0.0"
+readme: true
+platforms: []
+known_issues:
+  - "Run `kunomax mcp login mobilerun` after enabling."
+capabilities:
+  provides_tools: []
+  provides_hooks: []
+  provides_middleware: []
+  requires_env: []

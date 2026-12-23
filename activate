@@ -1,0 +1,181 @@
+#!/usr/bin/env bash
+# ============================================================================
+# venv-style activation of the Kunomax dev environment for an interactive shell.
+#
+#   source ./activate       (bash / zsh, repo root)
+#   source ./activate.fish  (fish)
+#   .\activate.ps1          (PowerShell)
+#
+# Applies the composed pm env (PATH + tool vars) to the CURRENT shell, with
+# save/restore: `deactivate` undoes exactly what activation changed.
+#
+# `kunomax` becomes a shell function for this checkout. It runs only while the
+# shell is inside this worktree and refuses outside it, so a sibling worktree
+# keeps its own command. A prompt prefix names the worktree.
+#
+# Scripts and other processes do not source this: they run under
+# `scripts/run-in-kunomax-env`. Both build on scripts/_activation.sh.
+#
+# Sync through setup before selecting the environment. PM owns freshness;
+# activation does not maintain a second dependency stamp. It trusts the
+# recorded tool digest instead of re-hashing every entry. `kunomax pm
+# install` and `kunomax update` keep that check.
+# ============================================================================
+_KUNOMAX_REPO="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+# Options: `--test-extras a,b` selects the test environment's runtime extras
+# (default: [all]); `--` ends options.
+# A bare `source ./activate` inherits the caller's positional parameters.
+# Ignore unrelated words so scripts with their own arguments can source it.
+_kunomax_test_env="--test-environment"
+_kunomax_expect_extras=""
+for _kunomax_arg in "$@"; do
+    if [ -n "$_kunomax_expect_extras" ]; then
+        _kunomax_test_env="--test-environment=$_kunomax_arg"
+        _kunomax_expect_extras=""
+        continue
+    fi
+    case "$_kunomax_arg" in
+        --) break ;;
+        --test-extras) _kunomax_expect_extras=1 ;;
+        --test-extras=*) _kunomax_test_env="--test-environment=${_kunomax_arg#--test-extras=}" ;;
+        *) : ;;
+    esac
+done
+if [ -n "$_kunomax_expect_extras" ]; then
+    printf '%s\n' 'activate: --test-extras needs a comma-separated list' >&2
+    unset _kunomax_arg _kunomax_test_env _kunomax_expect_extras
+    return 2 2>/dev/null || exit 2
+fi
+unset _kunomax_arg _kunomax_expect_extras
+
+# shellcheck source=scripts/_activation.sh
+. "$_KUNOMAX_REPO/scripts/_activation.sh"
+
+if ! kunomax_sync "$_KUNOMAX_REPO" "$_kunomax_test_env"; then
+    printf '%s\n' 'activate: setup failed; shell environment unchanged' >&2
+    unset _kunomax_test_env
+    return 1 2>/dev/null || exit 1
+fi
+unset _kunomax_test_env
+
+# Guard against double-sourcing: venv activate precedent (re-activating is a
+# no-op re-save; we keep it idempotent by deactivating first). Key on the
+# function, not the sentinel: child shells inherit __KUNOMAX_ACTIVATED from an
+# activated parent but never the function, and there is nothing to undo there.
+if [ "$(type -t deactivate 2>/dev/null)" = "function" ]; then
+    deactivate
+fi
+
+_kunomax_script="$(kunomax_compose_env "$_KUNOMAX_REPO" sh)" || {
+    echo "activate: could not compose the environment (see above)" >&2
+    unset _kunomax_script
+    return 1 2>/dev/null || exit 1
+}
+_kunomax_keys="$(printf '%s\n' "$_kunomax_script" | sed -n 's/^export \([A-Za-z_][A-Za-z0-9_]*\)=.*/\1/p' | tr '\n' ' ')"
+
+# --- snapshot what we are about to change (deactivate restores this) ---
+# __KUNOMAX_ACTIVATED is part of the composed env below (it carries the
+# installed-state path this environment was built from), so it is snapshotted
+# and exported with every other key — no separate assignment here.
+__KUNOMAX_SAVED_PATH="$PATH"
+for _kunomax_k in $_kunomax_keys; do
+    eval "__KUNOMAX_SAVED_$_kunomax_k=\"\${$_kunomax_k+set}\""
+    eval "__KUNOMAX_PRIOR_$_kunomax_k=\${$_kunomax_k-__KUNOMAX_UNSET__}"
+done
+kunomax_apply_env "$_kunomax_script"
+
+# This checkout, not whichever `kunomax` PATH finds. A function beats PATH, an
+# alias, and a hashed command, including the MSIX execution alias.
+__KUNOMAX_WORKTREE="$_KUNOMAX_REPO"
+# The branch names the worktree. A checkout cannot share a branch with another.
+__KUNOMAX_WORKTREE_NAME="$(git -C "$_KUNOMAX_REPO" rev-parse --abbrev-ref HEAD 2>/dev/null || :)"
+if [ -z "$__KUNOMAX_WORKTREE_NAME" ] || [ "$__KUNOMAX_WORKTREE_NAME" = HEAD ]; then
+    __KUNOMAX_WORKTREE_NAME="$(basename "$_KUNOMAX_REPO")"
+fi
+__KUNOMAX_SAVED_PS1="${PS1-__KUNOMAX_UNSET__}"
+__KUNOMAX_SAVED_PROMPT_COMMAND="${PROMPT_COMMAND-__KUNOMAX_UNSET__}"
+
+_kunomax_worktree_here() {
+    _kunomax_top="$(git rev-parse --show-toplevel 2>/dev/null)" || return 1
+    [ "$(cd "$_kunomax_top" && pwd -P)" = "$(cd "$__KUNOMAX_WORKTREE" && pwd -P)" ]
+}
+
+kunomax() {
+    _kunomax_worktree_here || {
+        printf '%s\n' "kunomax: $(pwd) is outside $__KUNOMAX_WORKTREE; refusing (the installed command is hidden while this checkout is active)" >&2
+        return 1
+    }
+    (
+        cd "$__KUNOMAX_WORKTREE" || exit 1
+        if [ -n "${PYTHON-}" ]; then
+            exec "$PYTHON" kunomax "$@"
+        elif [ -x .venv/Scripts/python.exe ]; then
+            exec .venv/Scripts/python.exe kunomax "$@"
+        elif [ -x .venv/bin/python ]; then
+            exec .venv/bin/python kunomax "$@"
+        elif [ -x venv/Scripts/python.exe ]; then
+            exec venv/Scripts/python.exe kunomax "$@"
+        elif [ -x venv/bin/python ]; then
+            exec venv/bin/python kunomax "$@"
+        else
+            exec python kunomax "$@"
+        fi
+    )
+}
+
+_kunomax_prompt() {
+    if [ "$__KUNOMAX_SAVED_PS1" = "__KUNOMAX_UNSET__" ]; then
+        _kunomax_base_ps1=""
+    else
+        _kunomax_base_ps1="$__KUNOMAX_SAVED_PS1"
+    fi
+    if _kunomax_worktree_here; then
+        PS1="($__KUNOMAX_WORKTREE_NAME) $_kunomax_base_ps1"
+    else
+        PS1="$_kunomax_base_ps1"
+    fi
+}
+
+if [ -n "${PROMPT_COMMAND-}" ]; then
+    PROMPT_COMMAND="_kunomax_prompt; ${PROMPT_COMMAND}"
+else
+    PROMPT_COMMAND=_kunomax_prompt
+fi
+_kunomax_prompt
+
+deactivate() {
+    export PATH="$__KUNOMAX_SAVED_PATH"
+    for _kunomax_k in $__KUNOMAX_KEY_LIST; do
+        eval "_kunomax_was=\"\$__KUNOMAX_SAVED_$_kunomax_k\""
+        eval "_kunomax_old=\"\$__KUNOMAX_PRIOR_$_kunomax_k\""
+        if [ "$_kunomax_was" != "set" ]; then
+            unset "$_kunomax_k"
+        else
+            export "$_kunomax_k=$_kunomax_old"
+        fi
+        unset "__KUNOMAX_SAVED_$_kunomax_k" "__KUNOMAX_PRIOR_$_kunomax_k"
+    done
+    if [ "$__KUNOMAX_SAVED_PS1" = "__KUNOMAX_UNSET__" ]; then
+        unset PS1
+    else
+        PS1="$__KUNOMAX_SAVED_PS1"
+    fi
+    if [ "$__KUNOMAX_SAVED_PROMPT_COMMAND" = "__KUNOMAX_UNSET__" ]; then
+        unset PROMPT_COMMAND
+    else
+        PROMPT_COMMAND="$__KUNOMAX_SAVED_PROMPT_COMMAND"
+    fi
+    unset __KUNOMAX_SAVED_PATH __KUNOMAX_KEY_LIST __KUNOMAX_ACTIVATED \
+          __KUNOMAX_WORKTREE __KUNOMAX_WORKTREE_NAME \
+          __KUNOMAX_SAVED_PS1 __KUNOMAX_SAVED_PROMPT_COMMAND
+    unset -f deactivate kunomax _kunomax_worktree_here _kunomax_prompt
+    unset _kunomax_k _kunomax_was _kunomax_old _kunomax_top
+}
+
+# remember the key list for deactivate (kept out of the loop vars above)
+__KUNOMAX_KEY_LIST="$_kunomax_keys"
+
+# The composition library is not part of the user's shell.
+unset -f kunomax_sync kunomax_bootstrap_python kunomax_compose_env kunomax_apply_env \
+         kunomax_activation_current kunomax_ensure_env
+unset _KUNOMAX_REPO _kunomax_script _kunomax_keys _kunomax_k _kunomax_top

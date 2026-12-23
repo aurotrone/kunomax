@@ -1,0 +1,1 @@
+# Kunomax plugins package

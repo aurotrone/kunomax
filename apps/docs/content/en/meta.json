@@ -1,0 +1,16 @@
+{
+  "title": "Kunomax Agent",
+  "pages": [
+    "user-stories",
+    "external:[Browse the Marketplace](https://kunomaxagent.com/marketplace)",
+    "getting-started",
+    "user-guide",
+    "user-guide/features",
+    "user-guide/messaging",
+    "integrations",
+    "guides",
+    "developer-guide",
+    "reference",
+    "external:[Compare Kunomax Agent](https://kunomaxagent.com/compare)"
+  ]
+}

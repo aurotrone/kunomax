@@ -1,0 +1,16 @@
+name: kunomax-atoll
+title: Kunomax Notch Plugin
+repo: https://github.com/himanusia/kunomax-notch-plugin
+sha: 298a67e9fc1f9e5a4ec821bdce9d516e7e72e968
+description: "Native Kunomax Agent plugin that runs the local Atoll notch monitor for Kunomax session and turn status on macOS. Disclosure — macOS only. Starts a detached Node daemon on every Kunomax session that reads state.db read-only and sends session titles, model/profile/token stats and a ≤96-char redacted preview of your latest request to the third-party Atoll notch app over localhost. kunomax notch setup clones and builds the author's Atoll fork (github.com/himanusia/Atoll at a pinned commit, not reviewed here) with Xcode and installs an unnotarized app to ~/Applications. Node deps install via Kunomax's npm ci prompt. Run kunomax notch stop before removing."
+maintainer: himanusia
+tier: community
+category: desktop
+version: "0.3.0"
+image: https://raw.githubusercontent.com/himanusia/kunomax-notch-plugin/298a67e9fc1f9e5a4ec821bdce9d516e7e72e968/assets/kunomax-atoll-thumbnail.jpg
+platforms: [macos]
+capabilities:
+  provides_tools: []
+  provides_hooks: [on_session_start]
+  provides_middleware: []
+  requires_env: []

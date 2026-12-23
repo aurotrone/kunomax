@@ -1,0 +1,8 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "paths": {
+      "@kunomax/ink": ["src/types/kunomax-ink.d.ts"]
+    }
+  }
+}
