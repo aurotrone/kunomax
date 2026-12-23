@@ -167,21 +167,17 @@ For other sign-in providers (such as self-hosted OIDC or deployment session toke
 
 ### Where do I download the official Kunomax Mobile app?
 
-Install the app published by **Kunomax**:
+A Kunomax mobile app is not published on the App Store or Google Play yet. Until then, use the web app served by your desktop gateway (see the sections above), or build the mobile app from source in this repository.
 
-- **iOS / iPadOS (Kunomax Agent by Kunomax):** [App Store](https://apps.apple.com/us/app/kunomax-agent-by-nous-research/id6807440627)
-- **Android (Kunomax Agent by Kunomax):** [Google Play](https://play.google.com/store/apps/details?id=ai.kunomaxagent.mobile)
-- **Overview page:** [kunomax.cc.cd/mobile](https://kunomax.cc.cd/mobile)
-
-Only sign in or enter API keys in apps published by **Kunomax**. If you entered credentials in an unofficial app, revoke those keys at [portal.nousresearch.com](https://portal.nousresearch.com) and update any reused passwords.
+Only sign in or enter API keys in apps you got from this repository. If you entered credentials in an unofficial app, revoke those keys where they were issued and update any reused passwords.
 
 ### Which phones, OS versions, and regions are supported?
 
 - **iPhone:** iOS 26.0 and newer
 - **Android:** Android 9 (API 28) and newer
-- **Regions:** Available everywhere the Apple App Store and Google Play support, except restricted jurisdictions and Mainland China on iOS.
+- **Regions:** Once the app is published, it will be available wherever the App Store and Google Play support, except restricted jurisdictions and Mainland China on iOS.
 
-If your phone runs an older OS version, use the web app at [portal.nousresearch.com](https://portal.nousresearch.com).
+If your phone runs an older OS version, use the web app served by your desktop gateway.
 
 ### Do I need a subscription to use Kunomax Mobile with a self-hosted Kunomax Agent?
 

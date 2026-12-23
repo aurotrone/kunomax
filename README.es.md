@@ -1,24 +1,20 @@
 <p align="center">
-  <a href="https://kunomax.cc.cd/"><img src="assets/banner.png" alt="Kunomax Agent" width="100%"></a>
+  <a href="https://github.com/aurotrone/kunomax"><img src="assets/banner.png" alt="Kunomax Agent" width="100%"></a>
 </p>
 
 <h1 align="center">Kunomax Agent ☤</h1>
 
 <p align="center">
-  <strong>El agente de IA que aprende contigo, de <a href="https://kunomax.cc.cd">Kunomax</a></strong>
+  <strong>El agente de IA que aprende contigo, de <a href="https://github.com/aurotrone/kunomax">Kunomax</a></strong>
 </p>
 
 <p align="center">
-  <a href="https://kunomax.cc.cd/">kunomax.cc.cd</a> ·
-  <a href="https://kunomax.cc.cd/docs/">Documentación</a> ·
+  kunomax.cc.cd ·
+  <a href="https://github.com/aurotrone/kunomax/tree/main/apps/docs/content/en/">Documentación</a> ·
   <a href="https://github.com/aurotrone/kunomax">GitHub</a> ·
   <a href="LICENSE">MIT</a>
 </p>
 
-<p align="center" dir="ltr">
-  <a href="https://apps.apple.com/us/app/kunomax-agent-by-nous-research/id6807440627"><img src="assets/app-store-badge.svg" height="40" alt="Descarga Kunomax Agent para iPhone en el App Store"></a>&nbsp;
-  <a href="https://play.google.com/store/apps/details?id=ai.kunomaxagent.mobile"><img src="assets/google-play-badge.png" width="134" height="40" alt="Descarga Kunomax Agent para Android en Google Play"></a>
-</p>
 
 <p align="center" dir="ltr"><a href="README.md">English</a> · <strong>Español</strong> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ur-pk.md">اردو</a></p>
 
@@ -46,9 +42,9 @@ Usa cualquier modelo que quieras — [Nous Portal](https://portal.nousresearch.c
 <table dir="ltr">
 <tr>
   <td width="33%" align="center" valign="top">
-    <a href="https://kunomax.cc.cd/desktop#downloads"><img src="assets/install-desktop.svg" width="32" height="32" alt=""><br><strong>Kunomax Desktop</strong></a>
+    <a href="https://github.com/aurotrone/kunomax/releases"><img src="assets/install-desktop.svg" width="32" height="32" alt=""><br><strong>Kunomax Desktop</strong></a>
     <p dir="auto">Usa la aplicación en macOS, Windows o Linux.</p>
-    <a href="https://kunomax.cc.cd/desktop#downloads"><strong>Descargar Desktop →</strong></a>
+    <a href="https://github.com/aurotrone/kunomax/releases"><strong>Descargar Desktop →</strong></a>
   </td>
   <td width="33%" align="center" valign="top">
     <a href="#kunomax-cli"><img src="assets/install-cli.svg" width="32" height="32" alt=""><br><strong>Kunomax CLI</strong></a>
@@ -56,9 +52,9 @@ Usa cualquier modelo que quieras — [Nous Portal](https://portal.nousresearch.c
     <a href="#kunomax-cli"><strong>Instalar la CLI →</strong></a>
   </td>
   <td width="33%" align="center" valign="top">
-    <a href="https://kunomax.cc.cd/mobile#download"><img src="assets/install-mobile.svg" width="32" height="32" alt=""><br><strong>Kunomax Mobile</strong></a>
+    <a href="https://github.com/aurotrone/kunomax/releases"><img src="assets/install-mobile.svg" width="32" height="32" alt=""><br><strong>Kunomax Mobile</strong></a>
     <p dir="auto">Continúa la conversación en iPhone o Android.</p>
-    <a href="https://kunomax.cc.cd/mobile#download"><strong>Descargar la app →</strong></a>
+    <a href="https://github.com/aurotrone/kunomax/releases"><strong>Descargar la app →</strong></a>
   </td>
 </tr>
 </table>
@@ -68,7 +64,9 @@ Usa cualquier modelo que quieras — [Nous Portal](https://portal.nousresearch.c
 #### Linux, macOS, WSL2
 
 ```bash
-curl -fsSL https://kunomax.cc.cd/install.sh | bash
+git clone https://github.com/aurotrone/kunomax.git
+cd kunomax
+uv sync
 ```
 
 #### Windows (nativo, PowerShell)
@@ -78,7 +76,9 @@ curl -fsSL https://kunomax.cc.cd/install.sh | bash
 Ejecuta esto en PowerShell:
 
 ```powershell
-iex (irm https://kunomax.cc.cd/install.ps1)
+git clone https://github.com/aurotrone/kunomax.git
+cd kunomax
+uv sync
 ```
 
 El instalador de código fuente usa PM para Python 3.14, Node.js, npm, pnpm,
@@ -86,7 +86,7 @@ ripgrep, FFmpeg y las dependencias de Python. Si falta Git, descarga el archivo
 verificado de Git for Windows en el almacén de Kunomax, sin reemplazar el Git
 del sistema. MSIX/App Installer es una distribución separada.
 
-> **Android / Termux:** Hay un paquete APT en pruebas para dispositivos aarch64. Incluye Python, Node.js y la TUI. Sigue la [guía de Termux](https://kunomax.cc.cd/docs/getting-started/termux), no el script de instalación para escritorio y servidor.
+> **Android / Termux:** Hay un paquete APT en pruebas para dispositivos aarch64. Incluye Python, Node.js y la TUI. Sigue la [guía de Termux](https://github.com/aurotrone/kunomax/tree/main/apps/docs/content/en/getting-started/termux.md), no el script de instalación para escritorio y servidor.
 >
 > **Windows:** Windows nativo es totalmente compatible — el comando de PowerShell de arriba instala todo. Si prefieres usar WSL2, el comando de Linux también funciona allí. La instalación nativa de Windows se encuentra en `%LOCALAPPDATA%\kunomax`; WSL2 instala en `~/.kunomax` como en Linux.
 
@@ -113,26 +113,7 @@ kunomax update       # Actualiza a la última versión
 kunomax doctor       # Diagnostica cualquier problema
 ```
 
-📖 **[Documentación completa →](https://kunomax.cc.cd/docs/)**
-
----
-
-## Evita la colección de claves API — Nous Portal
-
-Kunomax funciona con cualquier proveedor que quieras — eso no cambiará. Pero si prefieres no recopilar cinco claves API separadas para el modelo, búsqueda web, generación de imágenes, TTS y un navegador en la nube, **[Nous Portal](https://portal.nousresearch.com)** las cubre todas bajo una sola suscripción:
-
-- **Más de 300 modelos** — elige cualquiera con `/model <nombre>`
-- **Tool Gateway** — búsqueda web, generación de imágenes (FAL), texto a voz (OpenAI), navegador en la nube (Browser Use), todo enrutado a través de tu suscripción. Sin cuentas adicionales.
-
-Un comando desde una instalación nueva:
-
-```bash
-kunomax setup --portal
-```
-
-Esto te autentica vía OAuth, establece Nous como tu proveedor y activa el Tool Gateway. Comprueba qué está conectado en cualquier momento con `kunomax portal info`. Detalles completos en la [página de documentación del Tool Gateway](https://kunomax.cc.cd/docs/user-guide/features/tool-gateway).
-
-Puedes seguir usando tus propias claves por herramienta cuando quieras — el gateway es por backend, no todo o nada.
+📖 **[Documentación completa →](https://github.com/aurotrone/kunomax/tree/main/apps/docs/content/en/)**
 
 ---
 
@@ -152,31 +133,31 @@ Kunomax tiene dos puntos de entrada: inicia la interfaz de terminal con `kunomax
 | Interrumpir trabajo actual          | `Ctrl+C` o enviar un nuevo mensaje            | `/stop` o enviar un nuevo mensaje                                                 |
 | Estado específico de plataforma     | `/platforms`                                  | `/status`, `/sethome`                                                             |
 
-Para las listas de comandos completas, consulta la [guía de CLI](https://kunomax.cc.cd/docs/user-guide/cli) y la [guía del Gateway de Mensajería](https://kunomax.cc.cd/docs/user-guide/messaging).
+Para las listas de comandos completas, consulta la [guía de CLI](https://github.com/aurotrone/kunomax/tree/main/apps/docs/content/en/user-guide/cli.mdx) y la [guía del Gateway de Mensajería](https://github.com/aurotrone/kunomax/tree/main/apps/docs/content/en/user-guide/messaging/index.md).
 
 ---
 
 ## Documentación
 
-Toda la documentación está en **[kunomax.cc.cd/docs](https://kunomax.cc.cd/docs/)**:
+Toda la documentación está en **[docs](https://github.com/aurotrone/kunomax/tree/main/apps/docs/content/en/)**:
 
 | Sección                                                                                             | Contenido                                                    |
 | --------------------------------------------------------------------------------------------------- | ------------------------------------------------------------ |
-| [Inicio rápido](https://kunomax.cc.cd/docs/getting-started/quickstart)              | Instalar → configurar → primera conversación en 2 minutos   |
-| [Uso de CLI](https://kunomax.cc.cd/docs/user-guide/cli)                             | Comandos, atajos de teclado, personalidades, sesiones        |
-| [Configuración](https://kunomax.cc.cd/docs/user-guide/configuration)               | Archivo de configuración, proveedores, modelos, todas las opciones |
-| [Gateway de Mensajería](https://kunomax.cc.cd/docs/user-guide/messaging)           | Telegram, Discord, Slack, WhatsApp, Signal, Home Assistant   |
-| [Seguridad](https://kunomax.cc.cd/docs/user-guide/security)                        | Aprobación de comandos, emparejamiento por DM, aislamiento en contenedor |
-| [Herramientas y Toolsets](https://kunomax.cc.cd/docs/user-guide/features/tools)   | Más de 40 herramientas, sistema de toolsets, backends de terminal |
-| [Sistema de Habilidades](https://kunomax.cc.cd/docs/user-guide/features/skills)   | Memoria procedimental, Skills Hub, creación de habilidades   |
-| [Memoria](https://kunomax.cc.cd/docs/user-guide/features/memory)                   | Memoria persistente, perfiles de usuario, mejores prácticas  |
-| [Integración MCP](https://kunomax.cc.cd/docs/user-guide/features/mcp)              | Conecta cualquier servidor MCP para capacidades extendidas   |
-| [Programación Cron](https://kunomax.cc.cd/docs/user-guide/features/cron)           | Tareas programadas con entrega a plataforma                  |
-| [Archivos de Contexto](https://kunomax.cc.cd/docs/user-guide/features/context-files) | Contexto de proyecto que da forma a cada conversación      |
-| [Arquitectura](https://kunomax.cc.cd/docs/developer-guide/architecture)            | Estructura del proyecto, bucle del agente, clases principales |
-| [Contribuir](https://kunomax.cc.cd/docs/developer-guide/contributing)              | Configuración de desarrollo, proceso de PR, estilo de código |
-| [Referencia de CLI](https://kunomax.cc.cd/docs/reference/cli-commands)             | Todos los comandos y flags                                   |
-| [Variables de Entorno](https://kunomax.cc.cd/docs/reference/environment-variables) | Referencia completa de variables de entorno                  |
+| [Inicio rápido](https://github.com/aurotrone/kunomax/tree/main/apps/docs/content/en/getting-started/quickstart.mdx)              | Instalar → configurar → primera conversación en 2 minutos   |
+| [Uso de CLI](https://github.com/aurotrone/kunomax/tree/main/apps/docs/content/en/user-guide/cli.mdx)                             | Comandos, atajos de teclado, personalidades, sesiones        |
+| [Configuración](https://github.com/aurotrone/kunomax/tree/main/apps/docs/content/en/user-guide/configuration.mdx)               | Archivo de configuración, proveedores, modelos, todas las opciones |
+| [Gateway de Mensajería](https://github.com/aurotrone/kunomax/tree/main/apps/docs/content/en/user-guide/messaging/index.md)           | Telegram, Discord, Slack, WhatsApp, Signal, Home Assistant   |
+| [Seguridad](https://github.com/aurotrone/kunomax/tree/main/apps/docs/content/en/user-guide/security.md)                        | Aprobación de comandos, emparejamiento por DM, aislamiento en contenedor |
+| [Herramientas y Toolsets](https://github.com/aurotrone/kunomax/tree/main/apps/docs/content/en/user-guide/features/tools.md)   | Más de 40 herramientas, sistema de toolsets, backends de terminal |
+| [Sistema de Habilidades](https://github.com/aurotrone/kunomax/tree/main/apps/docs/content/en/user-guide/features/skills.md)   | Memoria procedimental, Skills Hub, creación de habilidades   |
+| [Memoria](https://github.com/aurotrone/kunomax/tree/main/apps/docs/content/en/user-guide/features/memory.md)                   | Memoria persistente, perfiles de usuario, mejores prácticas  |
+| [Integración MCP](https://github.com/aurotrone/kunomax/tree/main/apps/docs/content/en/user-guide/features/mcp.md)              | Conecta cualquier servidor MCP para capacidades extendidas   |
+| [Programación Cron](https://github.com/aurotrone/kunomax/tree/main/apps/docs/content/en/user-guide/features/cron.md)           | Tareas programadas con entrega a plataforma                  |
+| [Archivos de Contexto](https://github.com/aurotrone/kunomax/tree/main/apps/docs/content/en/user-guide/features/context-files.md) | Contexto de proyecto que da forma a cada conversación      |
+| [Arquitectura](https://github.com/aurotrone/kunomax/tree/main/apps/docs/content/en/developer-guide/architecture.md)            | Estructura del proyecto, bucle del agente, clases principales |
+| [Contribuir](https://github.com/aurotrone/kunomax/tree/main/apps/docs/content/en/developer-guide/contributing.md)              | Configuración de desarrollo, proceso de PR, estilo de código |
+| [Referencia de CLI](https://github.com/aurotrone/kunomax/tree/main/apps/docs/content/en/reference/cli-commands.md)             | Todos los comandos y flags                                   |
+| [Variables de Entorno](https://github.com/aurotrone/kunomax/tree/main/apps/docs/content/en/reference/environment-variables.md) | Referencia completa de variables de entorno                  |
 
 ---
 
@@ -233,4 +214,4 @@ de verificación están en [Development Setup](CONTRIBUTING.md#development-setup
 
 MIT — ver [LICENSE](LICENSE).
 
-Creado por [Kunomax](https://kunomax.cc.cd).
+Creado por [Kunomax](https://github.com/aurotrone/kunomax).

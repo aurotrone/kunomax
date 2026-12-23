@@ -1,26 +1,22 @@
 <div dir="rtl">
 
 <p align="center">
-  <a href="https://kunomax.cc.cd/"><img src="assets/banner.png" alt="Kunomax Agent" width="100%"></a>
+  <a href="https://github.com/aurotrone/kunomax"><img src="assets/banner.png" alt="Kunomax Agent" width="100%"></a>
 </p>
 
 <h1 align="center">کنومیکس ایجنٹ ☤ (Kunomax Agent)</h1>
 
 <p align="center">
-  <strong>وقت کے ساتھ سیکھنے والا اے آئی ایجنٹ — <a href="https://kunomax.cc.cd">Kunomax</a></strong>
+  <strong>وقت کے ساتھ سیکھنے والا اے آئی ایجنٹ — <a href="https://github.com/aurotrone/kunomax">Kunomax</a></strong>
 </p>
 
 <p align="center">
-  <a href="https://kunomax.cc.cd/">kunomax.cc.cd</a> ·
-  <a href="https://kunomax.cc.cd/docs/">دستاویزات</a> ·
+  kunomax.cc.cd ·
+  <a href="https://github.com/aurotrone/kunomax/tree/main/apps/docs/content/en/">دستاویزات</a> ·
   <a href="https://github.com/aurotrone/kunomax">GitHub</a> ·
   <a href="LICENSE">MIT</a>
 </p>
 
-<p align="center" dir="ltr">
-  <a href="https://apps.apple.com/us/app/kunomax-agent-by-nous-research/id6807440627"><img src="assets/app-store-badge.svg" height="40" alt="آئی فون کے لیے App Store سے کنومیکس ایجنٹ ڈاؤن لوڈ کریں"></a>&nbsp;
-  <a href="https://play.google.com/store/apps/details?id=ai.kunomaxagent.mobile"><img src="assets/google-play-badge.png" width="134" height="40" alt="اینڈرائیڈ کے لیے Google Play سے کنومیکس ایجنٹ ڈاؤن لوڈ کریں"></a>
-</p>
 
 <p align="center" dir="ltr"><a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.zh-CN.md">简体中文</a> · <strong>اردو</strong></p>
 
@@ -48,9 +44,9 @@
 <table dir="ltr">
 <tr>
   <td width="33%" align="center" valign="top">
-    <a href="https://kunomax.cc.cd/desktop#downloads"><img src="assets/install-desktop.svg" width="32" height="32" alt=""><br><strong>Kunomax Desktop</strong></a>
+    <a href="https://github.com/aurotrone/kunomax/releases"><img src="assets/install-desktop.svg" width="32" height="32" alt=""><br><strong>Kunomax Desktop</strong></a>
     <p dir="auto">macOS، Windows یا Linux پر ایپ چلائیں۔</p>
-    <a href="https://kunomax.cc.cd/desktop#downloads"><strong>ڈیسک ٹاپ ایپ لیں →</strong></a>
+    <a href="https://github.com/aurotrone/kunomax/releases"><strong>ڈیسک ٹاپ ایپ لیں →</strong></a>
   </td>
   <td width="33%" align="center" valign="top">
     <a href="#kunomax-cli"><img src="assets/install-cli.svg" width="32" height="32" alt=""><br><strong>Kunomax CLI</strong></a>
@@ -58,9 +54,9 @@
     <a href="#kunomax-cli"><strong>CLI انسٹال کریں →</strong></a>
   </td>
   <td width="33%" align="center" valign="top">
-    <a href="https://kunomax.cc.cd/mobile#download"><img src="assets/install-mobile.svg" width="32" height="32" alt=""><br><strong>Kunomax Mobile</strong></a>
+    <a href="https://github.com/aurotrone/kunomax/releases"><img src="assets/install-mobile.svg" width="32" height="32" alt=""><br><strong>Kunomax Mobile</strong></a>
     <p dir="auto">آئی فون یا اینڈرائیڈ پر گفتگو جاری رکھیں۔</p>
-    <a href="https://kunomax.cc.cd/mobile#download"><strong>موبائل ایپ لیں →</strong></a>
+    <a href="https://github.com/aurotrone/kunomax/releases"><strong>موبائل ایپ لیں →</strong></a>
   </td>
 </tr>
 </table>
@@ -72,7 +68,9 @@
 <div dir="ltr">
 
 ```bash
-curl -fsSL https://kunomax.cc.cd/install.sh | bash
+git clone https://github.com/aurotrone/kunomax.git
+cd kunomax
+uv sync
 ```
 
 </div>
@@ -86,7 +84,9 @@ curl -fsSL https://kunomax.cc.cd/install.sh | bash
 <div dir="ltr">
 
 ```powershell
-iex (irm https://kunomax.cc.cd/install.ps1)
+git clone https://github.com/aurotrone/kunomax.git
+cd kunomax
+uv sync
 ```
 
 </div>
@@ -96,9 +96,9 @@ iex (irm https://kunomax.cc.cd/install.ps1)
 کا تصدیق شدہ آرکائیو کنومیکس کے ٹول اسٹور میں نصب کرتا ہے۔ سسٹم کا Git تبدیل نہیں
 ہوتا۔ MSIX/App Installer ایک الگ پیکیج ہے۔
 
-> **اینڈرائیڈ / ٹرمکس (Android / Termux):** aarch64 آلات کے لیے آزمائشی APT پیکیج دستیاب ہے۔ اس میں Python، Node.js اور TUI شامل ہیں۔ ڈیسک ٹاپ اور سرور کے انسٹالیشن اسکرپٹ کے بجائے [Termux گائیڈ](https://kunomax.cc.cd/docs/getting-started/termux) استعمال کریں۔
+> **اینڈرائیڈ / ٹرمکس (Android / Termux):** aarch64 آلات کے لیے آزمائشی APT پیکیج دستیاب ہے۔ اس میں Python، Node.js اور TUI شامل ہیں۔ ڈیسک ٹاپ اور سرور کے انسٹالیشن اسکرپٹ کے بجائے [Termux گائیڈ](https://github.com/aurotrone/kunomax/tree/main/apps/docs/content/en/getting-started/termux.md) استعمال کریں۔
 >
-> **ونڈوز (Windows):** مقامی سورس انسٹال کے لیے اوپر دیا گیا PowerShell کمانڈ استعمال کریں۔ WSL2 میں لینکس کمانڈ استعمال ہوتا ہے۔ مقامی ڈیٹا `%LOCALAPPDATA%\kunomax` میں اور WSL2 کا ڈیٹا `~/.kunomax` میں ہوتا ہے۔ ڈیش بورڈ چیٹ مقامی Windows پر pywinpty/ConPTY استعمال کرتا ہے؛ پلیٹ فارم کی حدود [Windows گائیڈ](https://kunomax.cc.cd/docs/user-guide/windows-native) میں درج ہیں۔
+> **ونڈوز (Windows):** مقامی سورس انسٹال کے لیے اوپر دیا گیا PowerShell کمانڈ استعمال کریں۔ WSL2 میں لینکس کمانڈ استعمال ہوتا ہے۔ مقامی ڈیٹا `%LOCALAPPDATA%\kunomax` میں اور WSL2 کا ڈیٹا `~/.kunomax` میں ہوتا ہے۔ ڈیش بورڈ چیٹ مقامی Windows پر pywinpty/ConPTY استعمال کرتا ہے؛ پلیٹ فارم کی حدود [Windows گائیڈ](https://github.com/aurotrone/kunomax/tree/main/apps/docs/content/en/user-guide/windows-native.md) میں درج ہیں۔
 
 انسٹالیشن کے بعد:
 
@@ -131,30 +131,7 @@ kunomax doctor       # کسی بھی مسئلے کی تشخیص کریں
 
 </div>
 
-📖 **[مکمل دستاویزات →](https://kunomax.cc.cd/docs/)**
-
----
-
-## API-کیز اکٹھی کرنے سے بچیں — Nous Portal
-
-کنومیکس آپ کے پسندیدہ پرووائیڈر کے ساتھ کام کرتا ہے — یہ چیز تبدیل نہیں ہو رہی۔ لیکن اگر آپ ماڈل، ویب سرچ، امیج جنریشن، TTS، اور کلاؤڈ براؤزر کے لیے پانچ الگ الگ API کیز جمع نہیں کرنا چاہتے، تو **[Nous Portal](https://portal.nousresearch.com)** ان سب کو ایک ہی سبسکرپشن کے تحت کور کرتا ہے:
-
-- **300+ ماڈلز** — ان میں سے کوئی بھی ماڈل `/model <name>` کے ذریعے منتخب کریں
-- **ٹول گیٹ وے (Tool Gateway)** — ویب سرچ، امیج جنریشن (FAL)، ٹیکسٹ ٹو سپیچ (OpenAI)، کلاؤڈ براؤزر (Browser Use)، یہ سب آپ کی سبسکرپشن کے ذریعے چلتے ہیں۔ کسی اضافی اکاؤنٹ کی ضرورت نہیں۔
-
-نئی انسٹالیشن کے بعد بس ایک کمانڈ کی ضرورت ہے:
-
-<div dir="ltr">
-
-```bash
-kunomax setup --portal
-```
-
-</div>
-
-یہ آپ کو OAuth کے ذریعے لاگ ان کرواتا ہے، Nous کو آپ کا پرووائیڈر مقرر کرتا ہے، اور ٹول گیٹ وے کو آن کر دیتا ہے۔ `kunomax portal info` کمانڈ استعمال کر کے آپ کسی بھی وقت چیک کر سکتے ہیں کہ کون کون سی سروسز منسلک ہیں۔ مکمل تفصیلات [Tool Gateway دستاویزات کے صفحے](https://kunomax.cc.cd/docs/user-guide/features/tool-gateway) پر موجود ہیں۔
-
-آپ اب بھی کسی بھی ٹول کے لیے اپنی مرضی کی API کیز استعمال کر سکتے ہیں — گیٹ وے ہر سروس کے لیے الگ الگ کام کرتا ہے، ایسا نہیں کہ یا تو سب کچھ استعمال کریں یا کچھ بھی نہیں۔
+📖 **[مکمل دستاویزات →](https://github.com/aurotrone/kunomax/tree/main/apps/docs/content/en/)**
 
 ---
 
@@ -178,33 +155,33 @@ kunomax setup --portal
 
 </div>
 
-مکمل کمانڈ لسٹ کے لیے، [CLI گائیڈ](https://kunomax.cc.cd/docs/user-guide/cli) اور [میسجنگ گیٹ وے گائیڈ](https://kunomax.cc.cd/docs/user-guide/messaging) دیکھیں۔
+مکمل کمانڈ لسٹ کے لیے، [CLI گائیڈ](https://github.com/aurotrone/kunomax/tree/main/apps/docs/content/en/user-guide/cli.mdx) اور [میسجنگ گیٹ وے گائیڈ](https://github.com/aurotrone/kunomax/tree/main/apps/docs/content/en/user-guide/messaging/index.md) دیکھیں۔
 
 ---
 
 ## دستاویزات (Documentation)
 
-تمام دستاویزات **[kunomax.cc.cd/docs](https://kunomax.cc.cd/docs/)** پر موجود ہیں:
+تمام دستاویزات **[docs](https://github.com/aurotrone/kunomax/tree/main/apps/docs/content/en/)** پر موجود ہیں:
 
 <div dir="ltr">
 
 | سیکشن (Section)                                                                                     | تفصیل (What's Covered)                                     |
 | --------------------------------------------------------------------------------------------------- | ---------------------------------------------------------- |
-| [فوری آغاز (Quickstart)](https://kunomax.cc.cd/docs/getting-started/quickstart)     | انسٹالیشن → سیٹ اپ → 2 منٹ میں پہلی بات چیت شروع کریں       |
-| [CLI کا استعمال](https://kunomax.cc.cd/docs/user-guide/cli)                         | کمانڈز، کی بائنڈنگز (keybindings)، پرسنلٹیز (personalities)، سیشنز |
-| [کنفیگریشن (Configuration)](https://kunomax.cc.cd/docs/user-guide/configuration)    | کنفگ فائل، پرووائیڈرز، ماڈلز، اور تمام آپشنز               |
-| [میسجنگ گیٹ وے](https://kunomax.cc.cd/docs/user-guide/messaging)                    | ٹیلی گرام، ڈسکارڈ، سلیک، واٹس ایپ، سگنل، ہوم اسسٹنٹ         |
-| [سیکیورٹی (Security)](https://kunomax.cc.cd/docs/user-guide/security)              | کمانڈ کی منظوری، DM پیئرنگ (pairing)، کنٹینر آئسولیشن       |
-| [ٹولز اور ٹول سیٹس](https://kunomax.cc.cd/docs/user-guide/features/tools)          | 40 سے زائد ٹولز، ٹول سیٹ سسٹم، ٹرمینل بیک اینڈز             |
-| [مہارتوں کا سسٹم (Skills System)](https://kunomax.cc.cd/docs/user-guide/features/skills)| پروسیجرل (Procedural) میموری، سکلز ہب، نئی مہارتیں بنانا    |
-| [میموری (Memory)](https://kunomax.cc.cd/docs/user-guide/features/memory)            | مستقل میموری، یوزر پروفائلز، بہترین طریقہ کار              |
-| [MCP انضمام (Integration)](https://kunomax.cc.cd/docs/user-guide/features/mcp)      | صلاحیتوں کو بڑھانے کے لیے کسی بھی MCP سرور کو جوڑیں        |
-| [کرون (Cron) شیڈیولنگ](https://kunomax.cc.cd/docs/user-guide/features/cron)         | پلیٹ فارم ڈیلیوری کے ساتھ شیڈول کیے گئے کام                 |
-| [کانٹیکسٹ (Context) فائلز](https://kunomax.cc.cd/docs/user-guide/features/context-files)| پروجیکٹ کا سیاق و سباق (context) جو ہر بات چیت پر اثر انداز ہوتا ہے |
-| [آرکیٹیکچر (Architecture)](https://kunomax.cc.cd/docs/developer-guide/architecture) | پروجیکٹ کا ڈھانچہ، ایجنٹ لوپ، اہم کلاسز                    |
-| [تعاون (Contributing)](https://kunomax.cc.cd/docs/developer-guide/contributing)     | ڈیویلپمنٹ سیٹ اپ، PR کا طریقہ کار، کوڈنگ کا انداز          |
-| [CLI حوالہ جات (Reference)](https://kunomax.cc.cd/docs/reference/cli-commands)      | تمام کمانڈز اور فلیگز (flags)                              |
-| [انوائرمنٹ ویری ایبلز](https://kunomax.cc.cd/docs/reference/environment-variables)  | مکمل انوائرمنٹ ویری ایبل حوالہ جات                         |
+| [فوری آغاز (Quickstart)](https://github.com/aurotrone/kunomax/tree/main/apps/docs/content/en/getting-started/quickstart.mdx)     | انسٹالیشن → سیٹ اپ → 2 منٹ میں پہلی بات چیت شروع کریں       |
+| [CLI کا استعمال](https://github.com/aurotrone/kunomax/tree/main/apps/docs/content/en/user-guide/cli.mdx)                         | کمانڈز، کی بائنڈنگز (keybindings)، پرسنلٹیز (personalities)، سیشنز |
+| [کنفیگریشن (Configuration)](https://github.com/aurotrone/kunomax/tree/main/apps/docs/content/en/user-guide/configuration.mdx)    | کنفگ فائل، پرووائیڈرز، ماڈلز، اور تمام آپشنز               |
+| [میسجنگ گیٹ وے](https://github.com/aurotrone/kunomax/tree/main/apps/docs/content/en/user-guide/messaging/index.md)                    | ٹیلی گرام، ڈسکارڈ، سلیک، واٹس ایپ، سگنل، ہوم اسسٹنٹ         |
+| [سیکیورٹی (Security)](https://github.com/aurotrone/kunomax/tree/main/apps/docs/content/en/user-guide/security.md)              | کمانڈ کی منظوری، DM پیئرنگ (pairing)، کنٹینر آئسولیشن       |
+| [ٹولز اور ٹول سیٹس](https://github.com/aurotrone/kunomax/tree/main/apps/docs/content/en/user-guide/features/tools.md)          | 40 سے زائد ٹولز، ٹول سیٹ سسٹم، ٹرمینل بیک اینڈز             |
+| [مہارتوں کا سسٹم (Skills System)](https://github.com/aurotrone/kunomax/tree/main/apps/docs/content/en/user-guide/features/skills.md)| پروسیجرل (Procedural) میموری، سکلز ہب، نئی مہارتیں بنانا    |
+| [میموری (Memory)](https://github.com/aurotrone/kunomax/tree/main/apps/docs/content/en/user-guide/features/memory.md)            | مستقل میموری، یوزر پروفائلز، بہترین طریقہ کار              |
+| [MCP انضمام (Integration)](https://github.com/aurotrone/kunomax/tree/main/apps/docs/content/en/user-guide/features/mcp.md)      | صلاحیتوں کو بڑھانے کے لیے کسی بھی MCP سرور کو جوڑیں        |
+| [کرون (Cron) شیڈیولنگ](https://github.com/aurotrone/kunomax/tree/main/apps/docs/content/en/user-guide/features/cron.md)         | پلیٹ فارم ڈیلیوری کے ساتھ شیڈول کیے گئے کام                 |
+| [کانٹیکسٹ (Context) فائلز](https://github.com/aurotrone/kunomax/tree/main/apps/docs/content/en/user-guide/features/context-files.md)| پروجیکٹ کا سیاق و سباق (context) جو ہر بات چیت پر اثر انداز ہوتا ہے |
+| [آرکیٹیکچر (Architecture)](https://github.com/aurotrone/kunomax/tree/main/apps/docs/content/en/developer-guide/architecture.md) | پروجیکٹ کا ڈھانچہ، ایجنٹ لوپ، اہم کلاسز                    |
+| [تعاون (Contributing)](https://github.com/aurotrone/kunomax/tree/main/apps/docs/content/en/developer-guide/contributing.md)     | ڈیویلپمنٹ سیٹ اپ، PR کا طریقہ کار، کوڈنگ کا انداز          |
+| [CLI حوالہ جات (Reference)](https://github.com/aurotrone/kunomax/tree/main/apps/docs/content/en/reference/cli-commands.md)      | تمام کمانڈز اور فلیگز (flags)                              |
+| [انوائرمنٹ ویری ایبلز](https://github.com/aurotrone/kunomax/tree/main/apps/docs/content/en/reference/environment-variables.md)  | مکمل انوائرمنٹ ویری ایبل حوالہ جات                         |
 
 </div>
 
@@ -247,7 +224,7 @@ kunomax claw migrate --overwrite  # موجودہ متصادم فائلوں کو 
 
 ## تعاون کریں (Contributing)
 
-ہم آپ کے تعاون کا خیرمقدم کرتے ہیں! ڈیویلپمنٹ سیٹ اپ، کوڈ کے انداز اور PR کے طریقہ کار کے لیے براہ کرم ہماری [Contributing گائیڈ](https://kunomax.cc.cd/docs/developer-guide/contributing) دیکھیں۔
+ہم آپ کے تعاون کا خیرمقدم کرتے ہیں! ڈیویلپمنٹ سیٹ اپ، کوڈ کے انداز اور PR کے طریقہ کار کے لیے براہ کرم ہماری [Contributing گائیڈ](https://github.com/aurotrone/kunomax/tree/main/apps/docs/content/en/developer-guide/contributing.md) دیکھیں۔
 
 PM اور Python 3.14 کے ٹیسٹ ماحول اور تصدیقی کمانڈز کے لیے
 [Development Setup](CONTRIBUTING.md#development-setup) دیکھیں۔
@@ -267,6 +244,6 @@ PM اور Python 3.14 کے ٹیسٹ ماحول اور تصدیقی کمانڈز 
 
 MIT — تفصیلات کے لیے [LICENSE](LICENSE) دیکھیں۔
 
-[نوس ریسرچ (Kunomax)](https://kunomax.cc.cd) کی جانب سے تیار کردہ۔
+[Kunomax](https://github.com/aurotrone/kunomax) کی جانب سے تیار کردہ۔
 
 </div>
