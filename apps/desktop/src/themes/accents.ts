@@ -46,7 +46,7 @@ export interface ResolvedAccent {
 }
 
 /**
- * Resolve `theme`, a swatch id, `#rrggbb` or `custom:#rrggbb` to what gets painted. Nous blue is the default
+ * Resolve `theme`, a swatch id, `#rrggbb` or `custom:#rrggbb` to what gets painted. Kunomax blue is the default
  * skin's accent, so it resolves to the theme's own (`null`), the same as `theme`. Unknown input → `undefined`.
  */
 export function resolveAccentPick(value: string, dark: boolean): ResolvedAccent | undefined {

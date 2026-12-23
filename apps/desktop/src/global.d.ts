@@ -329,7 +329,7 @@ declare global {
         // `org` picks a team for the Webapp's gateway-side discovery; Desktop ignores it.
         discover: (org?: string) => Promise<DesktopCloudDiscoverResult>
         agentSignIn: (dashboardUrl: string, agentId?: string) => Promise<DesktopCloudAgentSignInResult>
-        // Every Nous account the attached gateway holds and its machines (electron/cloud-machines-types.ts).
+        // Every Kunomax account the attached gateway holds and its machines (electron/cloud-machines-types.ts).
         // The Webapp's browser bridge sets the renderer REST client here; native Desktop resolves the
         // same client through cloudMachinesBridge() (src/app/settings/cloud-machines-state.ts).
         machines?: CloudMachinesBridge
@@ -776,14 +776,14 @@ declare global {
         callback: (payload: { kind: string; name: string; params: Record<string, string> }) => void
       ) => () => void
       signalDeepLinkReady?: () => Promise<{ ok: boolean }>
-      /** A pop-out's Sign in to Nous: the main window runs it. */
+      /** A pop-out's Sign in to Kunomax: the main window runs it. */
       requestCloudSignIn?: () => void
       /** The main window's half: whether a pop-out's sign-in request is queued (and take it). */
       takeCloudSignInRequest?: () => Promise<boolean>
       onCloudSignInRequested?: (callback: () => void) => () => void
-      /** The main window's Cloud Nous sign-in succeeded: tell every window. */
+      /** The main window's Cloud Kunomax sign-in succeeded: tell every window. */
       cloudSignInDone?: () => void
-      /** Every window: the Cloud Nous sign-in succeeded (a parked Cloud machine redials). */
+      /** Every window: the Cloud Kunomax sign-in succeeded (a parked Cloud machine redials). */
       onCloudSignedIn?: (callback: () => void) => () => void
       probePluginRepo?: (payload: {
         identifier?: string
@@ -1748,7 +1748,7 @@ export interface DesktopBootProgress {
   /** The kind of the error main reported, when it has one the overlay reads (an SSH gateway attach failure). */
   errorKind?: string | null
   fakeMode: boolean
-  /** True when the boot failure is a Nous Cloud agent that is down (HTTP 502/503/504). */
+  /** True when the boot failure is a Kunomax Cloud agent that is down (HTTP 502/503/504). */
   isCloudBackendDown?: boolean
   message: string
   phase: string

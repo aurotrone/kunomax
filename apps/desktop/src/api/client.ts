@@ -1610,7 +1610,7 @@ export function kunomaxApiFresh<T>(request: KunomaxApiRequest): Promise<T> {
 //     primary as global-remote, so the explicit pin is the ONLY way back to
 //     this machine (see apiRequestRegistryConnectionId in Electron main).
 //   `authHost` pins `local`/`default` to THIS machine's own default profile even under a remote
-//   override for `default`: the Nous auth host that mints Kunomax Cloud passes, so the Cloud sign-in
+//   override for `default`: the Kunomax auth host that mints Kunomax Cloud passes, so the Cloud sign-in
 //   lands on the same login the mint reads (Electron main's nousAuthHostRequest).
 export type ProfileScope =
   | undefined

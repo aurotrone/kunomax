@@ -1,6 +1,6 @@
 import { kunomaxApi, profileScoped } from './client'
 
-// Web access: turn on the Webapp the gateway on THIS machine serves, for other devices, behind Nous
+// Web access: turn on the Webapp the gateway on THIS machine serves, for other devices, behind Kunomax
 // sign-in. The backend owns every fact here; the pane renders /status and asks for changes.
 
 export type WebAccessMode = 'lan' | 'public'

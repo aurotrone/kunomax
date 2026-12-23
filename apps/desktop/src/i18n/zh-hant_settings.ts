@@ -95,7 +95,7 @@ export const zhHantSettings = {
         serverNotConnected: (server, reason) => `MCP 伺服器 ${server} 未連線${reason ? `：${reason}` : '。'}`,
         verified: '已驗證',
         unverified: '未驗證',
-        reviewedByNous: '已由 Nous 審核。',
+        reviewedByNous: '已由 Kunomax 審核。',
         installsAndEnables: profile => `安裝到 ${profile}，並立即啟用。`,
         installsOnly: profile => `安裝到 ${profile}。`,
         advanced: '進階',
@@ -771,10 +771,10 @@ export const zhHantSettings = {
         conciseResponses: '回覆會被朗讀時，要求用幾句簡短、適合口語的話作答（不用表格或程式碼區塊）。關閉後口述視同輸入。',
         autoTts: '自動朗讀助手回覆。',
         voiceChatMode:
-          'chained：語音轉文字 → Kunomax → 文字轉語音，使用下方的提供方。gpt-live：由全雙工 OpenAI 語音模型負責聆聽與說話，並將每個實際請求交給 Kunomax——由你選擇的任意模型使用完整工具集作答。可使用 ChatGPT 登入或 OpenAI API 金鑰（使用金鑰時語音層每分鐘收費 $0.05）；由下方的帳戶設定決定使用哪一個。 Auto 下 gpt-live 先使用登入，再使用金鑰，最後使用 Nous 額度（有付費權限的 Nous 帳戶，按秒計費），其他方式無法接通時也會改用它。',
+          'chained：語音轉文字 → Kunomax → 文字轉語音，使用下方的提供方。gpt-live：由全雙工 OpenAI 語音模型負責聆聽與說話，並將每個實際請求交給 Kunomax——由你選擇的任意模型使用完整工具集作答。可使用 ChatGPT 登入或 OpenAI API 金鑰（使用金鑰時語音層每分鐘收費 $0.05）；由下方的帳戶設定決定使用哪一個。 Auto 下 gpt-live 先使用登入，再使用金鑰，最後使用 Kunomax 額度（有付費權限的 Kunomax 帳戶，按秒計費），其他方式無法接通時也會改用它。',
         gptLive: {
           model:
-            'OpenAI 即時語音模型。留空時，使用 Nous 額度執行 gpt-live-1.2，使用 OpenAI API 金鑰執行 gpt-live-1.1；ChatGPT 登入一律使用其自帶的模型。gpt-live-1 已停用。',
+            'OpenAI 即時語音模型。留空時，使用 Kunomax 額度執行 gpt-live-1.2，使用 OpenAI API 金鑰執行 gpt-live-1.1；ChatGPT 登入一律使用其自帶的模型。gpt-live-1 已停用。',
           voice: 'GPT-Live 模式使用的音色，可填入自訂音色 ID。',
           instructions: '附加至即時語音人設的句子（語氣、語速、語言）。Kunomax 會保留自己的系統提示詞。'
         },
@@ -1145,7 +1145,7 @@ export const zhHantSettings = {
       sshErrUnknown: 'SSH 連線失敗。',
       webAccess: {
         title: '網頁存取',
-        intro: '用手機或其他電腦，以你的 Nous 帳戶登入並開啟這台電腦上的 Kunomax。登入的人可以在這台電腦上執行指令。',
+        intro: '用手機或其他電腦，以你的 Kunomax 帳戶登入並開啟這台電腦上的 Kunomax。登入的人可以在這台電腦上執行指令。',
         failed: '無法變更網頁存取',
         running: '執行中',
         stopped: '已停止',
@@ -1154,7 +1154,7 @@ export const zhHantSettings = {
         restartNeeded: '需要重新啟動',
         unavailable: '無法使用',
         notRunningDetail: '啟動後即可從其他裝置開啟 Kunomax。',
-        needsNous: '請先在「供應商」中登入你的 Nous 帳戶。',
+        needsNous: '請先在「供應商」中登入你的 Kunomax 帳戶。',
         runningLan: '在同一網路中的裝置上開啟此網址。',
         runningPublic: '透過你的網址提供服務。',
         runningLocal: '只有這台電腦可以開啟。要從其他裝置開啟，請先停止，再重新啟動。',
@@ -1169,7 +1169,7 @@ export const zhHantSettings = {
         startStages: {
           preparing: '正在準備網頁應用程式。建置可能需要幾分鐘。',
           building: '正在建置網頁應用程式，可能需要幾分鐘。',
-          registering: '正在為此位址設定 Nous 登入。',
+          registering: '正在為此位址設定 Kunomax 登入。',
           restarting: '正在重新啟動閘道以提供網頁應用程式。'
         },
         startElapsed: time => `已經過 ${time}`,
@@ -1462,11 +1462,11 @@ export const zhHantSettings = {
       usageLabel: label => `${label}用量`,
       freeTier: {
         signIn: '登入',
-        title: '你正在使用 Nous 免費服務',
-        message: '登入 Nous 帳戶以解鎖更多模型和工具。',
+        title: '你正在使用 Kunomax 免費服務',
+        message: '登入 Kunomax 帳戶以解鎖更多模型和工具。',
         caption: '使用 nous/welcome，包含連接器。登入後會保留連接器，並增加需要帳戶的工具和其他所有模型。',
-        name: 'Nous · 免費服務',
-        footnote: '免費服務沒有餘額，無需付款。登入 Nous 帳戶後才會顯示支付與用量。',
+        name: 'Kunomax · 免費服務',
+        footnote: '免費服務沒有餘額，無需付款。登入 Kunomax 帳戶後才會顯示支付與用量。',
         plan: '免費服務',
         model: '模型',
         connectors: '連接器',
@@ -1574,8 +1574,8 @@ export const zhHantSettings = {
       state: {
         notice: {
           loggedOut: {
-            title: '連接你的 Nous 帳戶',
-            message: '登入你的 Nous 帳戶，即可在此查看餘額、方案和用量。',
+            title: '連接你的 Kunomax 帳戶',
+            message: '登入你的 Kunomax 帳戶，即可在此查看餘額、方案和用量。',
             action: '登入'
           },
           openPortal: '開啟入口網站 ↗',
@@ -1767,7 +1767,7 @@ export const zhHantSettings = {
     backup: {
       sourceChanged: '來源位址已變更或無法驗證。請重新開始，在移轉前確認來源。',
       allowAccessTitle: '允許存取你的 Kunomax Cloud 機器',
-      allowAccessHelp: '你已登入 Nous Portal。允許此 Kunomax 開啟你的 Kunomax Cloud 機器一次，它們就會顯示在這裡。',
+      allowAccessHelp: '你已登入 Kunomax Portal。允許此 Kunomax 開啟你的 Kunomax Cloud 機器一次，它們就會顯示在這裡。',
       allowAccess: '允許存取你的 Kunomax Cloud 機器',
       machinesNotListed: '暫時無法列出你的雲端機器。',
       newAgentTitle: '新的雲端機器',
@@ -1814,13 +1814,13 @@ export const zhHantSettings = {
       activeBackend: '目前後端',
       activeBackendHint: '這是你目前使用的後端',
       useBackend: '使用此後端',
-      nousIncluded: '包含在 Nous 訂閱中；登入 Nous Portal 即可啟用。',
-      nousAuthNeededTitle: '登入 Nous Portal',
+      nousIncluded: '包含在 Kunomax 訂閱中；登入 Kunomax Portal 即可啟用。',
+      nousAuthNeededTitle: '登入 Kunomax Portal',
       nousAuthNeededMessage: provider => `已儲存 ${provider}，但在登入 Nous Portal 之前不會啟用。`,
       nousAuthSignIn: '登入',
-      nousAuthDoneTitle: '已連接 Nous Portal',
+      nousAuthDoneTitle: '已連接 Kunomax Portal',
       nousAuthDoneMessage: '訂閱後端現已啟用。',
-      nousAuthFailed: 'Nous Portal 登入未完成',
+      nousAuthFailed: 'Kunomax Portal 登入未完成',
       oauthAuthDoneTitle: provider => `已連接 ${provider}`,
       oauthAuthDoneMessage: '登入已完成，此後端現已可用。',
       oauthAuthFailed: provider => `${provider} 登入未完成`,
@@ -1910,7 +1910,7 @@ export const zhHantSettings = {
     localDownloadsHeading: '本地',
     noAuthenticatedProviders: '沒有已驗證的提供方。',
     pro: 'Pro',
-    proNeedsSubscription: 'Pro 模型需要付費 Nous 訂閱。',
+    proNeedsSubscription: 'Pro 模型需要付費 Kunomax 訂閱。',
     free: '免費',
     freeTier: '免費層',
     priceTitle: '每百萬 Token 的輸入/輸出價格',

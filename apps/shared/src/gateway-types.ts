@@ -360,7 +360,7 @@ export interface SessionUsageResponse {
   credits_usage_window?: boolean
   input?: number
   model?: string
-  // The route is Nous inference: the /topup CTA applies (the balance shows whenever Nous is signed in).
+  // The route is Kunomax inference: the /topup CTA applies (the balance shows whenever Kunomax is signed in).
   nous_route?: boolean
   output?: number
   total?: number

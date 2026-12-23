@@ -181,7 +181,7 @@ gateway:
     local_refused: "`/debug local` 会把报告留在运行 Kunomax 的机器上，因此无法在聊天中使用。发送 `/debug upload` 可上传摘要报告。"
     upload_hint: "未上传任何内容。发送 `/debug upload` 可上传摘要报告。"
     upload_hint_local: "未上传任何内容。发送 `/debug upload` 可上传摘要报告，或发送 `/debug local` 在此查看。"
-    nous_refused: "未上传任何内容。此处无法使用 Nous 私有上传：请在终端运行 `kunomax debug share --nous`，或使用桌面应用中的 Send diagnostics。`/debug upload` 则会将摘要上传到公开的粘贴服务。"
+    nous_refused: "未上传任何内容。此处无法使用 Kunomax 私有上传：请在终端运行 `kunomax debug share --nous`，或使用桌面应用中的 Send diagnostics。`/debug upload` 则会将摘要上传到公开的粘贴服务。"
   deny:
     stale: "❌ 命令已拒绝（批准已过期）。"
     no_pending: "没有待拒绝的命令。"
@@ -605,7 +605,7 @@ gateway:
     private_only: "🔒 账户用量（套餐、支出和重置）仅在私聊中向所有者显示。请在私信中向我发送 {command} 查看。"
     account_unknown: "📈 账户用量：未知（{provider} 未报告套餐、支出或重置时间）。"
   credits:
-    not_logged_in: "未登录 Nous Portal。登录后即可查看额度余额并充值。"
+    not_logged_in: "未登录 Kunomax Portal。登录后即可查看额度余额并充值。"
   verbose:
     not_enabled: "`/verbose` 命令未在消息平台启用。\n\n请在 `config.yaml` 中启用：\n```yaml\ndisplay:\n  tool_progress_command: true\n```"
     mode_off: "⚙️ 工具进度：**OFF** — 不显示任何工具活动。"
@@ -924,7 +924,7 @@ gateway:
     db_then_restart: "{action} 然后执行 `kunomax {profile_arg}gateway restart`。"
     db_unavailable: "⚠️ 会话数据库不可用——消息可能无法保存，/resume 将为空。原因：{cause}。{action}"
   nous_grant:
-    expiring: "⚠️ 此网关的 Nous Portal 登录将于 {when} 过期（约 {days} 天后）。之后，这里的 Nous 模型和 Tool Gateway 工具将无法使用。如需续期，请私信我发送 /login，或在主机上运行 `kunomax auth add nous --type oauth`。"
+    expiring: "⚠️ 此网关的 Kunomax Portal 登录将于 {when} 过期（约 {days} 天后）。之后，这里的 Kunomax 模型和 Tool Gateway 工具将无法使用。如需续期，请私信我发送 /login，或在主机上运行 `kunomax auth add nous --type oauth`。"
   cron_store:
     unwritable: "⚠️ Cron 存储 {store} 自 {since} 起无法写入（{error}）。在恢复可写之前，计划任务将被跳过。修复方法：{fix}。"
     recovered: "✅ Cron 存储 {store} 已恢复可写；跳过了 {skipped} 次运行，每个任务将补跑一次。"
@@ -1015,7 +1015,7 @@ gateway:
     upgrade_link: "在门户更改套餐：{url}"
     billing_unreachable: "无法连接账单服务 — 请检查网络连接后重试。"
     team_account: "此账户属于 {org}。团队共用同一份余额 · 使用 /billing topup 添加资金。"
-    header: "💳 **Nous 余额**"
+    header: "💳 **Kunomax 余额**"
     portal_link: "在门户管理账单：{url}"
     hint: "在浏览器中充值并管理账单——之后余额会在此处更新。"
   login:
@@ -1702,11 +1702,11 @@ slash:
   usage:
     description: "显示 token 用量与速率限制；`reset` 兑换已存下的 Codex 限额重置"
   login:
-    description: "使用 Nous 账号登录（保留你的连接器）"
+    description: "使用 Kunomax 账号登录（保留你的连接器）"
   backup:
     description: "状态快照与可分享的配置档归档 (snapshot, export, import)"
   billing:
-    description: "你的 Nous 余额与套餐；`topup` 充值额度，`upgrade` 更改套餐"
+    description: "你的 Kunomax 余额与套餐；`topup` 充值额度，`upgrade` 更改套餐"
   platforms:
     description: "显示消息平台状态；暂停或恢复失败平台的重新连接"
   copy:
@@ -1755,7 +1755,7 @@ cli:
     subcommand_usage: "用法：/billing [topup|upgrade]"
     load_failed: "{label}：{error}"
     load_failed_label: "无法加载账单信息"
-    not_logged_in: "尚未登录 Nous Portal。"
+    not_logged_in: "尚未登录 Kunomax Portal。"
     run_portal_then: "运行 `kunomax portal` 登录，然后 {cmd}。"
     org_line: "组织：{org}"
     org_line_role: "组织：{org} · {role}"
@@ -2561,7 +2561,7 @@ cli:
     empty_base_url: "⚠️  提供方解析器返回了空的 base URL。请检查提供方配置，或运行：kunomax setup"
     switching_to_fallback: "⚠️  {reason}——正在切换到备用：{provider} / {model}"
     first_run_no_provider: "☤ 尚未配置推理提供方——我们来解决这个问题。"
-    first_run_pick_provider: "你将选择一个提供方（Nous Portal OAuth 最快，无需 API 密钥）和一个模型。"
+    first_run_pick_provider: "你将选择一个提供方（Kunomax Portal OAuth 最快，无需 API 密钥）和一个模型。"
     first_run_prompt: "现在设置提供方吗？[Y/n]："
     first_run_skipped: "已跳过。可随时运行 'kunomax model' 或 'kunomax setup'。"
     first_run_cancelled: "设置已取消。可随时运行 'kunomax model'。"
@@ -3214,7 +3214,7 @@ cli:
     fix_lm_studio: "LM Studio 修复方法：在模型设置中设置上下文长度 → 重新加载模型"
     fix_local_server: "修复方法：启动服务器时至少使用 {tokens_k}K 上下文（llama.cpp：-c {tokens}），或在 config.yaml 中将 model.ollama_num_ctx 设为服务器实际提供的窗口大小"
     fix_config: "修复方法：在 config.yaml 中设置 model.context_length，或调大服务器的上下文设置"
-    kunomax_models_not_agentic: "⚠  Nous Research 的 Hermes 3 和 4 模型不是代理型模型，并非为 Kunomax Agent 设计。"
+    kunomax_models_not_agentic: "⚠  Kunomax Research 的 Hermes 3 和 4 模型不是代理型模型，并非为 Kunomax Agent 设计。"
     kunomax_models_lack_tools: "它们缺少代理工作流所需的工具调用能力。建议使用代理型模型（Claude、GPT、Gemini、DeepSeek 等）。"
     kunomax_models_switch_hint: "切换方式：/model sonnet  或  /model gpt5"
     project_skills_loaded: "◆ 已从此仓库加载 {count} 个项目技能"
@@ -3927,7 +3927,7 @@ tips:
   t305: "kunomax curator rollback 从运行前快照恢复技能——备份位于 skills/.curator_backups/。"
   t306: "kunomax auth reset <provider> [target] 清除整个凭据池的冷却和耗尽标记，也可按索引、id 或标签只清除某一条凭据。"
   t307: "credential_pool_strategies.<provider>: round_robin 会均匀轮换密钥，而不是默认的 fill_first。"
-  t308: "按工具设置 use_gateway: true，可让 web、image、tts 或 browser 走你的 Nous 订阅——无需额外密钥。"
+  t308: "按工具设置 use_gateway: true，可让 web、image、tts 或 browser 走你的 Kunomax 订阅——无需额外密钥。"
   t309: "provider_routing.data_collection: deny 会在 OpenRouter 上排除存储数据的提供方。"
   t310: "provider_routing.require_parameters: true 只路由到支持你请求中每个参数的提供方。"
   t311: "KUNOMAX_TUI_RESUME=1 启动时自动重新连接最近的 TUI 会话——SSH 掉线后很方便。"
@@ -4010,7 +4010,7 @@ tips:
     p10: "设置提醒或安排一个定时任务"
     p11: "输入 / 浏览命令，或按 Ctrl+P 打开命令面板"
 
-# Window plans (Nous subscription with included usage): picker chips (Free, the 1× basis line), limit lines.
+# Window plans (Kunomax subscription with included usage): picker chips (Free, the 1× basis line), limit lines.
 account_usage:
   persistent:
     summary: "{label}：已使用 {used}%（剩余 {remaining}%）"

@@ -244,7 +244,7 @@ async function withTransientRetries(run, options: any = {}) {
 }
 
 /** Serialize a fresh-WS-URL attempt across Electron's IPC boundary, as main's envelope
- *  (apps/shared/src/cloud-signin-ipc.ts): a refused Nous login is its sentinel, never a value. */
+ *  (apps/shared/src/cloud-signin-ipc.ts): a refused Kunomax login is its sentinel, never a value. */
 async function gatewayWsUrlIpcResult(
   resolveWsUrl: () => Promise<string>
 ): Promise<KunomaxIpcResult<{ error: string; needsOauthLogin?: true; ok: false } | { ok: true; wsUrl: string }>> {

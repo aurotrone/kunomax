@@ -162,14 +162,14 @@ export const frOverrides = {
       showAllMatches: 'Afficher tous les résultats',
       segmentNoMatch: (segment: string) => `Aucun résultat dans ${segment} : tous les résultats sont affichés.`,
       freeTierNote: 'Les connexions restent sur cet ordinateur jusqu’à ce que vous vous connectiez.',
-      signInLine: 'Connectez-vous à Nous pour utiliser les applications gérées.',
+      signInLine: 'Connectez-vous à Kunomax pour utiliser les applications gérées.',
       signIn: 'Se connecter',
       managedUnavailable: 'Les applications gérées ne sont pas encore disponibles pour ce compte.',
       writeFailed: 'Cette modification n’a pas été enregistrée.',
       refreshFailed: 'La liste des outils n’a pas été actualisée.',
       disconnectNoAccount: 'Kunomax n’a aucun compte à déconnecter ici. Actualisez la page et réessayez.',
       disconnectRefused:
-        'Nous ne peut pas supprimer cette connexion pour le moment. Désactivez plutôt l’application avec l’interrupteur, ou réessayez plus tard.'
+        'Kunomax ne peut pas supprimer cette connexion pour le moment. Désactivez plutôt l’application avec l’interrupteur, ou réessayez plus tard.'
     },
     add: {
       action: 'Ajouter le vôtre',
@@ -215,7 +215,7 @@ export const frOverrides = {
       appSwitch: (name: string) => `Kunomax peut utiliser ${name}`,
       providedByPlugin: (plugin: string) => `Fourni par le plugin ${plugin}`,
       openPlugins: "Ouvrir l'onglet Plugins",
-      nousLine: 'Les applications Nous suivent votre compte, pas le profil.',
+      nousLine: 'Les applications Kunomax suivent votre compte, pas le profil.',
       rulesReadOnly: 'Les règles ne peuvent pas être modifiées pour le moment.',
       rulesAppOff: (name: string) => `Activez ${name} pour modifier ses outils.`,
       rulesSignIn: 'Connectez-vous pour modifier ce que Kunomax peut faire ici.',
@@ -271,7 +271,7 @@ export const frOverrides = {
       remove: 'Supprimer',
       offTitle: (name: string) => `${name} est désactivé.`,
       offBody: "Activez-le avec l'interrupteur ci-dessus pour lire les outils qu'il apporte.",
-      signedOutTitle: 'Connectez-vous à Nous pour lire la liste des outils.',
+      signedOutTitle: 'Connectez-vous à Kunomax pour lire la liste des outils.',
       signedOutBody: 'Vos serveurs sur cet ordinateur ne sont pas affectés.',
       conflictTitle: "Quelqu'un a modifié cette règle pendant que vous l'éditiez.",
       conflictBody: (theyOff: number, theyOn: number) => {
@@ -602,9 +602,9 @@ export const frOverrides = {
   },
   ...frNotices,
   sendDiagnostics: {
-    title: 'Envoyer les diagnostics à Nous',
+    title: 'Envoyer les diagnostics à Kunomax',
     privacyNotice:
-      "Cela téléverse un paquet de débogage vers un stockage interne de Nous, et non vers un service de partage public. Il contient des informations système (système d'exploitation, versions, fournisseur et clés API configurées — jamais les clés elles-mêmes) ainsi que les journaux complets de l'agent, du gateway et du Desktop (jusqu'à 512 Ko chacun), susceptibles de contenir des conversations, des résultats d'outils et des chemins de fichiers. Les secrets sont expurgés avant l'envoi. Seuls le personnel de Nous et les modérateurs Discord autorisés peuvent consulter le paquet, qui est automatiquement supprimé après 14 jours.",
+      "Cela téléverse un paquet de débogage vers un stockage interne de Kunomax, et non vers un service de partage public. Il contient des informations système (système d'exploitation, versions, fournisseur et clés API configurées — jamais les clés elles-mêmes) ainsi que les journaux complets de l'agent, du gateway et du Desktop (jusqu'à 512 Ko chacun), susceptibles de contenir des conversations, des résultats d'outils et des chemins de fichiers. Les secrets sont expurgés avant l'envoi. Seuls le personnel de Kunomax et les modérateurs Discord autorisés peuvent consulter le paquet, qui est automatiquement supprimé après 14 jours.",
     upload: 'Envoyer',
     uploading: 'Envoi en cours…',
     cancel: 'Annuler',
@@ -620,7 +620,7 @@ export const frOverrides = {
     handoffLead: 'Poursuivez la discussion sur :',
     links: {
       github: 'Issues GitHub',
-      portal: 'Assistance du portail Nous',
+      portal: 'Assistance du portail Kunomax',
       discord: 'Discord'
     }
   },
@@ -947,7 +947,7 @@ export const frOverrides = {
           `${name} est installé, mais a besoin d'une clé pour fonctionner : ${vars}. Ajoutez-la maintenant, sinon les outils du plugin échoueront.`,
         verified: 'Vérifié',
         unverified: 'Non vérifié',
-        reviewedByNous: 'Examiné par Nous.',
+        reviewedByNous: 'Examiné par Kunomax.',
         installsAndEnables: profile => `S’installe pour ${profile} et s’active tout de suite.`,
         installsOnly: profile => `S’installe pour ${profile}.`,
         advanced: 'Avancé',
@@ -1558,10 +1558,10 @@ export const frOverrides = {
         conciseResponses: 'Demande quelques phrases courtes et faciles à dire (sans tableaux ni blocs de code) quand la réponse sera lue à voix haute. Désactivez pour traiter la dictée comme une saisie au clavier.',
         autoTts: "Lit automatiquement les réponses de l'assistant à voix haute.",
         voiceChatMode:
-          'chained : reconnaissance vocale → Kunomax → synthèse vocale avec les fournisseurs ci-dessous. gpt-live : un modèle vocal OpenAI full-duplex écoute et parle, et confie chaque vraie demande à Kunomax — le modèle que vous avez sélectionné répond avec l’ensemble des outils. Fonctionne avec votre connexion ChatGPT ou une clé API OpenAI (avec la clé, la couche vocale est facturée 0,05 $ par minute) ; les comptes ci-dessous choisissent lequel. En mode Auto, gpt-live utilise d’abord la connexion, puis la clé, et en dernier vos crédits Nous (compte Nous avec accès payant, facturés à la seconde), y compris quand les autres ne peuvent pas prendre l’appel.',
+          'chained : reconnaissance vocale → Kunomax → synthèse vocale avec les fournisseurs ci-dessous. gpt-live : un modèle vocal OpenAI full-duplex écoute et parle, et confie chaque vraie demande à Kunomax — le modèle que vous avez sélectionné répond avec l’ensemble des outils. Fonctionne avec votre connexion ChatGPT ou une clé API OpenAI (avec la clé, la couche vocale est facturée 0,05 $ par minute) ; les comptes ci-dessous choisissent lequel. En mode Auto, gpt-live utilise d’abord la connexion, puis la clé, et en dernier vos crédits Kunomax (compte Kunomax avec accès payant, facturés à la seconde), y compris quand les autres ne peuvent pas prendre l’appel.',
         gptLive: {
           model:
-            'Modèle vocal en direct d’OpenAI. Laissez vide pour utiliser gpt-live-1.2 avec les crédits Nous et gpt-live-1.1 avec une clé API OpenAI ; une connexion ChatGPT utilise toujours son propre modèle. gpt-live-1 est obsolète.',
+            'Modèle vocal en direct d’OpenAI. Laissez vide pour utiliser gpt-live-1.2 avec les crédits Kunomax et gpt-live-1.1 avec une clé API OpenAI ; une connexion ChatGPT utilise toujours son propre modèle. gpt-live-1 est obsolète.',
           voice: 'Voix du mode GPT-Live. Les identifiants de voix personnalisés sont acceptés.',
           instructions:
             'Phrases supplémentaires pour la personnalité vocale en direct (ton, rythme, langue). Kunomax conserve son propre prompt système.'
@@ -2136,13 +2136,13 @@ export const frOverrides = {
       usageLabel: (label: string) => `Utilisation ${label}`,
   freeTier: {
         signIn: 'Se connecter',
-        title: 'Vous utilisez l’offre gratuite Nous',
-        message: 'Connectez-vous avec un compte Nous pour débloquer davantage de modèles et d’outils.',
+        title: 'Vous utilisez l’offre gratuite Kunomax',
+        message: 'Connectez-vous avec un compte Kunomax pour débloquer davantage de modèles et d’outils.',
         caption:
           'Fonctionne avec nous/welcome, connecteurs inclus. La connexion conserve vos connecteurs et ajoute les outils qui nécessitent un compte ainsi que tous les autres modèles.',
-        name: 'Nous · offre gratuite',
+        name: 'Kunomax · offre gratuite',
         footnote:
-          'L’offre gratuite n’a ni solde ni rien à payer. Le paiement et l’utilisation apparaissent une fois connecté avec un compte Nous.',
+          'L’offre gratuite n’a ni solde ni rien à payer. Le paiement et l’utilisation apparaissent une fois connecté avec un compte Kunomax.',
         plan: 'Offre gratuite',
         model: 'Modèle',
         connectors: 'Connecteurs',
@@ -2260,9 +2260,9 @@ export const frOverrides = {
       state: {
         notice: {
           loggedOut: {
-            title: 'Connectez votre compte Nous',
+            title: 'Connectez votre compte Kunomax',
             message:
-              'Connectez-vous avec votre compte Nous pour voir ici votre solde, votre offre et votre utilisation.',
+              'Connectez-vous avec votre compte Kunomax pour voir ici votre solde, votre offre et votre utilisation.',
             action: 'Se connecter'
           },
           openPortal: 'Ouvrir le portail ↗',
@@ -2513,7 +2513,7 @@ export const frOverrides = {
     backup: {
       sourceChanged: 'L’adresse source a changé ou n’a pas pu être vérifiée. Recommencez pour confirmer la source avant le transfert.',
       allowAccessTitle: 'Autoriser l’accès à vos machines Kunomax Cloud',
-      allowAccessHelp: 'Vous êtes connecté à Nous Portal. Autorisez une fois ce Kunomax à ouvrir vos machines Kunomax Cloud, et elles apparaîtront ici.',
+      allowAccessHelp: 'Vous êtes connecté à Kunomax Portal. Autorisez une fois ce Kunomax à ouvrir vos machines Kunomax Cloud, et elles apparaîtront ici.',
       allowAccess: 'Autoriser l’accès à vos machines Kunomax Cloud',
       machinesNotListed: 'Impossible de lister vos machines cloud pour le moment.',
       newAgentTitle: 'Nouvelle machine cloud',
@@ -2563,14 +2563,14 @@ export const frOverrides = {
       activeBackend: 'Actif',
       activeBackendHint: "Il s'agit de votre backend actif",
       useBackend: 'Utiliser ce backend',
-      nousIncluded: 'Inclus avec un abonnement Nous — connectez-vous au portail Nous pour activer.',
-      nousAuthNeededTitle: 'Se connecter au portail Nous',
+      nousIncluded: 'Inclus avec un abonnement Kunomax — connectez-vous au portail Kunomax pour activer.',
+      nousAuthNeededTitle: 'Se connecter au portail Kunomax',
       nousAuthNeededMessage: provider =>
         `${provider} est enregistré mais ne s'activera pas tant que vous ne vous serez pas connecté au portail Nous.`,
       nousAuthSignIn: 'Se connecter',
-      nousAuthDoneTitle: 'Portail Nous connecté',
+      nousAuthDoneTitle: 'Portail Kunomax connecté',
       nousAuthDoneMessage: "Vos backends d'abonnement sont maintenant actifs.",
-      nousAuthFailed: "La connexion au portail Nous n'a pas été terminée",
+      nousAuthFailed: "La connexion au portail Kunomax n'a pas été terminée",
       nousAuthFailedMessage: 'Réessayez.',
       nousAuthTryAgain: 'Réessayer',
       oauthAuthDoneTitle: provider => `${provider} connecté`,
@@ -2675,11 +2675,11 @@ export const frOverrides = {
   },
   skills: {
     inventoryScopeHint:
-      'Les installations concernent l’agent et l’ordinateur sélectionnés. L’activation des outils et les réglages propres à chaque agent se gèrent dans ses paramètres. Les comptes de connecteurs hébergés sont partagés par les agents utilisant le même compte Nous.',
+      'Les installations concernent l’agent et l’ordinateur sélectionnés. L’activation des outils et les réglages propres à chaque agent se gèrent dans ses paramètres. Les comptes de connecteurs hébergés sont partagés par les agents utilisant le même compte Kunomax.',
     agentScopeHint:
       'Les modifications s’appliquent uniquement à cet agent. Les conversations existantes conservent leurs outils actuels.',
     toolSecretsHint:
-      'Clés API, points de terminaison et fournisseurs utilisés par cet agent. Les connexions aux fournisseurs peuvent être partagées entre agents ; les comptes de connecteurs hébergés sont partagés par les agents utilisant le même compte Nous.',
+      'Clés API, points de terminaison et fournisseurs utilisés par cet agent. Les connexions aux fournisseurs peuvent être partagées entre agents ; les comptes de connecteurs hébergés sont partagés par les agents utilisant le même compte Kunomax.',
     openAgentSettings: 'Paramètres du profil',
     openToolLibrary: 'Parcourir la bibliothèque d’outils',
     remotePluginHint:
@@ -3156,15 +3156,15 @@ export const frOverrides = {
       backupDesc: 'Archiver en zip la configuration, les mémoires, les skills et les sessions',
       debugShare: 'Partage de débogage',
       debugShareDesc:
-        'Envoyer un paquet de débogage avec les journaux complets en privé à l’équipe Nous (pas de paste public ; suppression automatique après 14 jours)',
-      debugShareConfirm: 'Envoyer le rapport de débogage en privé à l’équipe Nous ?',
+        'Envoyer un paquet de débogage avec les journaux complets en privé à l’équipe Kunomax (pas de paste public ; suppression automatique après 14 jours)',
+      debugShareConfirm: 'Envoyer le rapport de débogage en privé à l’équipe Kunomax ?',
       debugShareConfirmDesc:
-        'Téléverse un paquet de débogage vers le stockage interne de Nous, pas vers un paste public. Il contient des informations système (OS, versions de Python et de Kunomax, fournisseur, clés d’API configurées, jamais les clés elles-mêmes) et les journaux complets de l’agent, du service Kunomax et du Desktop (jusqu’à 512 Ko chacun, plus les journaux de mise à jour s’ils existent), qui contiennent probablement du contenu de conversation, des sorties d’outils et des chemins de fichiers. Les secrets sont masqués avant l’envoi. Seuls le personnel de Nous et les modérateurs Discord autorisés peuvent le consulter, et il est supprimé automatiquement après 14 jours.',
-      debugShareSend: 'Envoyer à Nous',
-      debugShareRunning: 'Envoi à Nous...',
-      debugShareSent: 'Envoyé en privé à l’équipe Nous',
+        'Téléverse un paquet de débogage vers le stockage interne de Kunomax, pas vers un paste public. Il contient des informations système (OS, versions de Python et de Kunomax, fournisseur, clés d’API configurées, jamais les clés elles-mêmes) et les journaux complets de l’agent, du service Kunomax et du Desktop (jusqu’à 512 Ko chacun, plus les journaux de mise à jour s’ils existent), qui contiennent probablement du contenu de conversation, des sorties d’outils et des chemins de fichiers. Les secrets sont masqués avant l’envoi. Seuls le personnel de Kunomax et les modérateurs Discord autorisés peuvent le consulter, et il est supprimé automatiquement après 14 jours.',
+      debugShareSend: 'Envoyer à Kunomax',
+      debugShareRunning: 'Envoi à Kunomax...',
+      debugShareSent: 'Envoyé en privé à l’équipe Kunomax',
       debugShareSentDesc:
-        'Seul le personnel de Nous peut ouvrir ce lien. Partagez-le, ou l’identifiant de référence, dans votre fil d’assistance. Le paquet est supprimé automatiquement après 14 jours.',
+        'Seul le personnel de Kunomax peut ouvrir ce lien. Partagez-le, ou l’identifiant de référence, dans votre fil d’assistance. Le paquet est supprimé automatiquement après 14 jours.',
       debugShareViewLink: 'Lien réservé à l’équipe',
       debugShareReference: 'Identifiant de référence',
       debugShareFailed: 'Échec du partage de débogage',
@@ -3344,8 +3344,8 @@ export const frOverrides = {
       qrAlt: (platform: string) => `Code QR du bot ${platform} partagé`,
       managed: 'Géré par Team Gateway',
       managedNote: (platform: string) => `Team Gateway assure la messagerie sur cette instance : le gateway désactive donc la connexion directe ${platform} à chaque démarrage. Pour l’utiliser en plus du relais, définissez GATEWAY_RELAY_ALLOW_DIRECT_PLATFORMS=true dans l’environnement du gateway (une connexion directe empêche l’instance de descendre à zéro et peut livrer les messages deux fois).`,
-      managedIntro: 'Les comptes de cet agent se lient depuis Nous Portal.',
-      openPortal: 'Lier des comptes dans Nous Portal',
+      managedIntro: 'Les comptes de cet agent se lient depuis Kunomax Portal.',
+      openPortal: 'Lier des comptes dans Kunomax Portal',
       noNewAccount: (platform: string) =>
         `Le code n’est plus actif et aucun nouveau compte n’est apparu. Si votre compte ${platform} n’est pas listé, obtenez un nouveau code et réessayez.`
     },
@@ -4178,33 +4178,33 @@ export const frOverrides = {
     voiceEngine: 'Moteur de conversation vocale',
     voiceEngineChained: 'Reconnaissance vocale + voix Kunomax',
     voiceEngineLive: 'GPT-Live (duplex intégral, délègue à Kunomax)',
-    voiceEngineLiveNeedsKey: 'GPT-Live : connectez-vous à Nous ou ChatGPT, ou ajoutez une clé API OpenAI',
+    voiceEngineLiveNeedsKey: 'GPT-Live : connectez-vous à Kunomax ou ChatGPT, ou ajoutez une clé API OpenAI',
     voiceEngineGeminiLive: 'Gemini Live (duplex intégral, délègue à Kunomax)',
     voiceEngineGeminiLiveNeedsKey: 'Gemini Live : ajoutez une clé API Gemini',
-    voiceEngineNotInNous: 'GPT-Live utilise votre compte Nous (accès payant), votre connexion ChatGPT ou une clé OpenAI ; les autres voix en direct utilisent votre propre compte xAI, Google ou ElevenLabs. La transcription + la voix Kunomax fonctionnent avec Nous.',
-    voiceAccessDescription: 'Les voix en direct utilisent votre abonnement, votre propre clé API ou (GPT-Live) votre compte Nous. En Auto, votre abonnement passe en premier, puis votre clé API, puis vos crédits Nous, chacun quand le précédent ne peut pas prendre l’appel.',
+    voiceEngineNotInNous: 'GPT-Live utilise votre compte Kunomax (accès payant), votre connexion ChatGPT ou une clé OpenAI ; les autres voix en direct utilisent votre propre compte xAI, Google ou ElevenLabs. La transcription + la voix Kunomax fonctionnent avec Kunomax.',
+    voiceAccessDescription: 'Les voix en direct utilisent votre abonnement, votre propre clé API ou (GPT-Live) votre compte Kunomax. En Auto, votre abonnement passe en premier, puis votre clé API, puis vos crédits Kunomax, chacun quand le précédent ne peut pas prendre l’appel.',
     voiceAccessUse: engine => `${engine} utilise`,
     voiceAccessAuto: 'Abonnement d\'abord, puis clé API',
-    voiceAccessAutoNous: 'Abonnement d’abord, puis clé API, puis Nous',
+    voiceAccessAutoNous: 'Abonnement d’abord, puis clé API, puis Kunomax',
     voiceAccessSubscriptionOnly: 'Abonnement uniquement',
     voiceAccessApiKeyOnly: vendor => `Clé API ${vendor} uniquement`,
-    voiceAccessNousOnly: 'Crédits Nous uniquement',
+    voiceAccessNousOnly: 'Crédits Kunomax uniquement',
     voiceAccessSignedIn: account => `Connexion ${account} : active`,
     voiceAccessNotSignedIn: account => `Connexion ${account} : non connectée`,
     voiceAccessNoSubscription: (engine, vendor) => `${engine} n’a pas d’option de connexion : il fonctionne avec votre clé API ${vendor}.`,
     voiceAccessKeyAdded: vendor => `Clé API ${vendor} : ajoutée`,
     voiceAccessKeyMissing: vendor => `Clé API ${vendor} : non ajoutée`,
-    voiceAccessNous: held => (held ? 'Crédits Nous : disponibles (compte Nous payant)' : 'Crédits Nous : indisponibles (compte Nous payant requis)'),
-    voiceAccessNousRefresh: 'Crédits Nous : votre connexion Nous sera actualisée au début d’un appel',
+    voiceAccessNous: held => (held ? 'Crédits Kunomax : disponibles (compte Kunomax payant)' : 'Crédits Kunomax : indisponibles (compte Kunomax payant requis)'),
+    voiceAccessNousRefresh: 'Crédits Kunomax : votre connexion Kunomax sera actualisée au début d’un appel',
     voiceAccessAddKey: 'Ajouter une clé API',
     voiceAccessNextSubscription: account => `Prochain appel : votre forfait ${account}`,
     voiceAccessNextChain: steps => `Prochain appel : ${steps}, chacun quand le précédent ne peut pas prendre l’appel`,
     voiceAccessThen: (before, after) => `${before}, puis ${after}`,
     voiceAccessStepPlan: account => `votre forfait ${account}`,
     voiceAccessStepApiKey: vendor => `votre clé API ${vendor}`,
-    voiceAccessStepNous: 'vos crédits Nous',
+    voiceAccessStepNous: 'vos crédits Kunomax',
     voiceAccessNextApiKey: vendor => `Prochain appel : votre clé API ${vendor} (facturée à la minute)`,
-    voiceAccessNextNous: 'Prochain appel : vos crédits Nous (facturés à la seconde)',
+    voiceAccessNextNous: 'Prochain appel : vos crédits Kunomax (facturés à la seconde)',
     voiceAccessNextNone: 'Prochain appel : pas encore disponible.',
     voiceAccessNextPinned: 'Prochain appel : indisponible avec ce choix. Connectez-vous ou choisissez une autre option ci-dessus.',
     voiceEngineChangeFailed: 'Impossible de changer le moteur de conversation vocale',
@@ -4849,21 +4849,21 @@ export const frOverrides = {
       'Là où vos agents travaillent sur cet ordinateur, et les dossiers que Kunomax examine pour trouver des projets.'
   },
   freeTier: {
-    providerRowTitle: 'Nous · offre gratuite',
-    providerRowPitch: 'Connectez-vous avec un compte Nous pour débloquer davantage de modèles et outils.',
+    providerRowTitle: 'Kunomax · offre gratuite',
+    providerRowPitch: 'Connectez-vous avec un compte Kunomax pour débloquer davantage de modèles et outils.',
     readyTitle: 'Kunomax est prêt.',
     readyCaption: 'Gratuit · connecteurs inclus',
     begin: 'Commencer',
-    signInInstead: 'Se connecter plutôt avec un compte Nous',
+    signInInstead: 'Se connecter plutôt avec un compte Kunomax',
     otherProviders: 'Autres fournisseurs',
-    stripTitle: "L'inférence Nous gratuite et les connecteurs sont maintenant disponibles.",
-    stripBody: 'Ouvrez le sélecteur de modèle pour les essayer ou connectez-vous avec un compte Nous.',
+    stripTitle: "L'inférence Kunomax gratuite et les connecteurs sont maintenant disponibles.",
+    stripBody: 'Ouvrez le sélecteur de modèle pour les essayer ou connectez-vous avec un compte Kunomax.',
     openModelPicker: 'Ouvrir le sélecteur de modèle',
     dismiss: 'Fermer',
-    providerName: 'Nous',
+    providerName: 'Kunomax',
     statusLabel: model => `Nous · ${model}`,
     signIn: 'Se connecter',
-    signInHeading: 'Connectez-vous avec un compte Nous pour débloquer davantage de modèles et outils.',
+    signInHeading: 'Connectez-vous avec un compte Kunomax pour débloquer davantage de modèles et outils.',
     settingUp: "Configuration de l'inférence gratuite…",
     finishInBrowser: 'Terminez dans votre navigateur',
     doNotShare: 'Ne partagez pas ce code.',
@@ -4889,33 +4889,33 @@ export const frOverrides = {
     busyBody: wait =>
       `Kunomax n'a pas pu terminer votre connexion car le service Nous est occupé. Réessayez dans ${wait}. Votre session reste disponible entre-temps.`,
     unreachableBody:
-      "Kunomax n'a pas pu joindre le service Nous pour terminer votre connexion. Vérifiez votre connexion Internet et réessayez. Votre session reste disponible.",
+      "Kunomax n'a pas pu joindre le service Kunomax pour terminer votre connexion. Vérifiez votre connexion Internet et réessayez. Votre session reste disponible.",
     alreadySignedInHeading: 'Déjà connecté.',
-    alreadySignedInBody: 'Cette installation Kunomax est déjà connectée à un compte Nous.',
+    alreadySignedInBody: 'Cette installation Kunomax est déjà connectée à un compte Kunomax.',
     offer: {
       heading: 'Continuez avec Kunomax',
-      body: 'Vous utilisez le quota gratuit. Si vous continuez à utiliser Kunomax, vous allez commencer à atteindre des limites. Connectez-vous avec un compte Nous gratuit pour obtenir un quota plus important.',
+      body: 'Vous utilisez le quota gratuit. Si vous continuez à utiliser Kunomax, vous allez commencer à atteindre des limites. Connectez-vous avec un compte Kunomax gratuit pour obtenir un quota plus important.',
       signIn: 'Se connecter',
       notNow: 'Pas maintenant'
     },
     setupFailed: {
       gateClosed:
-        'Cette version de Kunomax ne peut pas démarrer sans compte Nous. Connectez-vous ou créez-en un gratuitement en une minute.',
+        'Cette version de Kunomax ne peut pas démarrer sans compte Kunomax. Connectez-vous ou créez-en un gratuitement en une minute.',
       paused:
         "L'utilisation de Kunomax sans connexion est momentanément suspendue. Kunomax continuera à vérifier. La connexion est gratuite et vous permet de continuer immédiatement.",
       rateLimited: wait =>
         `Beaucoup de personnes démarrent en ce moment ; Kunomax réessaiera dans ${wait}. La connexion est gratuite et évite l'attente.`,
       unreachable:
-        "Kunomax n'a pas pu joindre le service Nous. Vérifiez votre connexion Internet, puis appuyez sur Réessayer. Vous pouvez aussi connecter un autre fournisseur.",
+        "Kunomax n'a pas pu joindre le service Kunomax. Vérifiez votre connexion Internet, puis appuyez sur Réessayer. Vous pouvez aussi connecter un autre fournisseur.",
       serverError:
-        'Le service Nous a rencontré un problème. Réessayez dans un instant ou connectez un autre fournisseur.',
+        'Le service Kunomax a rencontré un problème. Réessayez dans un instant ou connectez un autre fournisseur.',
       powRequired:
-        "Le serveur Nous a demandé une preuve de travail qui n'est pas encore gérée par votre Agent. Connectez-vous ou créez un compte Nous gratuit pour continuer.",
+        "Le serveur Kunomax a demandé une preuve de travail qui n'est pas encore gérée par votre Agent. Connectez-vous ou créez un compte Kunomax gratuit pour continuer.",
       locked:
-        'Cette session ne peut pas continuer sans connexion. Connectez-vous ou créez un compte Nous gratuit pour poursuivre.',
+        'Cette session ne peut pas continuer sans connexion. Connectez-vous ou créez un compte Kunomax gratuit pour poursuivre.',
       generic:
         "Kunomax n'a pas pu configurer l'accès gratuit sans connexion. Connectez-vous gratuitement ou choisissez un autre fournisseur.",
-      signInBelow: 'La connexion est gratuite. Choisissez Nous ci-dessous.',
+      signInBelow: 'La connexion est gratuite. Choisissez Kunomax ci-dessous.',
       tryAgain: 'Réessayer',
       retrying: 'Nouvelle tentative…'
     }
@@ -4933,7 +4933,7 @@ export const frOverrides = {
     localDownloadsHeading: 'Local',
     noAuthenticatedProviders: 'Aucun fournisseur authentifié.',
     pro: 'Pro',
-    proNeedsSubscription: 'Les modèles Pro nécessitent un abonnement payant Nous.',
+    proNeedsSubscription: 'Les modèles Pro nécessitent un abonnement payant Kunomax.',
     free: 'Gratuit',
     freeTier: 'Gratuit',
     priceTitle: 'Prix entrant / sortant par million de jetons',
@@ -5567,11 +5567,11 @@ export const frOverrides = {
         },
         free_tier_disabled: {
           title: 'Connectez-vous pour continuer',
-          body: 'Connectez-vous avec un compte Nous gratuit pour continuer.'
+          body: 'Connectez-vous avec un compte Kunomax gratuit pour continuer.'
         },
         free_tier_rate_limited: {
           title: 'Quota gratuit épuisé',
-          body: 'Connectez-vous ou inscrivez-vous sur Nous Portal pour continuer, ou connectez un autre fournisseur.'
+          body: 'Connectez-vous ou inscrivez-vous sur Kunomax Portal pour continuer, ou connectez un autre fournisseur.'
         },
         free_tier_at_capacity: {
           title: 'Offre gratuite très sollicitée',
@@ -5579,11 +5579,11 @@ export const frOverrides = {
         },
         free_tier_model_not_free: {
           title: 'Ce modèle nécessite une connexion',
-          body: 'Kunomax utilise le modèle gratuit pour le moment. Connectez-vous avec un compte Nous gratuit pour accéder à plus de modèles.'
+          body: 'Kunomax utilise le modèle gratuit pour le moment. Connectez-vous avec un compte Kunomax gratuit pour accéder à plus de modèles.'
         },
         free_tier_route: {
           title: 'Modèle gratuit injoignable',
-          body: 'Connectez-vous avec un compte Nous gratuit ou vérifiez le paramètre NOUS_INFERENCE_BASE_URL.'
+          body: 'Connectez-vous avec un compte Kunomax gratuit ou vérifiez le paramètre NOUS_INFERENCE_BASE_URL.'
         },
         free_tier_outage: {
           title: 'Modèle gratuit en difficulté',
@@ -5591,7 +5591,7 @@ export const frOverrides = {
         },
         free_tier_refused: {
           title: 'Connectez-vous pour continuer',
-          body: 'La connexion avec un compte Nous est gratuite.'
+          body: 'La connexion avec un compte Kunomax est gratuite.'
         },
         usage_window: {
           title: 'Usage inclus épuisé',
@@ -5647,7 +5647,7 @@ export const frOverrides = {
       errorOpenKunomaxFolderFailed: "Impossible d'ouvrir le dossier Kunomax",
       errorUpdateApiKey: 'Mettre à jour la clé API',
       errorSignInAgain: provider => `Se reconnecter à ${provider}`,
-      errorSignInFreeTier: 'Se connecter ou s’inscrire sur Nous Portal',
+      errorSignInFreeTier: 'Se connecter ou s’inscrire sur Kunomax Portal',
       errorOauthExpired: provider =>
         `Votre connexion à ${provider} a expiré ou a été révoquée. Reconnectez-vous pour continuer la conversation.`,
       errorOpenLogs: 'Ouvrir les journaux',

@@ -161,7 +161,7 @@ export const deOverrides = {
       showAllMatches: 'Alle Treffer anzeigen',
       segmentNoMatch: (segment: string) => `Kein Treffer in ${segment}, daher werden alle Treffer angezeigt.`,
       freeTierNote: 'Verbindungen bleiben auf diesem Computer, bis Sie sich anmelden.',
-      signInLine: 'Melden Sie sich bei Nous an, um verwaltete Apps zu nutzen.',
+      signInLine: 'Melden Sie sich bei Kunomax an, um verwaltete Apps zu nutzen.',
       signIn: 'Anmelden',
       managedUnavailable: 'Verwaltete Apps sind für dieses Konto noch nicht verfügbar.',
       writeFailed: 'Diese Änderung wurde nicht gespeichert.',
@@ -169,7 +169,7 @@ export const deOverrides = {
       disconnectNoAccount:
         'Kunomax hat hier kein Konto zum Trennen. Aktualisieren Sie die Seite und versuchen Sie es erneut.',
       disconnectRefused:
-        'Nous kann diese Anmeldung gerade nicht entfernen. Schalten Sie die App stattdessen mit dem Schalter aus oder versuchen Sie es später erneut.'
+        'Kunomax kann diese Anmeldung gerade nicht entfernen. Schalten Sie die App stattdessen mit dem Schalter aus oder versuchen Sie es später erneut.'
     },
     add: {
       action: 'Eigenen hinzufügen',
@@ -215,7 +215,7 @@ export const deOverrides = {
       appSwitch: (name: string) => `Kunomax darf ${name} verwenden`,
       providedByPlugin: (plugin: string) => `Bereitgestellt vom Plugin ${plugin}`,
       openPlugins: 'Tab „Plugins“ öffnen',
-      nousLine: 'Nous-Apps folgen Ihrem Konto, nicht dem Profil.',
+      nousLine: 'Kunomax-Apps folgen Ihrem Konto, nicht dem Profil.',
       rulesReadOnly: 'Die Regeln können gerade nicht geändert werden.',
       rulesAppOff: (name: string) => `Schalten Sie ${name} ein, um die Tools zu ändern.`,
       rulesSignIn: 'Melden Sie sich an, um festzulegen, was Kunomax hier darf.',
@@ -272,7 +272,7 @@ export const deOverrides = {
       remove: 'Entfernen',
       offTitle: (name: string) => `${name} ist aus.`,
       offBody: 'Schalten Sie ihn mit dem Schalter oben ein, um seine Tools zu laden.',
-      signedOutTitle: 'Melden Sie sich bei Nous an, um die Tool-Liste zu laden.',
+      signedOutTitle: 'Melden Sie sich bei Kunomax an, um die Tool-Liste zu laden.',
       signedOutBody: 'Ihre Server auf diesem Computer sind nicht betroffen.',
       conflictTitle: 'Jemand hat diese Regel geändert, während Sie sie bearbeitet haben.',
       conflictBody: (theyOff: number, theyOn: number) => {
@@ -602,9 +602,9 @@ export const deOverrides = {
   },
   ...deNotices,
   sendDiagnostics: {
-    title: 'Diagnosedaten an Nous senden',
+    title: 'Diagnosedaten an Kunomax senden',
     privacyNotice:
-      'Damit laden Sie ein Debug-Paket in den internen Nous-Speicher hoch (kein öffentliches Paste). Es enthält Systeminfos (Betriebssystem, Versionen, Provider, welche API-Keys konfiguriert sind – niemals die Keys selbst) sowie vollständige Agent-, Gateway- und Desktop-Logs (bis zu 512 KB je Datei), die sehr wahrscheinlich Gesprächsinhalte, Tool-Ausgaben und Dateipfade enthalten. Geheimnisse werden vor dem Upload geschwärzt. Das Paket ist nur für Nous-Mitarbeitende und freigeschaltete Discord-Moderatoren einsehbar und wird nach 14 Tagen automatisch gelöscht.',
+      'Damit laden Sie ein Debug-Paket in den internen Kunomax-Speicher hoch (kein öffentliches Paste). Es enthält Systeminfos (Betriebssystem, Versionen, Provider, welche API-Keys konfiguriert sind – niemals die Keys selbst) sowie vollständige Agent-, Gateway- und Desktop-Logs (bis zu 512 KB je Datei), die sehr wahrscheinlich Gesprächsinhalte, Tool-Ausgaben und Dateipfade enthalten. Geheimnisse werden vor dem Upload geschwärzt. Das Paket ist nur für Kunomax-Mitarbeitende und freigeschaltete Discord-Moderatoren einsehbar und wird nach 14 Tagen automatisch gelöscht.',
     upload: 'Hochladen',
     uploading: 'Wird hochgeladen…',
     cancel: 'Abbrechen',
@@ -620,7 +620,7 @@ export const deOverrides = {
     handoffLead: 'Diskussion hier fortsetzen:',
     links: {
       github: 'GitHub Issues',
-      portal: 'Nous-Portal-Support',
+      portal: 'Kunomax-Portal-Support',
       discord: 'Discord'
     }
   },
@@ -945,7 +945,7 @@ export const deOverrides = {
           `${name} ist installiert, benötigt aber einen Schlüssel, um zu funktionieren: ${vars}. Fügen Sie ihn jetzt hinzu, sonst schlagen die Tools des Plugins fehl.`,
         verified: 'Verifiziert',
         unverified: 'Nicht verifiziert',
-        reviewedByNous: 'Von Nous geprüft.',
+        reviewedByNous: 'Von Kunomax geprüft.',
         installsAndEnables: profile => `Wird für ${profile} installiert und sofort eingeschaltet.`,
         installsOnly: profile => `Wird für ${profile} installiert.`,
         advanced: 'Erweitert',
@@ -1551,10 +1551,10 @@ export const deOverrides = {
         conciseResponses: 'Bittet um wenige kurze, sprechbare Sätze (keine Tabellen oder Codeblöcke), wenn die Antwort vorgelesen wird. Ausschalten, um Diktat wie getippte Eingabe zu behandeln.',
         autoTts: 'Assistentenantworten automatisch vorlesen.',
         voiceChatMode:
-          'chained: Sprache zu Text → Kunomax → Text zu Sprache mit den Anbietern unten. gpt-live: Ein Vollduplex-Sprachmodell von OpenAI hört zu und spricht und übergibt jede echte Anfrage an Kunomax – das von Ihnen gewählte Modell antwortet mit allen Tools. Läuft über deine ChatGPT-Anmeldung oder einen OpenAI-API-Schlüssel (die Sprachschicht kostet dann 0,05 $ pro Minute); die Konten unten legen fest, was genutzt wird. Unter Auto läuft gpt-live zuerst über die Anmeldung, dann über den Schlüssel und zuletzt über dein Nous-Guthaben (Nous-Konto mit bezahltem Zugang, sekundengenau abgerechnet), auch wenn die anderen den Anruf nicht übernehmen können.',
+          'chained: Sprache zu Text → Kunomax → Text zu Sprache mit den Anbietern unten. gpt-live: Ein Vollduplex-Sprachmodell von OpenAI hört zu und spricht und übergibt jede echte Anfrage an Kunomax – das von Ihnen gewählte Modell antwortet mit allen Tools. Läuft über deine ChatGPT-Anmeldung oder einen OpenAI-API-Schlüssel (die Sprachschicht kostet dann 0,05 $ pro Minute); die Konten unten legen fest, was genutzt wird. Unter Auto läuft gpt-live zuerst über die Anmeldung, dann über den Schlüssel und zuletzt über dein Kunomax-Guthaben (Kunomax-Konto mit bezahltem Zugang, sekundengenau abgerechnet), auch wenn die anderen den Anruf nicht übernehmen können.',
         gptLive: {
           model:
-            'OpenAI-Live-Sprachmodell. Leer lassen, um mit Nous-Guthaben gpt-live-1.2 und mit einem OpenAI-API-Schlüssel gpt-live-1.1 zu nutzen; eine ChatGPT-Anmeldung nutzt immer ihr eigenes Modell. gpt-live-1 ist veraltet.',
+            'OpenAI-Live-Sprachmodell. Leer lassen, um mit Kunomax-Guthaben gpt-live-1.2 und mit einem OpenAI-API-Schlüssel gpt-live-1.1 zu nutzen; eine ChatGPT-Anmeldung nutzt immer ihr eigenes Modell. gpt-live-1 ist veraltet.',
           voice: 'Stimme für den GPT-Live-Modus. Eigene Stimm-IDs werden akzeptiert.',
           instructions:
             'Zusätzliche Sätze für die Live-Sprachpersona (Ton, Tempo, Sprache). Kunomax behält seinen eigenen System-Prompt.'
@@ -2131,13 +2131,13 @@ export const deOverrides = {
       usageLabel: (label: string) => `${label}-Nutzung`,
   freeTier: {
         signIn: 'Anmelden',
-        title: 'Sie nutzen den kostenlosen Nous-Tarif',
-        message: 'Melden Sie sich mit einem Nous-Konto an, um weitere Modelle und Tools freizuschalten.',
+        title: 'Sie nutzen den kostenlosen Kunomax-Tarif',
+        message: 'Melden Sie sich mit einem Kunomax-Konto an, um weitere Modelle und Tools freizuschalten.',
         caption:
           'Läuft mit nous/welcome, Konnektoren inklusive. Nach der Anmeldung bleiben Ihre Konnektoren erhalten, und Sie erhalten die kontopflichtigen Tools sowie alle weiteren Modelle.',
-        name: 'Nous · kostenloser Tarif',
+        name: 'Kunomax · kostenloser Tarif',
         footnote:
-          'Der kostenlose Tarif hat kein Guthaben und nichts zu bezahlen. Zahlung und Nutzung werden angezeigt, sobald Sie sich mit einem Nous-Konto anmelden.',
+          'Der kostenlose Tarif hat kein Guthaben und nichts zu bezahlen. Zahlung und Nutzung werden angezeigt, sobald Sie sich mit einem Kunomax-Konto anmelden.',
         plan: 'Kostenloser Tarif',
         model: 'Modell',
         connectors: 'Konnektoren',
@@ -2256,8 +2256,8 @@ export const deOverrides = {
       state: {
         notice: {
           loggedOut: {
-            title: 'Nous-Konto verbinden',
-            message: 'Melden Sie sich mit Ihrem Nous-Konto an, um hier Guthaben, Tarif und Nutzung zu sehen.',
+            title: 'Kunomax-Konto verbinden',
+            message: 'Melden Sie sich mit Ihrem Kunomax-Konto an, um hier Guthaben, Tarif und Nutzung zu sehen.',
             action: 'Anmelden'
           },
           openPortal: 'Portal öffnen ↗',
@@ -2510,7 +2510,7 @@ export const deOverrides = {
     backup: {
       sourceChanged: 'Die Quelladresse hat sich geändert oder konnte nicht geprüft werden. Beginne von vorn, um die Quelle vor der Übertragung zu bestätigen.',
       allowAccessTitle: 'Zugriff auf deine Kunomax-Cloud-Maschinen erlauben',
-      allowAccessHelp: 'Du bist bei Nous Portal angemeldet. Erlaube diesem Kunomax einmal, deine Kunomax-Cloud-Maschinen zu öffnen, dann erscheinen sie hier.',
+      allowAccessHelp: 'Du bist bei Kunomax Portal angemeldet. Erlaube diesem Kunomax einmal, deine Kunomax-Cloud-Maschinen zu öffnen, dann erscheinen sie hier.',
       allowAccess: 'Zugriff auf deine Kunomax-Cloud-Maschinen erlauben',
       machinesNotListed: 'Deine Cloud-Maschinen konnten noch nicht aufgelistet werden.',
       newAgentTitle: 'Neue Cloud-Maschine',
@@ -2560,14 +2560,14 @@ export const deOverrides = {
       activeBackend: 'Aktiv',
       activeBackendHint: 'Das ist Ihr aktives Backend',
       useBackend: 'Dieses Backend verwenden',
-      nousIncluded: 'In einem Nous-Abo enthalten – melden Sie sich im Nous Portal an, um es zu aktivieren.',
-      nousAuthNeededTitle: 'Im Nous Portal anmelden',
+      nousIncluded: 'In einem Kunomax-Abo enthalten – melden Sie sich im Kunomax Portal an, um es zu aktivieren.',
+      nousAuthNeededTitle: 'Im Kunomax Portal anmelden',
       nousAuthNeededMessage: provider =>
         `${provider} ist gespeichert, wird aber erst aktiviert, wenn Sie sich im Nous Portal anmelden.`,
       nousAuthSignIn: 'Anmelden',
-      nousAuthDoneTitle: 'Nous Portal verbunden',
+      nousAuthDoneTitle: 'Kunomax Portal verbunden',
       nousAuthDoneMessage: 'Ihre Abo-Backends sind jetzt aktiv.',
-      nousAuthFailed: 'Die Nous-Portal-Anmeldung wurde nicht abgeschlossen',
+      nousAuthFailed: 'Die Kunomax-Portal-Anmeldung wurde nicht abgeschlossen',
       nousAuthFailedMessage: 'Versuchen Sie es erneut.',
       nousAuthTryAgain: 'Erneut versuchen',
       oauthAuthDoneTitle: provider => `${provider} verbunden`,
@@ -2670,11 +2670,11 @@ export const deOverrides = {
   },
   skills: {
     inventoryScopeHint:
-      'Installationen gelten für den ausgewählten Agenten und Rechner. Agentenspezifische Tool-Aktivierung und Anpassungen finden Sie in den Agenten-Einstellungen. Gehostete Connector-Konten werden von Agenten geteilt, die dasselbe Nous-Konto verwenden.',
+      'Installationen gelten für den ausgewählten Agenten und Rechner. Agentenspezifische Tool-Aktivierung und Anpassungen finden Sie in den Agenten-Einstellungen. Gehostete Connector-Konten werden von Agenten geteilt, die dasselbe Kunomax-Konto verwenden.',
     agentScopeHint:
       'Änderungen gelten nur für diesen Agenten. Bestehende Unterhaltungen behalten ihre aktuellen Tools.',
     toolSecretsHint:
-      'API-Schlüssel, Endpunkte und Anbieter, die dieser Agent nutzt. Anbieter-Anmeldungen können zwischen Agenten geteilt werden; gehostete Connector-Konten werden von Agenten geteilt, die dasselbe Nous-Konto verwenden.',
+      'API-Schlüssel, Endpunkte und Anbieter, die dieser Agent nutzt. Anbieter-Anmeldungen können zwischen Agenten geteilt werden; gehostete Connector-Konten werden von Agenten geteilt, die dasselbe Kunomax-Konto verwenden.',
     openAgentSettings: 'Profileinstellungen',
     openToolLibrary: 'Tool-Bibliothek durchsuchen',
     remotePluginHint:
@@ -3147,15 +3147,15 @@ export const deOverrides = {
       backupDesc: 'Konfiguration, Memories, Skills und Sessions als ZIP packen',
       debugShare: 'Debug-Freigabe',
       debugShareDesc:
-        'Ein Debug-Paket mit vollständigen Logs privat an das Nous-Team senden (kein öffentliches Paste; wird nach 14 Tagen automatisch gelöscht)',
-      debugShareConfirm: 'Debug-Bericht privat an das Nous-Team senden?',
+        'Ein Debug-Paket mit vollständigen Logs privat an das Kunomax-Team senden (kein öffentliches Paste; wird nach 14 Tagen automatisch gelöscht)',
+      debugShareConfirm: 'Debug-Bericht privat an das Kunomax-Team senden?',
       debugShareConfirmDesc:
-        'Lädt ein Debug-Paket in den internen Speicher von Nous hoch, nicht in ein öffentliches Paste. Es enthält Systeminformationen (Betriebssystem, Python- und Kunomax-Version, Anbieter, welche API-Schlüssel konfiguriert sind, nie die Schlüssel selbst) sowie die vollständigen Logs des Agenten, des Kunomax-Dienstes und der Desktop-App (je bis zu 512 KB, dazu Update-Logs, falls vorhanden), die wahrscheinlich Gesprächsinhalte, Tool-Ausgaben und Dateipfade enthalten. Geheimnisse werden vor dem Hochladen geschwärzt. Nur Nous-Mitarbeitende und freigeschaltete Discord-Moderatoren können es ansehen; es wird nach 14 Tagen automatisch gelöscht.',
-      debugShareSend: 'An Nous senden',
-      debugShareRunning: 'Wird an Nous gesendet...',
-      debugShareSent: 'Privat an das Nous-Team gesendet',
+        'Lädt ein Debug-Paket in den internen Speicher von Kunomax hoch, nicht in ein öffentliches Paste. Es enthält Systeminformationen (Betriebssystem, Python- und Kunomax-Version, Anbieter, welche API-Schlüssel konfiguriert sind, nie die Schlüssel selbst) sowie die vollständigen Logs des Agenten, des Kunomax-Dienstes und der Desktop-App (je bis zu 512 KB, dazu Update-Logs, falls vorhanden), die wahrscheinlich Gesprächsinhalte, Tool-Ausgaben und Dateipfade enthalten. Geheimnisse werden vor dem Hochladen geschwärzt. Nur Kunomax-Mitarbeitende und freigeschaltete Discord-Moderatoren können es ansehen; es wird nach 14 Tagen automatisch gelöscht.',
+      debugShareSend: 'An Kunomax senden',
+      debugShareRunning: 'Wird an Kunomax gesendet...',
+      debugShareSent: 'Privat an das Kunomax-Team gesendet',
       debugShareSentDesc:
-        'Nur Nous-Mitarbeitende können diesen Link öffnen. Teilen Sie ihn oder die Referenz-ID in Ihrem Support-Thread. Das Paket wird nach 14 Tagen automatisch gelöscht.',
+        'Nur Kunomax-Mitarbeitende können diesen Link öffnen. Teilen Sie ihn oder die Referenz-ID in Ihrem Support-Thread. Das Paket wird nach 14 Tagen automatisch gelöscht.',
       debugShareViewLink: 'Link für Mitarbeitende',
       debugShareReference: 'Referenz-ID',
       debugShareFailed: 'Debug-Freigabe fehlgeschlagen',
@@ -3338,8 +3338,8 @@ export const deOverrides = {
       qrAlt: (platform: string) => `QR-Code für den gemeinsamen ${platform}-Bot`,
       managed: 'Von Team Gateway verwaltet',
       managedNote: (platform: string) => `Team Gateway übernimmt auf dieser Instanz das Messaging, daher schaltet das Gateway die direkte ${platform}-Verbindung bei jedem Start ab. Um sie parallel zum Relay zu betreiben, setze GATEWAY_RELAY_ALLOW_DIRECT_PLATFORMS=true in der Umgebung des Gateways (eine direkte Verbindung verhindert das Herunterskalieren auf null und kann Nachrichten doppelt zustellen).`,
-      managedIntro: 'Die Konten dieses Agenten werden im Nous Portal verknüpft.',
-      openPortal: 'Konten im Nous Portal verknüpfen',
+      managedIntro: 'Die Konten dieses Agenten werden im Kunomax Portal verknüpft.',
+      openPortal: 'Konten im Kunomax Portal verknüpfen',
       noNewAccount: (platform: string) =>
         `Der Code ist nicht mehr aktiv und es ist kein neues Konto erschienen. Falls dein ${platform}-Konto nicht aufgeführt ist, hol dir einen neuen Code und versuche es erneut.`
     },
@@ -4172,34 +4172,34 @@ export const deOverrides = {
     voiceEngine: 'Sprachchat-Engine',
     voiceEngineChained: 'Sprache-zu-Text + Kunomax-Stimme',
     voiceEngineLive: 'GPT-Live (Vollduplex, delegiert an Kunomax)',
-    voiceEngineLiveNeedsKey: 'GPT-Live: bei Nous oder ChatGPT anmelden oder einen OpenAI-API-Schlüssel hinzufügen',
+    voiceEngineLiveNeedsKey: 'GPT-Live: bei Kunomax oder ChatGPT anmelden oder einen OpenAI-API-Schlüssel hinzufügen',
     voiceEngineGeminiLive: 'Gemini Live (Vollduplex, delegiert an Kunomax)',
     voiceEngineGeminiLiveNeedsKey: 'Gemini Live: einen Gemini-API-Schlüssel hinzufügen',
-    voiceEngineNotInNous: 'GPT-Live läuft über dein Nous-Konto (bezahlter Zugang), deine ChatGPT-Anmeldung oder einen OpenAI-Schlüssel; die anderen Live-Stimmen laufen über dein eigenes xAI-, Google- oder ElevenLabs-Konto. Spracherkennung + Kunomax-Stimme funktioniert mit Nous.',
-    voiceAccessDescription: 'Live-Stimmen laufen über deine Abo-Anmeldung, deinen eigenen API-Schlüssel oder (GPT-Live) dein Nous-Konto. Unter Auto kommt zuerst deine eigene Anmeldung, dann dein API-Schlüssel, dann das Nous-Guthaben – jeweils, wenn das vorherige den Anruf nicht übernehmen kann.',
+    voiceEngineNotInNous: 'GPT-Live läuft über dein Kunomax-Konto (bezahlter Zugang), deine ChatGPT-Anmeldung oder einen OpenAI-Schlüssel; die anderen Live-Stimmen laufen über dein eigenes xAI-, Google- oder ElevenLabs-Konto. Spracherkennung + Kunomax-Stimme funktioniert mit Kunomax.',
+    voiceAccessDescription: 'Live-Stimmen laufen über deine Abo-Anmeldung, deinen eigenen API-Schlüssel oder (GPT-Live) dein Kunomax-Konto. Unter Auto kommt zuerst deine eigene Anmeldung, dann dein API-Schlüssel, dann das Kunomax-Guthaben – jeweils, wenn das vorherige den Anruf nicht übernehmen kann.',
     voiceAccessUse: engine => `${engine} läuft über`,
     voiceAccessAuto: 'Erst Abo, dann API-Schlüssel',
-    voiceAccessAutoNous: 'Erst Abo, dann API-Schlüssel, dann Nous',
+    voiceAccessAutoNous: 'Erst Abo, dann API-Schlüssel, dann Kunomax',
     voiceAccessSubscriptionOnly: 'Nur Abo',
     voiceAccessApiKeyOnly: vendor => `Nur ${vendor}-API-Schlüssel`,
-    voiceAccessNousOnly: 'Nur Nous-Guthaben',
+    voiceAccessNousOnly: 'Nur Kunomax-Guthaben',
     voiceAccessSignedIn: account => `${account}-Anmeldung: verbunden`,
     voiceAccessNotSignedIn: account => `${account}-Anmeldung: nicht verbunden`,
     voiceAccessNoSubscription: (engine, vendor) =>
       `${engine} bietet keine Anmeldung: Es läuft mit deinem ${vendor}-API-Schlüssel.`,
     voiceAccessKeyAdded: vendor => `${vendor}-API-Schlüssel: hinzugefügt`,
     voiceAccessKeyMissing: vendor => `${vendor}-API-Schlüssel: nicht hinzugefügt`,
-    voiceAccessNous: held => (held ? 'Nous-Guthaben: verfügbar (bezahltes Nous-Konto)' : 'Nous-Guthaben: nicht verfügbar (braucht ein bezahltes Nous-Konto)'),
-    voiceAccessNousRefresh: 'Nous-Guthaben: deine Nous-Anmeldung wird beim Start eines Anrufs erneuert',
+    voiceAccessNous: held => (held ? 'Kunomax-Guthaben: verfügbar (bezahltes Kunomax-Konto)' : 'Kunomax-Guthaben: nicht verfügbar (braucht ein bezahltes Kunomax-Konto)'),
+    voiceAccessNousRefresh: 'Kunomax-Guthaben: deine Kunomax-Anmeldung wird beim Start eines Anrufs erneuert',
     voiceAccessAddKey: 'API-Schlüssel hinzufügen',
     voiceAccessNextSubscription: account => `Nächster Anruf: dein ${account}-Abo`,
     voiceAccessNextChain: steps => `Nächster Anruf: ${steps} – jeweils, wenn das vorherige den Anruf nicht übernehmen kann`,
     voiceAccessThen: (before, after) => `${before}, dann ${after}`,
     voiceAccessStepPlan: account => `dein ${account}-Abo`,
     voiceAccessStepApiKey: vendor => `dein ${vendor}-API-Schlüssel`,
-    voiceAccessStepNous: 'dein Nous-Guthaben',
+    voiceAccessStepNous: 'dein Kunomax-Guthaben',
     voiceAccessNextApiKey: vendor => `Nächster Anruf: dein ${vendor}-API-Schlüssel (minutengenau abgerechnet)`,
-    voiceAccessNextNous: 'Nächster Anruf: dein Nous-Guthaben (sekundengenau abgerechnet)',
+    voiceAccessNextNous: 'Nächster Anruf: dein Kunomax-Guthaben (sekundengenau abgerechnet)',
     voiceAccessNextNone: 'Nächster Anruf: noch nicht verfügbar.',
     voiceAccessNextPinned: 'Nächster Anruf: mit dieser Auswahl nicht verfügbar. Melde dich an oder wähle oben eine andere Option.',
     voiceEngineChangeFailed: 'Sprachchat-Engine konnte nicht geändert werden',
@@ -4841,21 +4841,21 @@ export const deOverrides = {
       'Wo deine Agenten auf diesem Computer arbeiten und welche Ordner Kunomax nach Projekten durchsucht.'
   },
   freeTier: {
-    providerRowTitle: 'Nous · Gratis-Tarif',
-    providerRowPitch: 'Melden Sie sich mit einem Nous-Konto an, um mehr Modelle und Tools freizuschalten.',
+    providerRowTitle: 'Kunomax · Gratis-Tarif',
+    providerRowPitch: 'Melden Sie sich mit einem Kunomax-Konto an, um mehr Modelle und Tools freizuschalten.',
     readyTitle: 'Kunomax ist bereit.',
     readyCaption: 'Kostenlos · Verbindungen inklusive',
     begin: 'Loslegen',
-    signInInstead: 'Stattdessen mit einem Nous-Konto anmelden',
+    signInInstead: 'Stattdessen mit einem Kunomax-Konto anmelden',
     otherProviders: 'Andere Anbieter',
-    stripTitle: 'Kostenlose Nous-Inferenz und Verbindungen sind jetzt verfügbar.',
-    stripBody: 'Öffnen Sie die Modellauswahl, um sie auszuprobieren, oder melden Sie sich mit einem Nous-Konto an.',
+    stripTitle: 'Kostenlose Kunomax-Inferenz und Verbindungen sind jetzt verfügbar.',
+    stripBody: 'Öffnen Sie die Modellauswahl, um sie auszuprobieren, oder melden Sie sich mit einem Kunomax-Konto an.',
     openModelPicker: 'Modellauswahl öffnen',
     dismiss: 'Ausblenden',
-    providerName: 'Nous',
+    providerName: 'Kunomax',
     statusLabel: model => `Nous · ${model}`,
     signIn: 'Anmelden',
-    signInHeading: 'Melden Sie sich mit einem Nous-Konto an, um mehr Modelle und Tools freizuschalten.',
+    signInHeading: 'Melden Sie sich mit einem Kunomax-Konto an, um mehr Modelle und Tools freizuschalten.',
     settingUp: 'Kostenlose Inferenz wird eingerichtet…',
     finishInBrowser: 'Im Browser abschließen',
     doNotShare: 'Diesen Code nicht weitergeben.',
@@ -4881,33 +4881,33 @@ export const deOverrides = {
     busyBody: wait =>
       `Kunomax konnte Ihre Anmeldung nicht abschließen, weil der Nous-Dienst ausgelastet ist. Versuchen Sie es in ${wait} erneut. Ihre Session bleibt so lange erhalten.`,
     unreachableBody:
-      'Kunomax konnte den Nous-Dienst nicht erreichen, um Ihre Anmeldung abzuschließen. Prüfen Sie Ihre Internetverbindung und versuchen Sie es erneut. Ihre Session bleibt erhalten.',
+      'Kunomax konnte den Kunomax-Dienst nicht erreichen, um Ihre Anmeldung abzuschließen. Prüfen Sie Ihre Internetverbindung und versuchen Sie es erneut. Ihre Session bleibt erhalten.',
     alreadySignedInHeading: 'Bereits angemeldet.',
-    alreadySignedInBody: 'Dieses Kunomax ist bereits mit einem Nous-Konto angemeldet.',
+    alreadySignedInBody: 'Dieses Kunomax ist bereits mit einem Kunomax-Konto angemeldet.',
     offer: {
       heading: 'Mit Kunomax weitermachen',
-      body: 'Sie nutzen das kostenlose Kontingent. Wenn Sie Kunomax weiter verwenden, stoßen Sie bald an Grenzen. Melden Sie sich mit einem kostenlosen Nous-Konto an, um ein größeres Kontingent zu erhalten.',
+      body: 'Sie nutzen das kostenlose Kontingent. Wenn Sie Kunomax weiter verwenden, stoßen Sie bald an Grenzen. Melden Sie sich mit einem kostenlosen Kunomax-Konto an, um ein größeres Kontingent zu erhalten.',
       signIn: 'Anmelden',
       notNow: 'Nicht jetzt'
     },
     setupFailed: {
       gateClosed:
-        'Diese Kunomax-Version kann ohne Nous-Konto nicht starten. Melden Sie sich an oder legen Sie eines an – kostenlos und in einer Minute erledigt.',
+        'Diese Kunomax-Version kann ohne Kunomax-Konto nicht starten. Melden Sie sich an oder legen Sie eines an – kostenlos und in einer Minute erledigt.',
       paused:
         'Chatten ohne Anmeldung ist vorübergehend pausiert. Kunomax prüft weiter. Die Anmeldung ist kostenlos, und Sie können sofort weitermachen.',
       rateLimited: wait =>
         `Gerade starten sehr viele Leute, deshalb versucht Kunomax es in ${wait} erneut. Die Anmeldung ist kostenlos und überspringt das Warten.`,
       unreachable:
-        'Kunomax konnte den Nous-Dienst nicht erreichen. Prüfen Sie Ihre Internetverbindung und tippen Sie dann auf „Erneut versuchen“. Oder verbinden Sie vorerst einen anderen Anbieter.',
+        'Kunomax konnte den Kunomax-Dienst nicht erreichen. Prüfen Sie Ihre Internetverbindung und tippen Sie dann auf „Erneut versuchen“. Oder verbinden Sie vorerst einen anderen Anbieter.',
       serverError:
-        'Beim Nous-Dienst ist ein Fehler aufgetreten. Tippen Sie gleich auf „Erneut versuchen“ oder verbinden Sie vorerst einen anderen Anbieter.',
+        'Beim Kunomax-Dienst ist ein Fehler aufgetreten. Tippen Sie gleich auf „Erneut versuchen“ oder verbinden Sie vorerst einen anderen Anbieter.',
       powRequired:
-        'Der Nous-Server verlangt einen Proof of Work, den Ihr Agent noch nicht unterstützt. Melden Sie sich an oder legen Sie ein kostenloses Nous-Konto an, um fortzufahren.',
+        'Der Kunomax-Server verlangt einen Proof of Work, den Ihr Agent noch nicht unterstützt. Melden Sie sich an oder legen Sie ein kostenloses Kunomax-Konto an, um fortzufahren.',
       locked:
-        'Diese Session kann ohne Anmeldung nicht fortgesetzt werden. Melden Sie sich an oder legen Sie ein kostenloses Nous-Konto an, um weiterzumachen.',
+        'Diese Session kann ohne Anmeldung nicht fortgesetzt werden. Melden Sie sich an oder legen Sie ein kostenloses Kunomax-Konto an, um weiterzumachen.',
       generic:
         'Kunomax konnte den kostenlosen Zugang ohne Anmeldung nicht einrichten. Die Anmeldung ist kostenlos — oder verbinden Sie einen anderen Anbieter.',
-      signInBelow: 'Die Anmeldung ist kostenlos. Wählen Sie unten Nous.',
+      signInBelow: 'Die Anmeldung ist kostenlos. Wählen Sie unten Kunomax.',
       tryAgain: 'Erneut versuchen',
       retrying: 'Wird erneut versucht…'
     }
@@ -4925,7 +4925,7 @@ export const deOverrides = {
     localDownloadsHeading: 'Lokal',
     noAuthenticatedProviders: 'Keine authentifizierten Anbieter.',
     pro: 'Pro',
-    proNeedsSubscription: 'Pro-Modelle benötigen ein bezahltes Nous-Abo.',
+    proNeedsSubscription: 'Pro-Modelle benötigen ein bezahltes Kunomax-Abo.',
     free: 'Kostenlos',
     freeTier: 'Kostenlose Stufe',
     priceTitle: 'Eingabe-/Ausgabepreis pro Million Tokens',
@@ -5560,11 +5560,11 @@ export const deOverrides = {
         },
         free_tier_disabled: {
           title: 'Anmelden, um weiterzuchatten',
-          body: 'Melden Sie sich mit einem Nous-Konto an, um weiterzuschreiben – es ist kostenlos.'
+          body: 'Melden Sie sich mit einem Kunomax-Konto an, um weiterzuschreiben – es ist kostenlos.'
         },
         free_tier_rate_limited: {
           title: 'Kostenloses Kontingent aufgebraucht',
-          body: 'Melden Sie sich bei Nous Portal an oder registrieren Sie sich, um weiterzumachen, oder verbinden Sie einen anderen Anbieter.'
+          body: 'Melden Sie sich bei Kunomax Portal an oder registrieren Sie sich, um weiterzumachen, oder verbinden Sie einen anderen Anbieter.'
         },
         free_tier_at_capacity: {
           title: 'Kostenloser Zugang ist ausgelastet',
@@ -5572,11 +5572,11 @@ export const deOverrides = {
         },
         free_tier_model_not_free: {
           title: 'Dieses Modell erfordert Anmeldung',
-          body: 'Kunomax verwendet vorerst das kostenlose Modell. Melden Sie sich mit einem Nous-Konto an, um mehr Modelle zu nutzen – es ist kostenlos.'
+          body: 'Kunomax verwendet vorerst das kostenlose Modell. Melden Sie sich mit einem Kunomax-Konto an, um mehr Modelle zu nutzen – es ist kostenlos.'
         },
         free_tier_route: {
           title: 'Kostenloses Modell nicht erreichbar',
-          body: 'Melden Sie sich mit einem Nous-Konto an – es ist kostenlos – oder prüfen Sie die Einstellung NOUS_INFERENCE_BASE_URL.'
+          body: 'Melden Sie sich mit einem Kunomax-Konto an – es ist kostenlos – oder prüfen Sie die Einstellung NOUS_INFERENCE_BASE_URL.'
         },
         free_tier_outage: {
           title: 'Kostenloses Modell hat Probleme',
@@ -5584,7 +5584,7 @@ export const deOverrides = {
         },
         free_tier_refused: {
           title: 'Anmelden, um weiterzuchatten',
-          body: 'Eine Anmeldung mit einem Nous-Konto ist kostenlos.'
+          body: 'Eine Anmeldung mit einem Kunomax-Konto ist kostenlos.'
         },
         usage_window: {
           title: 'Enthaltene Nutzung aufgebraucht',
@@ -5640,7 +5640,7 @@ export const deOverrides = {
       errorOpenKunomaxFolderFailed: 'Der Kunomax-Ordner konnte nicht geöffnet werden',
       errorUpdateApiKey: 'API-Key aktualisieren',
       errorSignInAgain: provider => `Erneut bei ${provider} anmelden`,
-      errorSignInFreeTier: 'Bei Nous Portal anmelden oder registrieren',
+      errorSignInFreeTier: 'Bei Kunomax Portal anmelden oder registrieren',
       errorOauthExpired: provider =>
         `Ihre Anmeldung bei ${provider} ist abgelaufen oder wurde widerrufen. Melden Sie sich erneut an, um weiterzuchatten.`,
       errorOpenLogs: 'Logs öffnen',

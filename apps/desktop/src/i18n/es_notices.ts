@@ -51,7 +51,7 @@ export const esNotices = {
     sendPrompt: 'Enviar el mensaje anterior'
   },
   billingBlock: {
-    titleNous: 'Sin créditos de Nous',
+    titleNous: 'Sin créditos de Kunomax',
     titleProvider: provider => `Sin créditos — ${provider}`,
     fallbackMessage: 'Tu cuenta se quedó sin créditos. Añade créditos para continuar.',
     openBilling: 'Abrir facturación',

@@ -18,7 +18,7 @@ export const enGatewayHost: GatewayHostTranslations = {
   webAccess: {
     title: 'Web access',
     intro:
-      'Open Kunomax on this computer from your phone or another computer, signed in with your Nous account. Whoever signs in can run commands on this computer.',
+      'Open Kunomax on this computer from your phone or another computer, signed in with your Kunomax account. Whoever signs in can run commands on this computer.',
     failed: "Couldn't change web access",
     running: 'Running',
     stopped: 'Stopped',
@@ -27,7 +27,7 @@ export const enGatewayHost: GatewayHostTranslations = {
     restartNeeded: 'Restart needed',
     unavailable: 'Unavailable',
     notRunningDetail: 'Start it to open Kunomax from another device.',
-    needsNous: 'Sign in to your Nous account under Providers first.',
+    needsNous: 'Sign in to your Kunomax account under Providers first.',
     runningLan: 'Open this address on a device on the same network.',
     runningPublic: 'Served through your URL.',
     runningLocal: 'Only this computer can open it. Stop it, then start it again to open it from other devices.',
@@ -42,7 +42,7 @@ export const enGatewayHost: GatewayHostTranslations = {
     startStages: {
       preparing: 'Getting the web app ready. Building it can take a few minutes.',
       building: 'Building the web app. This can take a few minutes.',
-      registering: 'Setting up Nous sign-in for this address.',
+      registering: 'Setting up Kunomax sign-in for this address.',
       restarting: 'Restarting the gateway to serve the web app.'
     },
     startElapsed: time => `${time} elapsed`,

@@ -40,7 +40,7 @@ export interface CloudMachinesCopy {
   /** The install login predates the Cloud scope (`errorCode: cloud_scope_required`). */
   signInAgain: string
   scopeRequiredHint: string
-  /** The button that starts the Nous sign-in (onboarding's Nous provider flow). */
+  /** The button that starts the Kunomax sign-in (onboarding's Kunomax provider flow). */
   signInNous: string
   /** A user's open of a sleeping machine is waiting on its cold start. */
   waking: (label: string) => string

@@ -30,7 +30,7 @@ export interface AgentNoticePayload {
   /** Full text behind a short `text` (the low-disk auto-prune question): the toast's expandable body. */
   detail?: string
   /** On `notification.clear`, what ended (`NotificationClearPayload.scope`): `session` = this session no
-   *  longer needs it (it left the Nous route, or a free model suppresses it there); `account` = the account
+   *  longer needs it (it left the Kunomax route, or a free model suppresses it there); `account` = the account
    *  recovered. Absent (an older gateway): the notice is withdrawn outright. */
   scope?: 'account' | 'session' | null
 }
@@ -107,7 +107,7 @@ export function stripGlyph(text: string): string {
   return text.replace(LEADING_GLYPH, '')
 }
 
-/** A `$12.34` money token, as the Nous notice policy formats amounts. */
+/** A `$12.34` money token, as the Kunomax notice policy formats amounts. */
 const MONEY = /\$(\d+(?:\.\d{2})?)/g
 
 /**

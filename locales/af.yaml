@@ -181,7 +181,7 @@ gateway:
     local_refused: "`/debug local` hou die verslag op die masjien waarop Kunomax loop, so dit is nie vanuit 'n klets beskikbaar nie. Stuur `/debug upload` om die opsommingsverslag op te laai."
     upload_hint: "Niks is opgelaai nie. Stuur `/debug upload` om die opsommingsverslag op te laai."
     upload_hint_local: "Niks is opgelaai nie. Stuur `/debug upload` om die opsommingsverslag op te laai, of `/debug local` om dit hier te bekyk."
-    nous_refused: "Niks is opgelaai nie. Private Nous-oplaaie is nie van hier af beskikbaar nie: voer `kunomax debug share --nous` in 'n terminaal uit, of gebruik Send diagnostics in die rekenaartoepassing. `/debug upload` laai die opsomming eerder na 'n publieke plakblad op."
+    nous_refused: "Niks is opgelaai nie. Private Kunomax-oplaaie is nie van hier af beskikbaar nie: voer `kunomax debug share --nous` in 'n terminaal uit, of gebruik Send diagnostics in die rekenaartoepassing. `/debug upload` laai die opsomming eerder na 'n publieke plakblad op."
   deny:
     stale: "❌ Opdrag geweier (goedkeuring was verouderd)."
     no_pending: "Geen hangende opdrag om te weier nie."
@@ -605,7 +605,7 @@ gateway:
     private_only: "🔒 Rekeninggebruik (plan, besteding en terugstellings) word slegs aan die eienaar in 'n privaat klets gewys. Stuur {command} aan my in 'n direkte boodskap om dit te sien."
     account_unknown: "📈 Rekeninggebruik: onbekend ({provider} het nie plan, besteding of terugsteltye gerapporteer nie)."
   credits:
-    not_logged_in: "Nie by Nous Portal aangemeld nie. Meld aan om jou kredietsaldo te sien en op te laai."
+    not_logged_in: "Nie by Kunomax Portal aangemeld nie. Meld aan om jou kredietsaldo te sien en op te laai."
   verbose:
     not_enabled: "Die `/verbose`-opdrag is nie vir boodskapplatforms geaktiveer nie.\n\nAktiveer dit in `config.yaml`:\n```yaml\ndisplay:\n  tool_progress_command: true\n```"
     mode_off: "⚙️ Gereedskap-vordering: **AF** — geen gereedskap-aktiwiteit word vertoon nie."
@@ -924,7 +924,7 @@ gateway:
     db_then_restart: "{action} Dan `kunomax {profile_arg}gateway restart`."
     db_unavailable: "⚠️ Sessie-databasis onbeskikbaar — boodskappe word moontlik nie gestoor nie en /resume sal leeg wees. Oorsaak: {cause}. {action}"
   nous_grant:
-    expiring: "⚠️ Hierdie gateway se Nous Portal-aanmelding verval {when} (oor sowat {days} dag(e)). Daarna werk Nous-modelle en Tool Gateway-gereedskap nie meer hier nie. Stuur /login vir my in 'n direkte boodskap om dit te hernu, of voer `kunomax auth add nous --type oauth` op die gasheer uit."
+    expiring: "⚠️ Hierdie gateway se Kunomax Portal-aanmelding verval {when} (oor sowat {days} dag(e)). Daarna werk Kunomax-modelle en Tool Gateway-gereedskap nie meer hier nie. Stuur /login vir my in 'n direkte boodskap om dit te hernu, of voer `kunomax auth add nous --type oauth` op die gasheer uit."
   cron_store:
     unwritable: "⚠️ Cron-winkel {store} is nie skryfbaar nie ({error}) sedert {since}. Geskeduleerde take word oorgeslaan totdat dit weer skryfwerk aanvaar. Regstelling: {fix}."
     recovered: "✅ Cron-winkel {store} is weer skryfbaar; {skipped} oorgeslane lopie(s), elke taak haal een keer in."
@@ -1015,7 +1015,7 @@ gateway:
     upgrade_link: "Verander jou plan op die portaal: {url}"
     billing_unreachable: "Kon nie die faktureringsdiens bereik nie — kontroleer jou verbinding en probeer weer."
     team_account: "Hierdie rekening is op {org}. Spanne deel een saldo · gebruik /billing topup om fondse by te voeg."
-    header: "💳 **Nous-saldo**"
+    header: "💳 **Kunomax-saldo**"
     portal_link: "Bestuur fakturering op die portaal: {url}"
     hint: "Laai op en bestuur fakturering in die blaaier — jou saldo word daarna hier opgedateer."
   login:
@@ -1702,11 +1702,11 @@ slash:
   usage:
     description: "Wys tokengebruik en tariefperke; `reset` los 'n gebankte Codex-limiet-terugstelling in"
   login:
-    description: "Meld aan met 'n Nous-rekening (behou jou koppelaars)"
+    description: "Meld aan met 'n Kunomax-rekening (behou jou koppelaars)"
   backup:
     description: "Toestand-momentopnames en deelbare profielargiewe (snapshot, export, import)"
   billing:
-    description: "Jou Nous-balans en plan; `topup` voeg krediete by, `upgrade` verander jou plan"
+    description: "Jou Kunomax-balans en plan; `topup` voeg krediete by, `upgrade` verander jou plan"
   platforms:
     description: "Wys boodskapplatformstatus; pouseer of hervat 'n falende platform se herverbindings"
   copy:
@@ -1755,7 +1755,7 @@ cli:
     subcommand_usage: "Gebruik: /billing [topup|upgrade]"
     load_failed: "{label}: {error}"
     load_failed_label: "Kon nie faktureringsinligting laai nie"
-    not_logged_in: "Nie by Nous Portal aangemeld nie."
+    not_logged_in: "Nie by Kunomax Portal aangemeld nie."
     run_portal_then: "Voer `kunomax portal` uit om aan te meld, en dan {cmd}."
     org_line: "Org: {org}"
     org_line_role: "Org: {org} · {role}"
@@ -2561,7 +2561,7 @@ cli:
     empty_base_url: "⚠️  Verskaffer-oplosser het 'n leë basis-URL teruggegee. Gaan jou verskaffer-konfigurasie na of voer uit: kunomax setup"
     switching_to_fallback: "⚠️  {reason} — skakel oor na terugval: {provider} / {model}"
     first_run_no_provider: "☤ Geen inferensie-verskaffer is nog opgestel nie — kom ons stel dit reg."
-    first_run_pick_provider: "Jy sal 'n verskaffer kies (Nous Portal OAuth is die vinnigste; geen API-sleutel nodig) en 'n model."
+    first_run_pick_provider: "Jy sal 'n verskaffer kies (Kunomax Portal OAuth is die vinnigste; geen API-sleutel nodig) en 'n model."
     first_run_prompt: "Stel nou 'n verskaffer op? [J/n]:"
     first_run_skipped: "Oorgeslaan. Voer enige tyd 'kunomax model' of 'kunomax setup' uit."
     first_run_cancelled: "Opstelling gekanselleer. Voer enige tyd 'kunomax model' uit."
@@ -3927,7 +3927,7 @@ tips:
   t305: "kunomax curator rollback herstel vaardighede vanaf 'n momentopname van voor die lopie — rugsteune woon onder skills/.curator_backups/."
   t306: "kunomax auth reset <provider> [target] vee afkoeltye en uitputtingsvlae op 'n hele geloofsbriewe-poel uit, of op een geloofsbrief volgens indeks, id of etiket."
   t307: "credential_pool_strategies.<provider>: round_robin roteer sleutels eweredig in plaas van die fill_first-verstek."
-  t308: "use_gateway: true per gereedskap stuur web, image, tts of browser deur jou Nous-subskripsie — geen ekstra sleutels nodig nie."
+  t308: "use_gateway: true per gereedskap stuur web, image, tts of browser deur jou Kunomax-subskripsie — geen ekstra sleutels nodig nie."
   t309: "provider_routing.data_collection: deny sluit verskaffers op OpenRouter uit wat data stoor."
   t310: "provider_routing.require_parameters: true stuur net na verskaffers wat elke parameter in jou versoek ondersteun."
   t311: "KUNOMAX_TUI_RESUME=1 herkoppel by die begin outomaties aan die mees onlangse TUI-sessie — handig nadat SSH afgebreek het."
@@ -4010,7 +4010,7 @@ tips:
     p10: "Stel 'n herinnering of skeduleer 'n herhalende taak"
     p11: "Tik / om deur opdragte te blaai, of Ctrl+P vir die palet"
 
-# Window plans (Nous subscription with included usage): picker chips (Free, the 1× basis line), limit lines.
+# Window plans (Kunomax subscription with included usage): picker chips (Free, the 1× basis line), limit lines.
 account_usage:
   persistent:
     summary: "{label}: {used}% gebruik ({remaining}% oor)"

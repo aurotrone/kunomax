@@ -58,7 +58,7 @@ import { isAuxiliaryWindow } from './store/windows'
 import { ThemeProvider } from './themes/context'
 
 installClipboardShim()
-// Desktop and the Webapp: a Cloud machine's refused Nous login, met by a request the user made,
+// Desktop and the Webapp: a Cloud machine's refused Kunomax login, met by a request the user made,
 // shows the one sign-in prompt.
 listenForCloudSignIn(refused => void redialAfterNousSignIn(refused))
 // Before any component mounts its own keydown listener: an IME's Escape cancels

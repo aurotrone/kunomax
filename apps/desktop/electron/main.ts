@@ -6420,7 +6420,7 @@ function installMediaPermissions() {
 //   * WebSocket upgrades require a single-use ``?ticket=`` minted at
 //     ``POST /api/auth/ws-ticket`` (cookie-authed). The legacy ``?token=``
 //     path is unconditionally rejected by gated gateways.
-//   * Nous Portal now issues a 24h ROTATING, reuse-detected refresh token
+//   * Kunomax Portal now issues a 24h ROTATING, reuse-detected refresh token
 //     alongside the ~15-min access token (Portal NAS #293 / kunomax #37247).
 //     Both are set as HttpOnly cookies (``kunomax_session_at`` ~15 min,
 //     ``kunomax_session_rt`` 24h). When the AT cookie lapses but the RT cookie
@@ -7247,7 +7247,7 @@ async function freshGatewayWsUrl(profile: string, sender: Electron.WebContents) 
 
 // --- Kunomax Cloud: system-browser sign-in, discovery, per-agent bearers -----
 //
-// The "cloud" connection mode signs the desktop in to the Nous portal ONCE as
+// The "cloud" connection mode signs the desktop in to the Kunomax portal ONCE as
 // the public OAuth client `kunomax-desktop` — in the user's default browser
 // (RFC 8252 loopback + PKCE), where the portal handles login, team choice and
 // consent. The resulting desktop token set (portal-session.ts) then:
@@ -14882,7 +14882,7 @@ async function dispatchRegistryApiRequest(
   // of the claim: an interactive open coalescing onto an in-flight passive read would otherwise inherit
   // its "no warm backend" rejection; it is background contact, so it never reaches a Cloud machine the
   // listing has not confirmed awake (as the roster), before any probe. A local descriptor a gateway restart
-  // retired re-ensures once (sendRegistryApiRequest). The Cloud Nous sign-in gets this machine's default.
+  // retired re-ensures once (sendRegistryApiRequest). The Cloud Kunomax sign-in gets this machine's default.
   if (request?.passive) {
     const row = readDesktopConnectionsRegistry().connections.find(c => c.id === registryConnectionId)
 

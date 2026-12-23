@@ -1,7 +1,7 @@
 // @vitest-environment jsdom
 /**
- * A Cloud machine as the window's primary, parked on its Sign in again prompt (a refused Nous
- * login): every automatic path leaves it parked, so after Sign in to Nous it is the user's click on
+ * A Cloud machine as the window's primary, parked on its Sign in again prompt (a refused Kunomax
+ * login): every automatic path leaves it parked, so after Sign in to Kunomax it is the user's click on
  * its agent row that must redial it, as Reconnect would, before the open asks it for the Bot Chat
  * (else "Could not open Kunomax's chat … Kunomax gateway is not connected").
  */

@@ -432,7 +432,7 @@ test.each([
 // A login the portal refuses a pass to (made before the Cloud consent, expired, no team) reaches the
 // caller as the Webapp relay's own refusal: same code, the row's id, the portal's reason. Swallowed
 // into "not signed in", the dial fell back to the machine's cookie and showed a hand-added gateway's
-// "uses OAuth, but you are not signed in" instead of the Nous sign-in prompt.
+// "uses OAuth, but you are not signed in" instead of the Kunomax sign-in prompt.
 test.each([
   ['portal_signin_required', 409],
   ['exchange_unsupported', 409],

@@ -1,8 +1,8 @@
 // @vitest-environment jsdom
 import { afterEach, expect, it, vi } from 'vitest'
 
-// Only the main window mounts onboarding: a pop-out's "Sign in to Nous" asks the main window to run
-// the Nous sign-in (electron/cloud-signin-window.ts) instead of starting a flow nothing renders.
+// Only the main window mounts onboarding: a pop-out's "Sign in to Kunomax" asks the main window to run
+// the Kunomax sign-in (electron/cloud-signin-window.ts) instead of starting a flow nothing renders.
 
 const aux = vi.hoisted(() => ({ value: true }))
 const startCloudNousSignIn = vi.hoisted(() => vi.fn(() => undefined))
@@ -70,7 +70,7 @@ it("a pop-out's Sign in to Nous runs in the main window, which starts the Nous s
 })
 
 // A pop-out opened on a Cloud machine whose login was refused is parked at its open: no row to
-// click. The user's Sign in to Nous (run by the main window) is their request to reach it, so its
+// click. The user's Sign in to Kunomax (run by the main window) is their request to reach it, so its
 // success reaches every window, and the parked one redials; a window that is up stays as it is.
 it("the main window's successful sign-in redials the pop-out parked on the refusal", async () => {
   let signedIn: (() => void) | null = null
@@ -92,7 +92,7 @@ it("the main window's successful sign-in redials the pop-out parked on the refus
   aux.value = false
   const stop = listenForCloudSignIn(() => void redialParkedCloudWindowMachine())
   await vi.waitFor(() => expect(startCloudNousSignIn).toHaveBeenCalledOnce())
-  // The sign-in succeeded (the onboarding flow every Nous sign-in settles through).
+  // The sign-in succeeded (the onboarding flow every Kunomax sign-in settles through).
   nousSignInSucceeds()
 
   expect(cloudSignInDone).toHaveBeenCalledOnce()
@@ -107,7 +107,7 @@ it("the main window's successful sign-in redials the pop-out parked on the refus
 })
 
 // The prompt is not the only way to sign in: Settings → Machines or Providers, onboarding, or another
-// window's prompt. Whichever ran it, a successful Nous sign-in is the one signal: every window
+// window's prompt. Whichever ran it, a successful Kunomax sign-in is the one signal: every window
 // retires its stale Sign in again prompt (which would otherwise stop the redial before it starts)
 // and the window parked on the refusal redials.
 it('a Nous sign-in from any entry point retires the stale prompt and redials the parked window', async () => {

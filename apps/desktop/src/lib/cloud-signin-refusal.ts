@@ -1,7 +1,7 @@
 import type { CloudSignInRequiredError } from '@/lib/browser-transport'
 
 /**
- * Who hears that a request the user made met a refused Nous login (the relay's 409
+ * Who hears that a request the user made met a refused Kunomax login (the relay's 409
  * `cloud_signin_required`, typed by `browserApi` as `CloudSignInRequiredError`): the Webapp's
  * sign-in prompt. Every relayed request lands here, so whichever request meets the refusal first
  * the user sees the one prompt, never a raw 409.
@@ -31,8 +31,8 @@ export function announceCloudSignIn(refusal: CloudSignInRequiredError): void {
 }
 
 /**
- * The machines this window is parked on a refused Nous login for: raised with its Sign in again
- * prompt, cleared by the machine's next good answer, and taken (all at once) by a successful Nous
+ * The machines this window is parked on a refused Kunomax login for: raised with its Sign in again
+ * prompt, cleared by the machine's next good answer, and taken (all at once) by a successful Kunomax
  * sign-in. One rule for both: a sign-in retires exactly these prompts and redials only a window
  * parked on one of them, never one whose machine is merely asleep (background never wakes).
  */

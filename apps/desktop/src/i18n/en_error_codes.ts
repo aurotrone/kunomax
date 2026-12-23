@@ -149,15 +149,15 @@ export const enErrorCodes: ThreadCopy['errorCodes'] = {
     title: 'Your disk is full',
     body: "Kunomax couldn't save this conversation. Free up space, then retry."
   },
-  // Nous free tier. The body is normally the backend's own sentence (it names the wait
+  // Kunomax free tier. The body is normally the backend's own sentence (it names the wait
   // and the way forward); these bodies stand in for an older backend that sent none.
   free_tier_disabled: {
     title: 'Sign in to keep chatting',
-    body: "Sign in with a Nous account to keep chatting, it's free."
+    body: "Sign in with a Kunomax account to keep chatting, it's free."
   },
   free_tier_rate_limited: {
     title: 'Free allowance used up',
-    body: 'Sign in or sign up for Nous Portal to keep going, or connect a different provider.'
+    body: 'Sign in or sign up for Kunomax Portal to keep going, or connect a different provider.'
   },
   free_tier_at_capacity: {
     title: 'Free tier is busy',
@@ -165,11 +165,11 @@ export const enErrorCodes: ThreadCopy['errorCodes'] = {
   },
   free_tier_model_not_free: {
     title: 'This model needs a sign-in',
-    body: "Kunomax uses the free model for now. Sign in with a Nous account for more models, it's free."
+    body: "Kunomax uses the free model for now. Sign in with a Kunomax account for more models, it's free."
   },
   free_tier_route: {
     title: "Can't reach the free model",
-    body: "Sign in with a Nous account, it's free, or check the NOUS_INFERENCE_BASE_URL setting."
+    body: "Sign in with a Kunomax account, it's free, or check the NOUS_INFERENCE_BASE_URL setting."
   },
   free_tier_outage: {
     title: 'Free model is having trouble',
@@ -177,7 +177,7 @@ export const enErrorCodes: ThreadCopy['errorCodes'] = {
   },
   free_tier_refused: {
     title: 'Sign in to keep chatting',
-    body: 'Signing in with a Nous account is free.'
+    body: 'Signing in with a Kunomax account is free.'
   },
   usage_window: {
     title: 'Included usage used up',

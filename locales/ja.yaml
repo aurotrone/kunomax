@@ -181,7 +181,7 @@ gateway:
     local_refused: "`/debug local` はレポートを Kunomax を実行しているマシン上に保持するため、チャットからは使えません。要約レポートをアップロードするには `/debug upload` を送信してください。"
     upload_hint: "何もアップロードされていません。要約レポートをアップロードするには `/debug upload` を送信してください。"
     upload_hint_local: "何もアップロードされていません。要約レポートをアップロードするには `/debug upload` を、ここで表示するには `/debug local` を送信してください。"
-    nous_refused: "何もアップロードされていません。ここからは Nous へのプライベートアップロードは利用できません。ターミナルで `kunomax debug share --nous` を実行するか、デスクトップアプリの Send diagnostics を使ってください。`/debug upload` は代わりに要約を公開ペーストにアップロードします。"
+    nous_refused: "何もアップロードされていません。ここからは Kunomax へのプライベートアップロードは利用できません。ターミナルで `kunomax debug share --nous` を実行するか、デスクトップアプリの Send diagnostics を使ってください。`/debug upload` は代わりに要約を公開ペーストにアップロードします。"
   deny:
     stale: "❌ コマンドを拒否しました (承認は期限切れでした)。"
     no_pending: "拒否待ちのコマンドはありません。"
@@ -605,7 +605,7 @@ gateway:
     private_only: "🔒 アカウントの利用状況（プラン、支出、リセット）はプライベートチャットのオーナーにのみ表示されます。確認するにはダイレクトメッセージで {command} を送信してください。"
     account_unknown: "📈 アカウントの利用状況: 不明（{provider} がプラン、支出、リセット時刻を報告しませんでした）。"
   credits:
-    not_logged_in: "Nous Portal にログインしていません。ログインすると残高の確認とチャージができます。"
+    not_logged_in: "Kunomax Portal にログインしていません。ログインすると残高の確認とチャージができます。"
   verbose:
     not_enabled: "`/verbose` コマンドはメッセージングプラットフォームで有効になっていません。\n\n`config.yaml` で有効にしてください:\n```yaml\ndisplay:\n  tool_progress_command: true\n```"
     mode_off: "⚙️ ツール進捗: **OFF** — ツールの動作は表示されません。"
@@ -924,7 +924,7 @@ gateway:
     db_then_restart: "{action} その後 `kunomax {profile_arg}gateway restart` を実行してください。"
     db_unavailable: "⚠️ セッションデータベースが利用できません — メッセージが保存されず、/resume が空になる可能性があります。原因: {cause}。{action}"
   nous_grant:
-    expiring: "⚠️ このゲートウェイの Nous Portal サインインは {when} に期限切れになります（あと約 {days} 日）。期限後は、ここで Nous モデルと Tool Gateway のツールが使えなくなります。更新するには、ダイレクトメッセージで /login を送るか、ホストで `kunomax auth add nous --type oauth` を実行してください。"
+    expiring: "⚠️ このゲートウェイの Kunomax Portal サインインは {when} に期限切れになります（あと約 {days} 日）。期限後は、ここで Kunomax モデルと Tool Gateway のツールが使えなくなります。更新するには、ダイレクトメッセージで /login を送るか、ホストで `kunomax auth add nous --type oauth` を実行してください。"
   cron_store:
     unwritable: "⚠️ cron ストア {store} は {since} から書き込みできません（{error}）。書き込みが可能になるまで、スケジュール済みジョブはスキップされます。対処: {fix}。"
     recovered: "✅ cron ストア {store} は再び書き込み可能になりました。スキップされた実行 {skipped} 件、各ジョブは 1 回だけ追いつき実行されます。"
@@ -1015,7 +1015,7 @@ gateway:
     upgrade_link: "ポータルでプランを変更: {url}"
     billing_unreachable: "請求サービスに接続できませんでした — 接続を確認してから再試行してください。"
     team_account: "このアカウントは {org} に所属しています。チームは残高を共有します · 資金を追加するには /billing topup を使用してください。"
-    header: "💳 **Nous 残高**"
+    header: "💳 **Kunomax 残高**"
     portal_link: "請求はポータルで管理してください: {url}"
     hint: "チャージと請求の管理はブラウザで行ってください — 完了後、ここの残高が更新されます。"
   login:
@@ -1702,11 +1702,11 @@ slash:
   usage:
     description: "トークン使用量とレート制限を表示。`reset` で蓄えた Codex の制限リセットを適用"
   login:
-    description: "Nous アカウントでサインイン（コネクターは維持）"
+    description: "Kunomax アカウントでサインイン（コネクターは維持）"
   backup:
     description: "状態スナップショットと共有可能なプロファイルアーカイブ (snapshot, export, import)"
   billing:
-    description: "Nous の残高とプラン。`topup` でクレジット追加、`upgrade` でプラン変更"
+    description: "Kunomax の残高とプラン。`topup` でクレジット追加、`upgrade` でプラン変更"
   platforms:
     description: "メッセージングプラットフォームの状態を表示。失敗中のプラットフォームの再接続を一時停止・再開"
   copy:
@@ -1755,7 +1755,7 @@ cli:
     subcommand_usage: "使い方: /billing [topup|upgrade]"
     load_failed: "{label}: {error}"
     load_failed_label: "請求情報を読み込めませんでした"
-    not_logged_in: "Nous Portal にログインしていません。"
+    not_logged_in: "Kunomax Portal にログインしていません。"
     run_portal_then: "`kunomax portal` を実行してログインし、その後 {cmd} を実行してください。"
     org_line: "組織: {org}"
     org_line_role: "組織: {org} · {role}"
@@ -2561,7 +2561,7 @@ cli:
     empty_base_url: "⚠️  プロバイダーリゾルバーが空のベース URL を返しました。プロバイダー設定を確認するか、次を実行してください: kunomax setup"
     switching_to_fallback: "⚠️  {reason} — フォールバックに切り替えます: {provider} / {model}"
     first_run_no_provider: "☤ 推論プロバイダーがまだ設定されていません — 今から設定しましょう。"
-    first_run_pick_provider: "プロバイダー（Nous Portal の OAuth が最速で、API キー不要です）とモデルを選択します。"
+    first_run_pick_provider: "プロバイダー（Kunomax Portal の OAuth が最速で、API キー不要です）とモデルを選択します。"
     first_run_prompt: "今すぐプロバイダーを設定しますか？ [Y/n]:"
     first_run_skipped: "スキップしました。'kunomax model' または 'kunomax setup' はいつでも実行できます。"
     first_run_cancelled: "セットアップをキャンセルしました。'kunomax model' はいつでも実行できます。"
@@ -3214,7 +3214,7 @@ cli:
     fix_lm_studio: "LM Studio の対処法: モデル設定でコンテキスト長を設定 → モデルを再読み込み"
     fix_local_server: "対処法: サーバーを少なくとも {tokens_k}K コンテキストで起動する（llama.cpp: -c {tokens}）か、config.yaml の model.ollama_num_ctx を実際に提供しているウィンドウ長に設定してください"
     fix_config: "対処法: config.yaml で model.context_length を設定するか、サーバーのコンテキスト設定を増やしてください"
-    kunomax_models_not_agentic: "⚠  Nous Research の Hermes 3 および 4 モデルはエージェント向けではなく、Kunomax Agent での使用を想定していません。"
+    kunomax_models_not_agentic: "⚠  Kunomax Research の Hermes 3 および 4 モデルはエージェント向けではなく、Kunomax Agent での使用を想定していません。"
     kunomax_models_lack_tools: "これらのモデルにはエージェントワークフローに必要なツール呼び出し機能がありません。エージェント対応モデル（Claude、GPT、Gemini、DeepSeek など）の使用を検討してください。"
     kunomax_models_switch_hint: "切り替え方法: /model sonnet  または  /model gpt5"
     project_skills_loaded: "◆ このリポジトリからプロジェクトスキル {count} 件を読み込みました"
@@ -3927,7 +3927,7 @@ tips:
   t305: "kunomax curator rollback は実行前のスナップショットからスキルを復元します。バックアップは skills/.curator_backups/ にあります。"
   t306: "kunomax auth reset <provider> [target] は、認証情報プール全体、またはインデックス・id・ラベルで指定した 1 件のクールダウンと枯渇フラグをクリアします。"
   t307: "credential_pool_strategies.<provider>: round_robin は、デフォルトの fill_first ではなくキーを均等に巡回させます。"
-  t308: "ツールごとに use_gateway: true を設定すると、web、image、tts、browser を Nous サブスクリプション経由で使えます。追加のキーは不要です。"
+  t308: "ツールごとに use_gateway: true を設定すると、web、image、tts、browser を Kunomax サブスクリプション経由で使えます。追加のキーは不要です。"
   t309: "provider_routing.data_collection: deny は、OpenRouter 上でデータを保存するプロバイダーを除外します。"
   t310: "provider_routing.require_parameters: true は、リクエストのすべてのパラメーターに対応するプロバイダーだけにルーティングします。"
   t311: "KUNOMAX_TUI_RESUME=1 は起動時に最新の TUI セッションへ自動で再接続します。SSH が切れた後に便利です。"
@@ -4010,7 +4010,7 @@ tips:
     p10: "リマインダーを設定するか、定期タスクをスケジュールして"
     p11: "/ でコマンドを参照、Ctrl+P でパレットを開けます"
 
-# Window plans (Nous subscription with included usage): picker chips (Free, the 1× basis line), limit lines.
+# Window plans (Kunomax subscription with included usage): picker chips (Free, the 1× basis line), limit lines.
 account_usage:
   persistent:
     summary: "{label}: {used}% 使用済み（残り {remaining}%）"

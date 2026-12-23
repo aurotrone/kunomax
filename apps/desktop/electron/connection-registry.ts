@@ -630,7 +630,7 @@ export function resolveRegistryLocalRoute(
   const profileKey = raw || 'default'
   const concrete = raw.length > 0
 
-  // The Nous auth host (the local gateway that mints Kunomax Cloud passes) is THIS machine's default
+  // The Kunomax auth host (the local gateway that mints Kunomax Cloud passes) is THIS machine's default
   // profile, always: a remote override saved for it, or a remote primary, must not route it there.
   // Delegating would follow the primary's route, which for a Cloud primary is the very boot waiting
   // on this pass.
@@ -782,7 +782,7 @@ export function rememberSshEnumeration(
   }
 
   // A Kunomax Cloud machine is the account's, listed by the portal: it never leaves the roster. One
-  // that could not be enumerated yet (its pass refused to this Nous login, a failed read) keeps its
+  // that could not be enumerated yet (its pass refused to this Kunomax login, a failed read) keeps its
   // default agent with the reason, so the user's click is what retries and meets the sign-in prompt.
   if (kind === 'cloud') {
     return { profiles: ['default'], error: enumeration.error }

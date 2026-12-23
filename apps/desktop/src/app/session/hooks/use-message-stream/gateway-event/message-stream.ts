@@ -44,7 +44,7 @@ function firstBillingLine(text: string): string {
  * we cache it per-session, which drives the out-of-credits banner above the
  * composer. A wall in a session that is NOT on screen also raises one sticky,
  * billing-specific toast — never the generic "Kunomax error" — with a smart CTA
- * (Nous → in-app Settings → Billing, other providers → their billing page); on
+ * (Kunomax → in-app Settings → Billing, other providers → their billing page); on
  * screen the banner and the turn's card carry it, so no toast repeats them.
  */
 function surfaceBillingBlock(sessionId: string, raw: unknown, toast: boolean): void {

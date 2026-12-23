@@ -82,7 +82,7 @@ interface ModelPickerDialogProps {
   contentClassName?: string
 }
 
-/** Enter with no query keeps the current model. Rows sort Nous-first, then by name, so the top
+/** Enter with no query keeps the current model. Rows sort Kunomax-first, then by name, so the top
  *  row is often not the current one: the highlight starts on the current row and follows the
  *  user (or a search) once they move it. Resets when the dialog closes. */
 function useCurrentRowHighlight(
@@ -385,7 +385,7 @@ function ModelResults({
   const { available, expired } = splitExpiredProviders(providers, q)
   const configured = available
     .filter(p => (p.models ?? []).length > 0 && (localModelsShown || p.slug !== LOCAL_PROVIDER_SLUG))
-    // The current provider stays on top (its row is where Enter lands); then Nous, then by name.
+    // The current provider stays on top (its row is where Enter lands); then Kunomax, then by name.
     .sort(
       (a, b) =>
         Number(catalogProviderMatches(b, currentProvider)) - Number(catalogProviderMatches(a, currentProvider)) ||
@@ -956,7 +956,7 @@ function ProviderHeading({ provider }: { provider: ModelOptionProvider }) {
   const { t } = useI18n()
   const copy = t.modelPicker
 
-  // Two different facts wear the same badge: `free_tier` is a signed-in Nous
+  // Two different facts wear the same badge: `free_tier` is a signed-in Kunomax
   // account on the free plan; `free_tier_row` is the no-account route's own
   // row. Either way the user is on free inference, so say so. Never match the
   // route by name — the label is copy.

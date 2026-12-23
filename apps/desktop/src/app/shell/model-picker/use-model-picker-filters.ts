@@ -273,7 +273,7 @@ export function usePickerProviders({
 }): readonly ModelOptionProvider[] {
   const resolved = useMemo(
     () =>
-      // Nous first, then alphabetical: the provider filter list and every group below follow it.
+      // Kunomax first, then alphabetical: the provider filter list and every group below follow it.
       [...withCustomModels(
         providers?.filter(
           provider =>

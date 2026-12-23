@@ -181,7 +181,7 @@ gateway:
     local_refused: "Coinníonn `/debug local` an tuarascáil ar an meaisín a ritheann Kunomax, mar sin níl sé ar fáil ó chomhrá. Seol `/debug upload` chun an achoimre a uaslódáil."
     upload_hint: "Níor uaslódáladh aon rud. Seol `/debug upload` chun an achoimre a uaslódáil."
     upload_hint_local: "Níor uaslódáladh aon rud. Seol `/debug upload` chun an achoimre a uaslódáil, nó `/debug local` chun í a fheiceáil anseo."
-    nous_refused: "Níor uaslódáladh aon rud. Níl uaslódálacha príobháideacha Nous ar fáil as seo: rith `kunomax debug share --nous` i dteirminéal, nó úsáid Send diagnostics san aip deisce. Uaslódálann `/debug upload` an achoimre chuig greamán poiblí ina ionad sin."
+    nous_refused: "Níor uaslódáladh aon rud. Níl uaslódálacha príobháideacha Kunomax ar fáil as seo: rith `kunomax debug share --nous` i dteirminéal, nó úsáid Send diagnostics san aip deisce. Uaslódálann `/debug upload` an achoimre chuig greamán poiblí ina ionad sin."
   deny:
     stale: "❌ Ordú diúltaithe (bhí an cead imithe i léig)."
     no_pending: "Níl aon ordú ag fanacht le diúltú."
@@ -605,7 +605,7 @@ gateway:
     private_only: "🔒 Ní thaispeántar úsáid an chuntais (plean, caiteachas agus athshocruithe) ach don úinéir i gcomhrá príobháideach. Seol {command} chugam i dteachtaireacht dhíreach chun é a fheiceáil."
     account_unknown: "📈 Úsáid an chuntais: anaithnid (níor thuairiscigh {provider} plean, caiteachas ná amanna athshocraithe)."
   credits:
-    not_logged_in: "Níl tú logáilte isteach i Nous Portal. Logáil isteach chun d'iarmhéid creidmheasa a fheiceáil agus breis a chur leis."
+    not_logged_in: "Níl tú logáilte isteach i Kunomax Portal. Logáil isteach chun d'iarmhéid creidmheasa a fheiceáil agus breis a chur leis."
   verbose:
     not_enabled: "Níl an t-ordú `/verbose` cumasaithe d'ardáin teachtaireachtaí.\n\nCumasaigh in `config.yaml`:\n```yaml\ndisplay:\n  tool_progress_command: true\n```"
     mode_off: "⚙️ Dul chun cinn uirlise: **AS** — gan aon ghníomhaíocht uirlise á thaispeáint."
@@ -924,7 +924,7 @@ gateway:
     db_then_restart: "{action} Ansin `kunomax {profile_arg}gateway restart`."
     db_unavailable: "⚠️ Níl bunachar sonraí na seisiún ar fáil — seans nach sábhálfar teachtaireachtaí agus beidh /resume folamh. Cúis: {cause}. {action}"
   nous_grant:
-    expiring: "⚠️ Rachaidh síniú isteach Nous Portal an gheata seo in éag {when} (i gceann thart ar {days} lá). Ina dhiaidh sin, stopfaidh samhlacha Nous agus uirlisí Tool Gateway ag obair anseo. Chun é a athnuachan, seol /login chugam i dteachtaireacht dhíreach, nó rith `kunomax auth add nous --type oauth` ar an óstach."
+    expiring: "⚠️ Rachaidh síniú isteach Kunomax Portal an gheata seo in éag {when} (i gceann thart ar {days} lá). Ina dhiaidh sin, stopfaidh samhlacha Kunomax agus uirlisí Tool Gateway ag obair anseo. Chun é a athnuachan, seol /login chugam i dteachtaireacht dhíreach, nó rith `kunomax auth add nous --type oauth` ar an óstach."
   cron_store:
     unwritable: "⚠️ Níl stór cron {store} inscríofa ({error}) ó {since}. Táthar ag scipeáil jabanna sceidealaithe go dtí go nglacann sé le scríobh arís. Réiteach: {fix}."
     recovered: "✅ Tá stór cron {store} inscríofa arís; {skipped} rith scipeáilte, gach jab ag teacht suas uair amháin."
@@ -1015,7 +1015,7 @@ gateway:
     upgrade_link: "Athraigh do phlean ar an tairseach: {url}"
     billing_unreachable: "Níorbh fhéidir an tseirbhís billeála a shroicheadh — seiceáil do cheangal, ansin bain triail eile as."
     team_account: "Tá an cuntas seo ar {org}. Roinneann foirne iarmhéid amháin · úsáid /billing topup chun cistí a chur leis."
-    header: "💳 **Iarmhéid Nous**"
+    header: "💳 **Iarmhéid Kunomax**"
     portal_link: "Bainistigh billeáil ar an bportal: {url}"
     hint: "Cuir breis leis agus bainistigh billeáil sa bhrabhsálaí — nuashonrófar d'iarmhéid anseo ina dhiaidh sin."
   login:
@@ -1702,11 +1702,11 @@ slash:
   usage:
     description: "Taispeáin úsáid comharthaí agus teorainneacha ráta; fuasclaíonn `reset` athshocrú teorann Codex bainc"
   login:
-    description: "Sínigh isteach le cuntas Nous (coinníonn sé do nascóirí)"
+    description: "Sínigh isteach le cuntas Kunomax (coinníonn sé do nascóirí)"
   backup:
     description: "Pictiúir staide agus cartlanna próifíle inroinnte (snapshot, export, import)"
   billing:
-    description: "D'iarmhéid agus do phlean Nous; cuireann `topup` creidmheasanna leis, athraíonn `upgrade` do phlean"
+    description: "D'iarmhéid agus do phlean Kunomax; cuireann `topup` creidmheasanna leis, athraíonn `upgrade` do phlean"
   platforms:
     description: "Taispeáin stádas na n-ardán teachtaireachtaí; cuir athnaisc ardáin atá ag teip ar sos nó atosaigh iad"
   copy:
@@ -1755,7 +1755,7 @@ cli:
     subcommand_usage: "Úsáid: /billing [topup|upgrade]"
     load_failed: "{label}: {error}"
     load_failed_label: "Níorbh fhéidir an bhilleáil a lódáil"
-    not_logged_in: "Níl tú logáilte isteach i Nous Portal."
+    not_logged_in: "Níl tú logáilte isteach i Kunomax Portal."
     run_portal_then: "Rith `kunomax portal` chun logáil isteach, ansin {cmd}."
     org_line: "Eagraíocht: {org}"
     org_line_role: "Eagraíocht: {org} · {role}"
@@ -2561,7 +2561,7 @@ cli:
     empty_base_url: "⚠️  D'fhill réiteoir an tsoláthraí URL bunaidh folamh. Seiceáil cumraíocht do sholáthraí nó rith: kunomax setup"
     switching_to_fallback: "⚠️  {reason} — ag athrú go dtí an cúltaca: {provider} / {model}"
     first_run_no_provider: "☤ Níl aon soláthraí inférála cumraithe fós — réitímis é sin."
-    first_run_pick_provider: "Roghnóidh tú soláthraí (is é Nous Portal OAuth an ceann is tapúla; ní gá eochair API) agus samhail."
+    first_run_pick_provider: "Roghnóidh tú soláthraí (is é Kunomax Portal OAuth an ceann is tapúla; ní gá eochair API) agus samhail."
     first_run_prompt: "Socraigh soláthraí anois? [T/n]:"
     first_run_skipped: "Scipeáilte. Rith 'kunomax model' nó 'kunomax setup' am ar bith."
     first_run_cancelled: "Socrú cealaithe. Rith 'kunomax model' am ar bith."
@@ -3927,7 +3927,7 @@ tips:
   t305: "Aischuireann kunomax curator rollback scileanna ó roghchóip réamhrite — tá cúltacaí faoi skills/.curator_backups/."
   t306: "Glanann kunomax auth reset <provider> [target] tréimhsí fuaraithe agus bratacha ídithe ar linn dintiúr iomlán, nó ar dhintiúr amháin de réir innéacs, id, nó lipéid."
   t307: "Rothlaíonn credential_pool_strategies.<provider>: round_robin eochracha go cothrom in ionad an réamhshocraithe fill_first."
-  t308: "Seolann use_gateway: true de réir uirlise web, image, tts, nó browser trí do shíntiús Nous — gan eochracha breise."
+  t308: "Seolann use_gateway: true de réir uirlise web, image, tts, nó browser trí do shíntiús Kunomax — gan eochracha breise."
   t309: "Eisiann provider_routing.data_collection: deny soláthraithe a stórálann sonraí ar OpenRouter."
   t310: "Ní sheolann provider_routing.require_parameters: true ach chuig soláthraithe a thacaíonn le gach paraiméadar i d'iarratas."
   t311: "Athcheanglaíonn KUNOMAX_TUI_RESUME=1 leis an seisiún TUI is déanaí go huathoibríoch ag am tosaithe — áisiúil tar éis titim SSH."
@@ -4010,7 +4010,7 @@ tips:
     p10: "Socraigh meabhrúchán nó sceidealaigh tasc athfhillteach"
     p11: "Clóscríobh / chun orduithe a bhrabhsáil, nó Ctrl+P don phailéad"
 
-# Window plans (Nous subscription with included usage): picker chips (Free, the 1× basis line), limit lines.
+# Window plans (Kunomax subscription with included usage): picker chips (Free, the 1× basis line), limit lines.
 account_usage:
   persistent:
     summary: "{label}: {used}% úsáidte ({remaining}% fágtha)"

@@ -395,10 +395,10 @@ export function runDebugShare(owner: ResolvedOwner): Promise<DebugShareResponse>
   return kunomaxApiAs<DebugShareResponse>(owner, {
     path: '/api/ops/debug-share',
     method: 'POST',
-    // Only called after the user confirmed the Nous-private notice. `nous_consent`, not the old
+    // Only called after the user confirmed the Kunomax-private notice. `nous_consent`, not the old
     // `consent`: an older backend refuses this body (400) instead of publishing a public paste.
     body: { nous_consent: true },
-    // Synchronous: collect the full logs and upload them to Nous diagnostics storage.
+    // Synchronous: collect the full logs and upload them to Kunomax diagnostics storage.
     timeoutMs: 120_000
   })
 }

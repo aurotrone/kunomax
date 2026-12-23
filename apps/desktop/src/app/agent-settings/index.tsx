@@ -101,7 +101,7 @@ export function AgentSettingsView(props: AgentSettingsViewProps) {
 
       return true
     } catch (err) {
-      // A refused Nous login reads as the sign-in prompt's own words, and offers that prompt.
+      // A refused Kunomax login reads as the sign-in prompt's own words, and offers that prompt.
       setError(offerCloudSignInRefusal(err)?.message ?? (err instanceof Error ? err.message : t.errors.genericFailure))
 
       return false

@@ -1,12 +1,12 @@
 import type { BrowserWindow, IpcMain } from 'electron'
 
 /**
- * The Kunomax Cloud "Sign in to Nous" button runs the Nous sign-in where it can run: the main window
+ * The Kunomax Cloud "Sign in to Kunomax" button runs the Kunomax sign-in where it can run: the main window
  * (only it mounts onboarding). A pop-out's prompt asks main for it; main queues the request, shows
  * the main window (recreating it like a dock `activate` when it was closed) and pokes it. The main
  * window's renderer takes the queued request when poked and once when it mounts, so a request made
  * while it was closed or still loading is run exactly once, never dropped. When that sign-in
- * succeeds (any Nous sign-in, from any entry point), main drops its parked refusals and tells every
+ * succeeds (any Kunomax sign-in, from any entry point), main drops its parked refusals and tells every
  * window (`CLOUD_SIGNIN_SIGNED_IN`): each retires its stale prompts, and one whose own machine is a
  * Cloud row parked on the refusal redials it, the pop-out that asked included.
  */
@@ -22,7 +22,7 @@ export function routeCloudSignInToMainWindow(
     activate: (window: BrowserWindow) => void
     createMainWindow: () => void
     mainWindow: () => BrowserWindow | null
-    /** A Nous sign-in succeeded: the refusals main parked (background never re-asks them) are stale. */
+    /** A Kunomax sign-in succeeded: the refusals main parked (background never re-asks them) are stale. */
     onSignedIn: () => void
     windows: () => BrowserWindow[]
   }

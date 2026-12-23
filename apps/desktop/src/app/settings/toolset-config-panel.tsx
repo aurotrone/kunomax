@@ -97,7 +97,7 @@ function providerConfigured(provider: ToolProvider, envState: Record<string, boo
 
 /**
  * Resolve the readiness pill state for a provider row. The server-computed
- * `status` (keys ∧ Nous entitlement ∧ post-setup install state) is
+ * `status` (keys ∧ Kunomax entitlement ∧ post-setup install state) is
  * authoritative on load: it resolves credential aliases the panel cannot see
  * (a working `OPENAI_API_KEY` satisfies the voice row's display key) and
  * optional entries (keyless tiers). A strict `env_vars.every(is_set)` check
@@ -142,7 +142,7 @@ function providerStatus(
 
 /**
  * Whether a web provider row serves a capability right now. The managed
- * "Nous Subscription" row and the BYOK Firecrawl rows resolve to the same
+ * "Kunomax Subscription" row and the BYOK Firecrawl rows resolve to the same
  * backend name, so the server's `*_via_nous` flag decides which one is lit.
  */
 function capabilityServedBy(provider: ToolProvider, backend: null | string | undefined, viaNous?: boolean): boolean {
@@ -648,7 +648,7 @@ export function ToolsetConfigPanel({ toolset, onConfiguredChange, profile }: Too
   // Default the expanded provider to the one actually active in config
   // (`is_active` / `cfg.active_provider`, mirroring the CLI picker), then the
   // first fully-configured provider, else the first provider. Without this the
-  // panel highlighted the first keyless provider (e.g. Nous Portal) even when
+  // panel highlighted the first keyless provider (e.g. Kunomax Portal) even when
   // the user had already selected another (e.g. DuckDuckGo).
   // eslint-disable-next-line kunomax-desktop/no-atom-mirrored-ref -- one-shot provider-choice claim flag, not an atom mirror
   useEffect(() => {
@@ -693,10 +693,10 @@ export function ToolsetConfigPanel({ toolset, onConfiguredChange, profile }: Too
       )
 
       if (result.needs_nous_auth) {
-        // Managed Nous row selected without Portal entitlement: the config
+        // Managed Kunomax row selected without Portal entitlement: the config
         // keys are written but the backend won't activate until the user
         // signs in (the CLI runs this gate inline; the GUI surfaces it as a
-        // sign-in action). Reuses the existing Nous Portal device-code flow.
+        // sign-in action). Reuses the existing Kunomax Portal device-code flow.
         notify({
           kind: 'warning',
           title: copy.nousAuthNeededTitle,
@@ -740,7 +740,7 @@ export function ToolsetConfigPanel({ toolset, onConfiguredChange, profile }: Too
         return
       }
 
-      // Refetch rather than mirror: whether the capability now rides the Nous
+      // Refetch rather than mirror: whether the capability now rides the Kunomax
       // Tool Gateway or the user's own key is resolved server-side (the
       // managed and BYOK Firecrawl rows share one web_backend).
       await refresh()

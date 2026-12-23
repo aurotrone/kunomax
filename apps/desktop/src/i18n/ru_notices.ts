@@ -51,7 +51,7 @@ export const ruNotices = {
     sendPrompt: 'Отправить предыдущее сообщение'
   },
   billingBlock: {
-    titleNous: 'Кредиты Nous закончились',
+    titleNous: 'Кредиты Kunomax закончились',
     titleProvider: provider => `Кредиты закончились — ${provider}`,
     fallbackMessage: 'В вашем аккаунте закончились кредиты. Пополните баланс, чтобы продолжить.',
     openBilling: 'Открыть биллинг',

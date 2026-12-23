@@ -50,7 +50,7 @@ export const jaNotices = {
     sendPrompt: '先ほどのメッセージを送信'
   },
   billingBlock: {
-    titleNous: 'Nous クレジットが不足しています',
+    titleNous: 'Kunomax クレジットが不足しています',
     titleProvider: provider => `クレジット不足 — ${provider}`,
     fallbackMessage: 'アカウントのクレジットが不足しています。続行するにはクレジットを追加してください。',
     openBilling: '請求を開く',

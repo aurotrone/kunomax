@@ -115,7 +115,7 @@ it('turns the relay’s refused Nous login into a sign-in on the serving gateway
 
   prompt?.action?.onClick()
   await vi.waitFor(() => expect(api).toHaveBeenCalled())
-  // The Nous login is the install's: the sign-in never goes to the remote connection on screen.
+  // The Kunomax login is the install's: the sign-in never goes to the remote connection on screen.
   expect($desktopOnboarding.get().targetScope).toEqual({ connectionId: 'local', profile: 'default' })
   expect(api.mock.calls.map(([request]) => request.connectionId)).toEqual(api.mock.calls.map(() => 'local'))
   closeManualOnboarding()

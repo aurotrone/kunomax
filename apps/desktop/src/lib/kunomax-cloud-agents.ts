@@ -1,5 +1,5 @@
 /**
- * Kunomax Cloud for Settings ▸ Backup & Transfer: the Nous sign-in, the agent list, and a silent
+ * Kunomax Cloud for Settings ▸ Backup & Transfer: the Kunomax sign-in, the agent list, and a silent
  * sign-in to one agent saved as a gateway connection. All through `window.kunomaxDesktop.cloud`
  * (native: the portal browser session in Electron; Webapp: `lib/browser-cloud.ts`) and
  * `window.kunomaxDesktop.connections`, so a test rig stubs those bridge methods.

@@ -6,7 +6,7 @@ import { relativeTime } from './time'
 
 /** One allowance window of the focused route's plan: a share of a subscription, never tokens. */
 export interface RouteAllowanceWindow {
-  /** The server's window id (`day`, `week`, … on a Nous plan; the provider's own label otherwise). */
+  /** The server's window id (`day`, `week`, … on a Kunomax plan; the provider's own label otherwise). */
   id: string
   /** Server-sent display title, when it has one. */
   title?: string

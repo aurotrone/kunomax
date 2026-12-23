@@ -4,7 +4,7 @@ import { test } from 'vitest'
 
 import { backendScopePrefix, LOCAL_CONNECTION_ID, resolveRegistryLocalRoute } from './connection-registry'
 
-// A Cloud primary on another profile with a remote override saved for `default`: the Nous auth host
+// A Cloud primary on another profile with a remote override saved for `default`: the Kunomax auth host
 // (the local gateway minting the Cloud pass) must still be this machine, never delegated to the
 // primary's route, which is the Cloud boot waiting on that very pass.
 test('the Nous auth host is this machine even under a remote override or a remote primary', () => {
@@ -16,7 +16,7 @@ test('the Nous auth host is this machine even under a remote override or a remot
   assert.deepEqual(resolveRegistryLocalRoute('default', { authHost: true }), { delegate: true, poolKey: 'default' })
 })
 
-// The Cloud Nous sign-in (its provider reads, start and polls) must land on the same login the pass
+// The Cloud Kunomax sign-in (its provider reads, start and polls) must land on the same login the pass
 // mint reads: with a remote override for `default`, an ordinary `local`/`default` call follows the
 // override, so the sign-in asks for the auth host and gets this machine's default.
 test("the Cloud sign-in's requests reach the auth host the pass mint reads, not a remote override", async () => {

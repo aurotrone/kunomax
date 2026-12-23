@@ -51,7 +51,7 @@ export const frNotices = {
     sendPrompt: 'Envoyer le message précédent'
   },
   billingBlock: {
-    titleNous: 'Plus de crédits Nous',
+    titleNous: 'Plus de crédits Kunomax',
     titleProvider: provider => `Plus de crédits — ${provider}`,
     fallbackMessage: 'Votre compte est à court de crédits. Ajoutez-en pour continuer.',
     openBilling: 'Ouvrir la facturation',

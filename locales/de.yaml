@@ -181,7 +181,7 @@ gateway:
     local_refused: "`/debug local` behält den Bericht auf dem Rechner, auf dem Kunomax läuft, und ist daher im Chat nicht verfügbar. Senden Sie `/debug upload`, um den Kurzbericht hochzuladen."
     upload_hint: "Es wurde nichts hochgeladen. Senden Sie `/debug upload`, um den Kurzbericht hochzuladen."
     upload_hint_local: "Es wurde nichts hochgeladen. Senden Sie `/debug upload`, um den Kurzbericht hochzuladen, oder `/debug local`, um ihn hier anzuzeigen."
-    nous_refused: "Es wurde nichts hochgeladen. Private Nous-Uploads sind hier nicht verfügbar: Führen Sie `kunomax debug share --nous` in einem Terminal aus oder nutzen Sie Send diagnostics in der Desktop-App. `/debug upload` lädt den Kurzbericht stattdessen in einen öffentlichen Paste hoch."
+    nous_refused: "Es wurde nichts hochgeladen. Private Kunomax-Uploads sind hier nicht verfügbar: Führen Sie `kunomax debug share --nous` in einem Terminal aus oder nutzen Sie Send diagnostics in der Desktop-App. `/debug upload` lädt den Kurzbericht stattdessen in einen öffentlichen Paste hoch."
   deny:
     stale: "❌ Befehl abgelehnt (Genehmigung war veraltet)."
     no_pending: "Kein ausstehender Befehl zum Ablehnen."
@@ -605,7 +605,7 @@ gateway:
     private_only: "🔒 Kontonutzung (Tarif, Ausgaben und Zurücksetzungen) wird nur dem Eigentümer in einem privaten Chat angezeigt. Sende mir {command} als Direktnachricht, um sie zu sehen."
     account_unknown: "📈 Kontonutzung: unbekannt ({provider} hat Tarif, Ausgaben oder Rücksetzzeiten nicht gemeldet)."
   credits:
-    not_logged_in: "Nicht bei Nous Portal angemeldet. Melde dich an, um dein Guthaben zu sehen und aufzuladen."
+    not_logged_in: "Nicht bei Kunomax Portal angemeldet. Melde dich an, um dein Guthaben zu sehen und aufzuladen."
   verbose:
     not_enabled: "Der Befehl `/verbose` ist für Messaging-Plattformen nicht aktiviert.\n\nIn `config.yaml` aktivieren:\n```yaml\ndisplay:\n  tool_progress_command: true\n```"
     mode_off: "⚙️ Tool-Fortschritt: **OFF** — keine Tool-Aktivität angezeigt."
@@ -924,7 +924,7 @@ gateway:
     db_then_restart: "{action} Danach `kunomax {profile_arg}gateway restart`."
     db_unavailable: "⚠️ Sitzungsdatenbank nicht verfügbar — Nachrichten werden möglicherweise nicht gespeichert und /resume bleibt leer. Ursache: {cause}. {action}"
   nous_grant:
-    expiring: "⚠️ Die Nous-Portal-Anmeldung dieses Gateways läuft am {when} ab (in etwa {days} Tag(en)). Danach funktionieren Nous-Modelle und Tool-Gateway-Werkzeuge hier nicht mehr. Zum Erneuern schick mir /login als Direktnachricht oder führe auf dem Host `kunomax auth add nous --type oauth` aus."
+    expiring: "⚠️ Die Kunomax-Portal-Anmeldung dieses Gateways läuft am {when} ab (in etwa {days} Tag(en)). Danach funktionieren Kunomax-Modelle und Tool-Gateway-Werkzeuge hier nicht mehr. Zum Erneuern schick mir /login als Direktnachricht oder führe auf dem Host `kunomax auth add nous --type oauth` aus."
   cron_store:
     unwritable: "⚠️ Cron-Speicher {store} ist seit {since} nicht beschreibbar ({error}). Geplante Jobs werden übersprungen, bis er wieder Schreibzugriffe annimmt. Lösung: {fix}."
     recovered: "✅ Cron-Speicher {store} ist wieder beschreibbar; {skipped} übersprungene Ausführung(en), jeder Job wird einmal nachgeholt."
@@ -1015,7 +1015,7 @@ gateway:
     upgrade_link: "Ändere deinen Tarif im Portal: {url}"
     billing_unreachable: "Abrechnungsdienst nicht erreichbar — prüfen Sie Ihre Verbindung und versuchen Sie es erneut."
     team_account: "Dieses Konto gehört zu {org}. Teams teilen sich ein Guthaben · mit /billing topup Guthaben hinzufügen."
-    header: "💳 **Nous-Guthaben**"
+    header: "💳 **Kunomax-Guthaben**"
     portal_link: "Abrechnung im Portal verwalten: {url}"
     hint: "Laden Sie Guthaben auf und verwalten Sie die Abrechnung im Browser — Ihr Guthaben wird hier anschließend aktualisiert."
   login:
@@ -1702,11 +1702,11 @@ slash:
   usage:
     description: "Token-Verbrauch und Rate-Limits anzeigen; `reset` löst einen gespeicherten Codex-Limit-Reset ein"
   login:
-    description: "Mit einem Nous-Konto anmelden (behält Ihre Connectors)"
+    description: "Mit einem Kunomax-Konto anmelden (behält Ihre Connectors)"
   backup:
     description: "Zustands-Snapshots und teilbare Profilarchive (snapshot, export, import)"
   billing:
-    description: "Dein Nous-Guthaben und Tarif; `topup` lädt Guthaben auf, `upgrade` ändert deinen Tarif"
+    description: "Dein Kunomax-Guthaben und Tarif; `topup` lädt Guthaben auf, `upgrade` ändert deinen Tarif"
   platforms:
     description: "Status der Messaging-Plattformen anzeigen; Wiederverbindungen einer fehlschlagenden Plattform pausieren oder fortsetzen"
   copy:
@@ -1755,7 +1755,7 @@ cli:
     subcommand_usage: "Verwendung: /billing [topup|upgrade]"
     load_failed: "{label}: {error}"
     load_failed_label: "Abrechnung konnte nicht geladen werden"
-    not_logged_in: "Nicht bei Nous Portal angemeldet."
+    not_logged_in: "Nicht bei Kunomax Portal angemeldet."
     run_portal_then: "Führen Sie `kunomax portal` aus, um sich anzumelden, und dann {cmd}."
     org_line: "Org: {org}"
     org_line_role: "Org: {org} · {role}"
@@ -2561,7 +2561,7 @@ cli:
     empty_base_url: "⚠️  Der Anbieter-Resolver hat eine leere Basis-URL zurückgegeben. Prüfen Sie Ihre Anbieter-Konfiguration oder führen Sie aus: kunomax setup"
     switching_to_fallback: "⚠️  {reason} — Wechsel auf Rückfall: {provider} / {model}"
     first_run_no_provider: "☤ Es ist noch kein Inferenz-Anbieter konfiguriert — das ändern wir jetzt."
-    first_run_pick_provider: "Sie wählen einen Anbieter (Nous Portal OAuth ist am schnellsten; kein API-Schlüssel nötig) und ein Modell."
+    first_run_pick_provider: "Sie wählen einen Anbieter (Kunomax Portal OAuth ist am schnellsten; kein API-Schlüssel nötig) und ein Modell."
     first_run_prompt: "Jetzt einen Anbieter einrichten? [Y/n]:"
     first_run_skipped: "Übersprungen. Führen Sie jederzeit 'kunomax model' oder 'kunomax setup' aus."
     first_run_cancelled: "Einrichtung abgebrochen. Führen Sie jederzeit 'kunomax model' aus."
@@ -3927,7 +3927,7 @@ tips:
   t305: "kunomax curator rollback stellt Skills aus einem Schnappschuss vor dem Lauf wieder her — Backups liegen unter skills/.curator_backups/."
   t306: "kunomax auth reset <provider> [target] löscht Cooldowns und Erschöpfungsmarker für einen ganzen Zugangsdaten-Pool oder für ein einzelnes Zugangsdatum per Index, ID oder Label."
   t307: "credential_pool_strategies.<provider>: round_robin rotiert Schlüssel gleichmäßig statt des Standards fill_first."
-  t308: "use_gateway: true pro Tool leitet web, image, tts oder browser über Ihr Nous-Abonnement — keine zusätzlichen Schlüssel nötig."
+  t308: "use_gateway: true pro Tool leitet web, image, tts oder browser über Ihr Kunomax-Abonnement — keine zusätzlichen Schlüssel nötig."
   t309: "provider_routing.data_collection: deny schließt auf OpenRouter Anbieter aus, die Daten speichern."
   t310: "provider_routing.require_parameters: true leitet nur an Anbieter, die jeden Parameter Ihrer Anfrage unterstützen."
   t311: "KUNOMAX_TUI_RESUME=1 verbindet sich beim Start automatisch wieder mit der letzten TUI-Sitzung — praktisch nach SSH-Abbrüchen."
@@ -4010,7 +4010,7 @@ tips:
     p10: "Richte eine Erinnerung ein oder plane eine wiederkehrende Aufgabe"
     p11: "Geben Sie / ein, um Befehle zu durchsuchen, oder Ctrl+P für die Palette"
 
-# Window plans (Nous subscription with included usage): picker chips (Free, the 1× basis line), limit lines.
+# Window plans (Kunomax subscription with included usage): picker chips (Free, the 1× basis line), limit lines.
 account_usage:
   persistent:
     summary: "{label}: {used}% genutzt ({remaining}% verbleibend)"

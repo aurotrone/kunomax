@@ -58,7 +58,7 @@ export function machineRowFacts(
 /** A machine's state as the app knows it: the gateway's own for the window's machine, the roster's
  *  reach for another, unless this window holds a socket to it (*socket*): the roster is asked only
  *  on demand, so a socket that dropped or is dialing is the newer word. A Kunomax Cloud machine
- *  (*cloud*: its saved row carries the machine link) that is asleep or waiting on a Nous sign-in
+ *  (*cloud*: its saved row carries the machine link) that is asleep or waiting on a Kunomax sign-in
  *  (never one whose dial met a real failure, *failed*) is available, Connected, everywhere: the
  *  roster only stops BACKGROUND contact with it (it is not asked, so it is not woken), and the user's open, send or
  *  Reconnect is what wakes it or meets the Sign in again prompt. It reads so from the saved row at

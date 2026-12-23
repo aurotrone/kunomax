@@ -18,7 +18,7 @@ export const ruGatewayHost: GatewayHostTranslations = {
   webAccess: {
     title: 'Веб-доступ',
     intro:
-      'Откройте Kunomax этого компьютера с телефона или другого компьютера, войдя через аккаунт Nous. Вошедший может запускать команды на этом компьютере.',
+      'Откройте Kunomax этого компьютера с телефона или другого компьютера, войдя через аккаунт Kunomax. Вошедший может запускать команды на этом компьютере.',
     failed: 'Не удалось изменить веб-доступ',
     running: 'Работает',
     stopped: 'Остановлен',
@@ -27,7 +27,7 @@ export const ruGatewayHost: GatewayHostTranslations = {
     restartNeeded: 'Нужен перезапуск',
     unavailable: 'Недоступен',
     notRunningDetail: 'Запустите его, чтобы открыть Kunomax с другого устройства.',
-    needsNous: 'Сначала войдите в аккаунт Nous в разделе «Провайдеры».',
+    needsNous: 'Сначала войдите в аккаунт Kunomax в разделе «Провайдеры».',
     runningLan: 'Откройте этот адрес на устройстве в той же сети.',
     runningPublic: 'Доступен через ваш URL.',
     runningLocal:
@@ -45,7 +45,7 @@ export const ruGatewayHost: GatewayHostTranslations = {
     startStages: {
       preparing: 'Готовим веб-приложение. Сборка может занять несколько минут.',
       building: 'Собираем веб-приложение. Это может занять несколько минут.',
-      registering: 'Настраиваем вход через Nous для этого адреса.',
+      registering: 'Настраиваем вход через Kunomax для этого адреса.',
       restarting: 'Перезапускаем шлюз, чтобы открыть веб-приложение.'
     },
     startElapsed: time => `Прошло: ${time}`,

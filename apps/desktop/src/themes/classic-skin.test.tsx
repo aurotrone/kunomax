@@ -7,7 +7,7 @@ import { $shellChoice } from '@/store/shell-variant'
 import type { useTheme } from './context'
 import { skinToDesktopTheme } from './skin'
 
-// These cases pin the CLASSIC shell's default skin (Nous); the redesign's own
+// These cases pin the CLASSIC shell's default skin (Kunomax); the redesign's own
 // default (Portal) is covered in shell-default-skin.test.tsx.
 beforeEach(() => $shellChoice.set(false))
 afterEach(() => $shellChoice.set(null))

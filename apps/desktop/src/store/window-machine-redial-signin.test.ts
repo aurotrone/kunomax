@@ -1,7 +1,7 @@
 // @vitest-environment jsdom
 import { afterEach, expect, it, vi } from 'vitest'
 
-// A Nous sign-in is the user's request to reach the machine whose refused login asked for it: it
+// A Kunomax sign-in is the user's request to reach the machine whose refused login asked for it: it
 // redials only a window parked on that refusal. A window whose Cloud machine is merely asleep
 // (never refused, never clicked) stays asleep: background never wakes.
 
@@ -41,7 +41,7 @@ it('a sign-in redials the window parked on its refusal, never a merely asleep on
   expect(reconnectGateway).toHaveBeenCalledOnce()
 })
 
-// The user pressed Sign in to Nous, then cancelled: the refusal mark must not swallow their next
+// The user pressed Sign in to Kunomax, then cancelled: the refusal mark must not swallow their next
 // click. Each new open makes one real attempt; a refusal it meets stops only that attempt.
 it('after a cancelled sign-in, the next click dials the machine again', async () => {
   const { markCloudSignInRefused } = await import('@/lib/cloud-signin-refusal')

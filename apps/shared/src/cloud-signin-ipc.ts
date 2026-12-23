@@ -14,7 +14,7 @@
 
 export const CLOUD_SIGNIN_IPC_KEY = '__kunomaxCloudSignIn__'
 
-/** What a refused Nous login says: the machine's row and the portal's reason. */
+/** What a refused Kunomax login says: the machine's row and the portal's reason. */
 export interface CloudSignInIpcFacts {
   connectionId: string
   detail: string

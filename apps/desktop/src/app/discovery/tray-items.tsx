@@ -702,7 +702,7 @@ const $mobileAppItem = computed($gatewayState, (state): null | TrayItemState =>
   state === 'open' ? { news: 'v1' } : null
 )
 
-/** The mobile app's download page, and for a person on a paid Nous Portal plan a way to move their
+/** The mobile app's download page, and for a person on a paid Kunomax Portal plan a way to move their
  *  agents to Kunomax Cloud, where they stay on for the app. The plan is read while the row shows,
  *  again for each route or account the window moves to. The card brings news rather than demanding
  *  anything, so its action is the quiet one: the loud primary is for the update that needs doing. */

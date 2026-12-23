@@ -181,7 +181,7 @@ gateway:
     local_refused: "`/debug local`은 보고서를 Kunomax가 실행 중인 컴퓨터에만 보관하므로 채팅에서는 사용할 수 없습니다. 요약 보고서를 업로드하려면 `/debug upload`를 보내세요."
     upload_hint: "아무것도 업로드되지 않았습니다. 요약 보고서를 업로드하려면 `/debug upload`를 보내세요."
     upload_hint_local: "아무것도 업로드되지 않았습니다. 요약 보고서를 업로드하려면 `/debug upload`를, 여기에서 보려면 `/debug local`을 보내세요."
-    nous_refused: "아무것도 업로드되지 않았습니다. 여기에서는 Nous 비공개 업로드를 사용할 수 없습니다. 터미널에서 `kunomax debug share --nous`를 실행하거나 데스크톱 앱의 Send diagnostics를 사용하세요. `/debug upload`는 대신 요약을 공개 paste에 업로드합니다."
+    nous_refused: "아무것도 업로드되지 않았습니다. 여기에서는 Kunomax 비공개 업로드를 사용할 수 없습니다. 터미널에서 `kunomax debug share --nous`를 실행하거나 데스크톱 앱의 Send diagnostics를 사용하세요. `/debug upload`는 대신 요약을 공개 paste에 업로드합니다."
   deny:
     stale: "❌ 명령이 거부되었습니다 (승인이 만료됨)."
     no_pending: "거부 대기 중인 명령이 없습니다."
@@ -605,7 +605,7 @@ gateway:
     private_only: "🔒 계정 사용량(플랜, 지출, 초기화)은 비공개 채팅에서 소유자에게만 표시됩니다. 확인하려면 다이렉트 메시지로 {command}를 보내세요."
     account_unknown: "📈 계정 사용량: 알 수 없음 ({provider}이(가) 플랜, 지출 또는 초기화 시간을 보고하지 않았습니다)."
   credits:
-    not_logged_in: "Nous Portal에 로그인되어 있지 않습니다. 로그인하면 크레딧 잔액 확인 및 충전을 할 수 있습니다."
+    not_logged_in: "Kunomax Portal에 로그인되어 있지 않습니다. 로그인하면 크레딧 잔액 확인 및 충전을 할 수 있습니다."
   verbose:
     not_enabled: "`/verbose` 명령은 메시징 플랫폼에서 활성화되어 있지 않습니다.\n\n`config.yaml`에서 활성화하세요:\n```yaml\ndisplay:\n  tool_progress_command: true\n```"
     mode_off: "⚙️ 도구 진행 상황: **OFF** — 도구 활동이 표시되지 않습니다."
@@ -924,7 +924,7 @@ gateway:
     db_then_restart: "{action} 그런 다음 `kunomax {profile_arg}gateway restart`를 실행하세요."
     db_unavailable: "⚠️ 세션 데이터베이스를 사용할 수 없어요 — 메시지가 저장되지 않을 수 있고 /resume이 비어 있을 거예요. 원인: {cause}. {action}"
   nous_grant:
-    expiring: "⚠️ 이 게이트웨이의 Nous Portal 로그인이 {when}에 만료됩니다(약 {days}일 남음). 그 후에는 여기서 Nous 모델과 Tool Gateway 도구가 작동하지 않습니다. 갱신하려면 다이렉트 메시지로 /login을 보내거나 호스트에서 `kunomax auth add nous --type oauth`를 실행하세요."
+    expiring: "⚠️ 이 게이트웨이의 Kunomax Portal 로그인이 {when}에 만료됩니다(약 {days}일 남음). 그 후에는 여기서 Kunomax 모델과 Tool Gateway 도구가 작동하지 않습니다. 갱신하려면 다이렉트 메시지로 /login을 보내거나 호스트에서 `kunomax auth add nous --type oauth`를 실행하세요."
   cron_store:
     unwritable: "⚠️ cron 저장소 {store}에 {since}부터 쓸 수 없습니다 ({error}). 다시 쓸 수 있을 때까지 예약된 작업을 건너뜁니다. 해결: {fix}."
     recovered: "✅ cron 저장소 {store}에 다시 쓸 수 있습니다. 건너뛴 실행 {skipped}건, 작업마다 한 번씩 따라잡습니다."
@@ -1015,7 +1015,7 @@ gateway:
     upgrade_link: "포털에서 플랜 변경: {url}"
     billing_unreachable: "결제 서비스에 연결할 수 없어요 — 연결 상태를 확인한 뒤 다시 시도하세요."
     team_account: "이 계정은 {org}에 속해 있어요. 팀은 하나의 잔액을 함께 써요 · /billing topup으로 충전할 수 있어요."
-    header: "💳 **Nous 잔액**"
+    header: "💳 **Kunomax 잔액**"
     portal_link: "포털에서 결제 관리: {url}"
     hint: "브라우저에서 충전과 결제 관리를 하면 잔액이 여기에도 곧 반영돼요."
   login:
@@ -1702,11 +1702,11 @@ slash:
   usage:
     description: "토큰 사용량과 요청 제한 표시; `reset`은 적립된 Codex 한도 초기화 사용"
   login:
-    description: "Nous 계정으로 로그인 (커넥터 유지)"
+    description: "Kunomax 계정으로 로그인 (커넥터 유지)"
   backup:
     description: "상태 스냅샷과 공유 가능한 프로필 아카이브 (snapshot, export, import)"
   billing:
-    description: "Nous 잔액과 플랜; `topup`은 크레딧 추가, `upgrade`는 플랜 변경"
+    description: "Kunomax 잔액과 플랜; `topup`은 크레딧 추가, `upgrade`는 플랜 변경"
   platforms:
     description: "메시징 플랫폼 상태 표시; 실패 중인 플랫폼의 재연결을 일시 중지하거나 재개"
   copy:
@@ -1755,7 +1755,7 @@ cli:
     subcommand_usage: "사용법: /billing [topup|upgrade]"
     load_failed: "{label}: {error}"
     load_failed_label: "결제 정보를 불러올 수 없어요"
-    not_logged_in: "Nous Portal에 로그인되어 있지 않아요."
+    not_logged_in: "Kunomax Portal에 로그인되어 있지 않아요."
     run_portal_then: "`kunomax portal`로 로그인한 뒤 {cmd}을(를) 실행하세요."
     org_line: "조직: {org}"
     org_line_role: "조직: {org} · {role}"
@@ -2561,7 +2561,7 @@ cli:
     empty_base_url: "⚠️  제공자 리졸버가 빈 기본 URL을 반환했어요. 제공자 설정을 확인하거나 kunomax setup을 실행해 주세요"
     switching_to_fallback: "⚠️  {reason} — 대체 제공자로 전환해요: {provider} / {model}"
     first_run_no_provider: "☤ 아직 설정된 추론 제공자가 없어요 — 지금 설정해 볼게요."
-    first_run_pick_provider: "제공자(Nous Portal OAuth가 가장 빨라요, API 키 불필요)와 모델을 선택하게 돼요."
+    first_run_pick_provider: "제공자(Kunomax Portal OAuth가 가장 빨라요, API 키 불필요)와 모델을 선택하게 돼요."
     first_run_prompt: "지금 제공자를 설정할까요? [Y/n]:"
     first_run_skipped: "건너뛰었어요. 언제든 'kunomax model' 또는 'kunomax setup'을 실행할 수 있어요."
     first_run_cancelled: "설정이 취소됐어요. 언제든 'kunomax model'을 실행할 수 있어요."
@@ -3927,7 +3927,7 @@ tips:
   t305: "kunomax curator rollback은 실행 전 스냅샷에서 스킬을 복원해요 — 백업은 skills/.curator_backups/ 아래에 있어요."
   t306: "kunomax auth reset <provider> [target]은 자격 증명 풀 전체, 또는 인덱스·id·라벨로 지정한 자격 증명 하나의 쿨다운과 소진 플래그를 지워요."
   t307: "credential_pool_strategies.<provider>: round_robin은 기본값 fill_first 대신 키를 균등하게 순환해요."
-  t308: "도구별 use_gateway: true는 web, image, tts, browser를 Nous 구독으로 라우팅해요 — 추가 키가 필요 없어요."
+  t308: "도구별 use_gateway: true는 web, image, tts, browser를 Kunomax 구독으로 라우팅해요 — 추가 키가 필요 없어요."
   t309: "provider_routing.data_collection: deny는 OpenRouter에서 데이터를 저장하는 제공자를 제외해요."
   t310: "provider_routing.require_parameters: true는 요청의 모든 파라미터를 지원하는 제공자에게만 라우팅해요."
   t311: "KUNOMAX_TUI_RESUME=1은 실행 시 가장 최근 TUI 세션에 자동으로 다시 연결해요 — SSH가 끊긴 뒤에 유용해요."
@@ -4010,7 +4010,7 @@ tips:
     p10: "리마인더를 설정하거나 반복 작업을 예약해 줘"
     p11: "/ 를 입력해 명령을 둘러보거나 Ctrl+P로 팔레트를 여세요"
 
-# Window plans (Nous subscription with included usage): picker chips (Free, the 1× basis line), limit lines.
+# Window plans (Kunomax subscription with included usage): picker chips (Free, the 1× basis line), limit lines.
 account_usage:
   persistent:
     summary: "{label}: {used}% 사용 ({remaining}% 남음)"

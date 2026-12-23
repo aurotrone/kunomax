@@ -92,7 +92,7 @@ describe('useGatewayScopeRefresh model pick preservation', () => {
       await Promise.resolve()
     })
 
-    // Must NOT overwrite the saved openai-codex manual pick with the Nous config default.
+    // Must NOT overwrite the saved openai-codex manual pick with the Kunomax config default.
     expect($currentModel.get()).toBe('gpt-6.3-astra')
     expect($currentProvider.get()).toBe('openai-codex')
     expect(getCurrentModelSource()).toBe('manual')
@@ -133,7 +133,7 @@ describe('useGatewayScopeRefresh model pick preservation', () => {
     expect($currentProvider.get()).toBe('anthropic')
     expect(getCurrentModelSource()).toBe('default')
 
-    // Switch back to 'default' -> restores its saved openai-codex manual pick instead of clobbering with Nous.
+    // Switch back to 'default' -> restores its saved openai-codex manual pick instead of clobbering with Kunomax.
     $activeGatewayProfile.set('default')
     setComposerSelectionOwner('local', 'default')
     await act(async () => {

@@ -181,7 +181,7 @@ gateway:
     local_refused: "يُبقي `/debug local` التقرير على الجهاز الذي يشغّل Kunomax، لذا فهو غير متاح من المحادثة. أرسل `/debug upload` لرفع التقرير الموجز."
     upload_hint: "لم يُرفع أي شيء. أرسل `/debug upload` لرفع التقرير الموجز."
     upload_hint_local: "لم يُرفع أي شيء. أرسل `/debug upload` لرفع التقرير الموجز، أو `/debug local` لعرضه هنا."
-    nous_refused: "لم يُرفع أي شيء. الرفع الخاص إلى Nous غير متاح من هنا: شغّل `kunomax debug share --nous` في الطرفية، أو استخدم Send diagnostics في تطبيق سطح المكتب. يرفع `/debug upload` الملخص إلى موقع لصق عام بدلًا من ذلك."
+    nous_refused: "لم يُرفع أي شيء. الرفع الخاص إلى Kunomax غير متاح من هنا: شغّل `kunomax debug share --nous` في الطرفية، أو استخدم Send diagnostics في تطبيق سطح المكتب. يرفع `/debug upload` الملخص إلى موقع لصق عام بدلًا من ذلك."
   deny:
     stale: "❌ رُفض الأمر (الموافقة كانت قديمة)."
     no_pending: "لا يوجد أمر معلّق لرفضه."
@@ -605,7 +605,7 @@ gateway:
     private_only: "🔒 يُعرض استخدام الحساب (الخطة والإنفاق ومواعيد إعادة التعيين) للمالك فقط في محادثة خاصة. أرسل {command} إليّ في رسالة مباشرة لرؤيته."
     account_unknown: "📈 استخدام الحساب: غير معروف (لم يُبلغ {provider} عن الخطة أو الإنفاق أو مواعيد إعادة التعيين)."
   credits:
-    not_logged_in: "لم تُسجّل الدخول إلى Nous Portal. سجّل الدخول لرؤية رصيد أرصدتك وإعادة الشحن."
+    not_logged_in: "لم تُسجّل الدخول إلى Kunomax Portal. سجّل الدخول لرؤية رصيد أرصدتك وإعادة الشحن."
   verbose:
     not_enabled: "الأمر `/verbose` غير مُفعّل لمنصّات المراسلة.\n\nفعّله في `config.yaml`:\n```yaml\ndisplay:\n  tool_progress_command: true\n```"
     mode_off: "⚙️ تقدّم الأدوات: **مُعطّل** — لا يُعرض نشاط الأدوات."
@@ -924,7 +924,7 @@ gateway:
     db_then_restart: "{action} ثم `kunomax {profile_arg}gateway restart`."
     db_unavailable: "⚠️ قاعدة بيانات الجلسات غير متاحة — قد لا تُحفظ الرسائل وسيكون /resume فارغًا. السبب: {cause}. {action}"
   nous_grant:
-    expiring: "⚠️ ينتهي تسجيل دخول هذه البوابة إلى Nous Portal في {when} (بعد نحو {days} يوم). بعد ذلك تتوقف نماذج Nous وأدوات Tool Gateway عن العمل هنا. لتجديده، أرسل /login إليّ في رسالة مباشرة، أو شغّل `kunomax auth add nous --type oauth` على المضيف."
+    expiring: "⚠️ ينتهي تسجيل دخول هذه البوابة إلى Kunomax Portal في {when} (بعد نحو {days} يوم). بعد ذلك تتوقف نماذج Kunomax وأدوات Tool Gateway عن العمل هنا. لتجديده، أرسل /login إليّ في رسالة مباشرة، أو شغّل `kunomax auth add nous --type oauth` على المضيف."
   cron_store:
     unwritable: "⚠️ مخزن cron ‏{store} غير قابل للكتابة ({error}) منذ {since}. يتم تخطي المهام المجدولة حتى يقبل الكتابة مجددًا. الحل: {fix}."
     recovered: "✅ مخزن cron ‏{store} قابل للكتابة مجددًا؛ {skipped} تشغيل/تشغيلات متخطاة، وستُعوَّض كل مهمة مرة واحدة."
@@ -1015,7 +1015,7 @@ gateway:
     upgrade_link: "غيّر خطتك من البوابة: {url}"
     billing_unreachable: "تعذّر الوصول إلى خدمة الفوترة — تحقق من اتصالك ثم أعد المحاولة."
     team_account: "هذا الحساب ضمن {org}. تتشارك الفرق رصيدًا واحدًا · استخدم /billing topup لإضافة أموال."
-    header: "💳 **رصيد Nous**"
+    header: "💳 **رصيد Kunomax**"
     portal_link: "أدِر الفوترة من البوابة: {url}"
     hint: "أعد تعبئة الرصيد وأدِر الفوترة في المتصفح — سيتحدّث رصيدك هنا بعد ذلك."
   login:
@@ -1702,11 +1702,11 @@ slash:
   usage:
     description: "عرض استخدام الرموز وحدود المعدّل؛ `reset` يستبدل إعادة تعيين حد Codex المدّخرة"
   login:
-    description: "تسجيل الدخول بحساب Nous (مع الاحتفاظ بموصّلاتك)"
+    description: "تسجيل الدخول بحساب Kunomax (مع الاحتفاظ بموصّلاتك)"
   backup:
     description: "لقطات الحالة وأرشيفات الملفات الشخصية القابلة للمشاركة (snapshot, export, import)"
   billing:
-    description: "رصيدك وخطتك في Nous؛ `topup` يضيف رصيدًا، و`upgrade` يغيّر خطتك"
+    description: "رصيدك وخطتك في Kunomax؛ `topup` يضيف رصيدًا، و`upgrade` يغيّر خطتك"
   platforms:
     description: "عرض حالة منصات المراسلة؛ إيقاف أو استئناف إعادة اتصال منصة متعطّلة"
   copy:
@@ -1755,7 +1755,7 @@ cli:
     subcommand_usage: "الاستخدام: /billing [topup|upgrade]"
     load_failed: "{label}: {error}"
     load_failed_label: "تعذّر تحميل الفوترة"
-    not_logged_in: "لم تسجّل الدخول إلى Nous Portal."
+    not_logged_in: "لم تسجّل الدخول إلى Kunomax Portal."
     run_portal_then: "شغّل `kunomax portal` لتسجيل الدخول، ثم {cmd}."
     org_line: "المؤسسة: {org}"
     org_line_role: "المؤسسة: {org} · {role}"
@@ -2561,7 +2561,7 @@ cli:
     empty_base_url: "⚠️  أعاد محدّد المزوّد عنوان URL أساسيًا فارغًا. تحقق من إعدادات المزوّد أو شغّل: kunomax setup"
     switching_to_fallback: "⚠️  {reason} — جارٍ التبديل إلى البديل: {provider} / {model}"
     first_run_no_provider: "☤ لم يُضبط أي مزوّد استدلال بعد — لنُصلح ذلك."
-    first_run_pick_provider: "ستختار مزوّدًا (Nous Portal OAuth هو الأسرع؛ لا يحتاج مفتاح API) ونموذجًا."
+    first_run_pick_provider: "ستختار مزوّدًا (Kunomax Portal OAuth هو الأسرع؛ لا يحتاج مفتاح API) ونموذجًا."
     first_run_prompt: "هل تريد إعداد مزوّد الآن؟ [Y/n]:"
     first_run_skipped: "تم التخطّي. شغّل 'kunomax model' أو 'kunomax setup' في أي وقت."
     first_run_cancelled: "أُلغي الإعداد. شغّل 'kunomax model' في أي وقت."
@@ -3927,7 +3927,7 @@ tips:
   t305: "kunomax curator rollback يستعيد المهارات من لقطة سابقة للتشغيل — النسخ الاحتياطية تحت skills/.curator_backups/."
   t306: "kunomax auth reset <provider> [target] يمسح فترات التهدئة وعلامات النفاد عن مجمّع اعتمادات كامل، أو عن اعتماد واحد بالفهرس أو المعرّف أو التسمية."
   t307: "credential_pool_strategies.<provider>: round_robin يدوّر المفاتيح بالتساوي بدلًا من الافتراضي fill_first."
-  t308: "use_gateway: true لكل أداة يوجّه web أو image أو tts أو browser عبر اشتراكك في Nous — دون مفاتيح إضافية."
+  t308: "use_gateway: true لكل أداة يوجّه web أو image أو tts أو browser عبر اشتراكك في Kunomax — دون مفاتيح إضافية."
   t309: "provider_routing.data_collection: deny يستثني المزوّدين الذين يخزّنون البيانات على OpenRouter."
   t310: "provider_routing.require_parameters: true يوجّه فقط إلى المزوّدين الذين يدعمون كل معامل في طلبك."
   t311: "KUNOMAX_TUI_RESUME=1 يُعيد الاتصال تلقائيًا بأحدث جلسة TUI عند الإطلاق — مفيد بعد انقطاع SSH."
@@ -4010,7 +4010,7 @@ tips:
     p10: "اضبط تذكيرًا أو جدولة مهمة متكررة"
     p11: "اكتب / لاستعراض الأوامر، أو Ctrl+P للوحة الأوامر"
 
-# Window plans (Nous subscription with included usage): picker chips (Free, the 1× basis line), limit lines.
+# Window plans (Kunomax subscription with included usage): picker chips (Free, the 1× basis line), limit lines.
 account_usage:
   persistent:
     summary: "{label}: {used}% مستخدم ({remaining}% متبقي)"

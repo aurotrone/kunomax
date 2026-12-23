@@ -520,7 +520,7 @@ describe('useGatewayBoot tab-wake recovery', () => {
     expect(mintCalls).toBe(2)
   })
 
-  // A Cloud machine as the primary whose pass this Nous login is refused (Desktop main's structured
+  // A Cloud machine as the primary whose pass this Kunomax login is refused (Desktop main's structured
   // IPC rejection): one prompt, and no automatic redial at all (backoff, focus, tab wake) until the
   // user's own open, which tries exactly once.
   it("parks a Cloud primary's refused Nous login until the user's own open", async () => {

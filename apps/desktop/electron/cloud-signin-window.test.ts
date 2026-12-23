@@ -28,7 +28,7 @@ interface FakeWindow {
 
 const fakeWindow = (): FakeWindow => ({ isDestroyed: () => false, webContents: { send: vi.fn() } })
 
-// A pop-out's "Sign in to Nous" after the main window was closed: main recreates the main window
+// A pop-out's "Sign in to Kunomax" after the main window was closed: main recreates the main window
 // (like a dock activate) and the request waits until that window's renderer takes it, once.
 test('a sign-in request with the main window closed recreates it and is taken exactly once', () => {
   const ipc = ipcStub()

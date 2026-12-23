@@ -29,7 +29,7 @@ export async function redialWindowMachineForUserOpen(connectionId: null | string
 
   await redialParkedCloudWindowMachine()
 
-  // The dial met a refused Nous login: its Sign in again prompt is the answer, so the open stops
+  // The dial met a refused Kunomax login: its Sign in again prompt is the answer, so the open stops
   // here with that refusal (the opener shows nothing beside the prompt), never on a later
   // "gateway is not connected" that would read as a second failure.
   const row = windowCloudRow()
@@ -40,7 +40,7 @@ export async function redialWindowMachineForUserOpen(connectionId: null | string
   }
 }
 
-/** A Nous sign-in succeeded with *refused* the machines it lifted in this window: the window parked on
+/** A Kunomax sign-in succeeded with *refused* the machines it lifted in this window: the window parked on
  *  one of them redials it (the sign-in was the user's request to reach it; a pop-out parked at its
  *  open has no row to click). A window whose machine is merely asleep is left asleep. */
 export async function redialAfterNousSignIn(refused: ReadonlySet<string>): Promise<void> {

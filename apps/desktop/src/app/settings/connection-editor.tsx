@@ -216,7 +216,7 @@ function ConnectionEditorForm({
   )
 }
 
-/** The Cloud tab of the add editor: machines of this Kunomax's Nous sign-in are saved by the
+/** The Cloud tab of the add editor: machines of this Kunomax's Kunomax sign-in are saved by the
  *  gateway itself, so there is nothing to enter; it says where they are, or how to sign in. */
 function CloudEditorNotice({ load, onCancel }: { load: CloudMachinesLoad; onCancel: () => void }) {
   const { t } = useI18n()

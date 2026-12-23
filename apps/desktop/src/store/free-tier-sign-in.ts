@@ -350,7 +350,7 @@ export async function beginFreeTierSignIn(requestGateway: FreeTierRequester) {
 
   const minting = !status?.has_guest
 
-  // No free-tier identity AND a real Nous account already connected: there is
+  // No free-tier identity AND a real Kunomax account already connected: there is
   // nothing to transfer. Say so instead of minting a guest the user does not
   // need. A failed provider read is not proof either way — fall through and let
   // the start call be the authority.

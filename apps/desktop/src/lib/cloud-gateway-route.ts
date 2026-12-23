@@ -16,7 +16,7 @@ function answered(error: unknown): boolean {
 }
 
 /**
- * Native Desktop's Kunomax Cloud transport: this computer's gateway, which holds the install's Nous
+ * Native Desktop's Kunomax Cloud transport: this computer's gateway, which holds the install's Kunomax
  * login, asked passively (Kunomax Cloud never starts or installs a local runtime). There is no other
  * gateway to fall back to: one that does not answer is `no_gateway`, and one too old for the routes
  * says so itself (Desktop and its Kunomax update separately).

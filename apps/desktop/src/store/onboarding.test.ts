@@ -881,7 +881,7 @@ describe('manual onboarding (Settings / Add provider on an already-configured in
     }
 
     // The user already has a working, different default configured — the
-    // exact scenario from the bug report (anthropic default, connecting Nous
+    // exact scenario from the bug report (anthropic default, connecting Kunomax
     // Portal as an *additional* provider from Settings).
     $desktopOnboarding.set(
       baseState({

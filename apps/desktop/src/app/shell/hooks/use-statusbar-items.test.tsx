@@ -909,7 +909,7 @@ describe('plan usage chip', () => {
       return section
     }
 
-    // A local route has no allowance; the signed-in Nous plan next to it is not this route's.
+    // A local route has no allowance; the signed-in Kunomax plan next to it is not this route's.
     expect(popover()).toBeNull()
     focusPane('tile-b')
     expect(popover()).toBeNull() // No owner result yet; the ambient account cannot stand in.

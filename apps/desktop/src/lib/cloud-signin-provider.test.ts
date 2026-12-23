@@ -4,9 +4,9 @@ import { afterEach, expect, it, vi } from 'vitest'
 import { listenForCloudSignIn } from '@/lib/cloud-signin'
 import { $desktopOnboarding, startCloudNousSignIn } from '@/store/onboarding'
 
-// Only a Nous sign-in is the Kunomax Cloud sign-in signal. A Cloud sign-in the user abandoned before
+// Only a Kunomax sign-in is the Kunomax Cloud sign-in signal. A Cloud sign-in the user abandoned before
 // its provider launched leaves nothing behind, so a later sign-in to another provider never tells
-// the windows a Nous sign-in succeeded.
+// the windows a Kunomax sign-in succeeded.
 
 afterEach(() => {
   delete (window as { kunomaxDesktop?: unknown }).kunomaxDesktop

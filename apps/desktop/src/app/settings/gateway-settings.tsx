@@ -744,7 +744,7 @@ function GatewayConnectionSettings({ embedded, standalone }: { embedded: boolean
           onSelect={mode => setState(current => ({ ...current, mode }))}
         />
 
-        {/* Kunomax Cloud: the Nous account the gateway holds, its machines and the saved Cloud rows.
+        {/* Kunomax Cloud: the Kunomax account the gateway holds, its machines and the saved Cloud rows.
           Replaces the URL/token form while in cloud mode. */}
         {state.mode === 'cloud' && !state.envOverride ? (
           <CloudModePanel

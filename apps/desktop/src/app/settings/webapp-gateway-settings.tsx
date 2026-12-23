@@ -34,7 +34,7 @@ const SAVED_CONNECTIONS_POLL_MS = 5_000
 
 /**
  * Machines in the Webapp: the same Connection mode cards and Kunomax Cloud view as native Desktop
- * (the serving gateway holds the Nous accounts), which host serves the page and signing out of it,
+ * (the serving gateway holds the Kunomax accounts), which host serves the page and signing out of it,
  * then the Saved connections list this machine keeps. Local runtime controls and logs stay native.
  */
 export function WebappGatewaySettings({ embedded }: { embedded: boolean }) {

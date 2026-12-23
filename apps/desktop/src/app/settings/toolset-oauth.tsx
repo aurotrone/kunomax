@@ -103,7 +103,7 @@ function notifyOAuthFailure(
   })
 }
 
-/** Owns the device-code OAuth sign-in lifecycle for ToolsetConfigPanel (Nous Portal,
+/** Owns the device-code OAuth sign-in lifecycle for ToolsetConfigPanel (Kunomax Portal,
  *  xAI Grok OAuth, OpenAI Codex): start → open verification URL → poll, cancelling
  *  any unfinished backend session on poll error, timeout, re-entry, unmount, or
  *  toolset/profile change. */

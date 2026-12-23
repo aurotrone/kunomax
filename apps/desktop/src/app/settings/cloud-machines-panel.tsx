@@ -109,7 +109,7 @@ export function UseMachineAction({
 
 /**
  * The Machines page's Kunomax Cloud section: how to sign in with no account, else this Kunomax's own
- * Nous account (a person in a team) with its machines. The gateway saves the machines as connections.
+ * Kunomax account (a person in a team) with its machines. The gateway saves the machines as connections.
  */
 export function CloudMachinesSection({ bridge, load, publish, retry, use }: CloudMachinesSectionProps) {
   const copy = useCloudMachinesCopy()

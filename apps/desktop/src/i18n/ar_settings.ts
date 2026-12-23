@@ -26,7 +26,7 @@ export const arSettings = {
     },
     memoryLayers: arMemoryLayers,
     personalities: arPersonalities,
-    // Window plans (Nous subscription with included usage). Other billing strings: overlay-gaps.json.
+    // Window plans (Kunomax subscription with included usage). Other billing strings: overlay-gaps.json.
     billing: {
       keepGoingOnCredits: {
         title: 'الاستمرار بالرصيد',
@@ -246,7 +246,7 @@ export const arSettings = {
         serverNotConnected: (server, reason) => `خادم MCP ${server} غير متصل${reason ? `: ${reason}` : '.'}`,
         verified: 'موثّق',
         unverified: 'غير موثّق',
-        reviewedByNous: 'راجعته Nous.',
+        reviewedByNous: 'راجعته Kunomax.',
         installsAndEnables: profile => `يُثبَّت لملف ${profile} ويعمل فورًا.`,
         installsOnly: profile => `يُثبَّت لملف ${profile}.`,
         advanced: 'متقدم',
@@ -636,7 +636,7 @@ export const arSettings = {
       'voice.gptLive.instructions':
         'جمل إضافية لشخصية الصوت المباشر (النبرة والسرعة واللغة). يحتفظ Kunomax بموجّه النظام الخاص به.',
       'voice.gptLive.model':
-        'نموذج الصوت المباشر من OpenAI. اتركه فارغًا لاستخدام gpt-live-1.2 مع أرصدة Nous وgpt-live-1.1 مع مفتاح OpenAI API؛ يستخدم تسجيل الدخول عبر ChatGPT نموذجه الخاص دائمًا. gpt-live-1 متوقف.',
+        'نموذج الصوت المباشر من OpenAI. اتركه فارغًا لاستخدام gpt-live-1.2 مع أرصدة Kunomax وgpt-live-1.1 مع مفتاح OpenAI API؛ يستخدم تسجيل الدخول عبر ChatGPT نموذجه الخاص دائمًا. gpt-live-1 متوقف.',
       'voice.gptLive.voice': 'الصوت المستخدم في وضع GPT-Live. تُقبل معرّفات الأصوات المخصصة.',
       'voice.voiceChatMode':
         'يختار «تلقائي» أول صوت مباشر أدناه يمكنه البدء (GPT-Live ثم Grok Voice ثم Gemini Live)، وإلا فالوضع المتسلسل. يحوّل الوضع المتسلسل كلامك إلى نص لـ Kunomax ثم يقرأ الرد بصوت عالٍ عبر المزوّدين أدناه. تتحدث GPT-Live وGrok Voice وGemini Live عبر نموذج صوت مباشر واحد يسلّم المهام الفعلية إلى Kunomax. يعمل GPT-Live بتسجيل دخول ChatGPT أو بمفتاح OpenAI API (0.05 دولار للدقيقة لطبقة الصوت)، وGrok Voice بتسجيل دخول SuperGrok / X Premium+ أو بمفتاح xAI API، وGemini Live بمفتاح Gemini API؛ وتحدد الحسابات أدناه ما يستخدمه كل منها. لا يُستخدم ElevenLabs Realtime إلا إذا اخترته: يعمل بمفتاح ElevenLabs API ورصيد خطتك (0.08 دولار للدقيقة إضافةً إلى رموز النموذج).',
@@ -893,7 +893,7 @@ export const arSettings = {
       webAccess: {
         title: 'الوصول عبر الويب',
         intro:
-          'افتح Kunomax الموجود على هذا الحاسوب من هاتفك أو من حاسوب آخر، مع تسجيل الدخول بحساب Nous. من يسجّل الدخول يمكنه تشغيل الأوامر على هذا الحاسوب.',
+          'افتح Kunomax الموجود على هذا الحاسوب من هاتفك أو من حاسوب آخر، مع تسجيل الدخول بحساب Kunomax. من يسجّل الدخول يمكنه تشغيل الأوامر على هذا الحاسوب.',
         failed: 'تعذّر تغيير الوصول عبر الويب',
         running: 'قيد التشغيل',
         stopped: 'متوقف',
@@ -902,7 +902,7 @@ export const arSettings = {
         restartNeeded: 'يلزم إعادة التشغيل',
         unavailable: 'غير متاح',
         notRunningDetail: 'شغّله لفتح Kunomax من جهاز آخر.',
-        needsNous: 'سجّل الدخول إلى حساب Nous من قسم المزوّدين أولًا.',
+        needsNous: 'سجّل الدخول إلى حساب Kunomax من قسم المزوّدين أولًا.',
         runningLan: 'افتح هذا العنوان على جهاز في الشبكة نفسها.',
         runningPublic: 'يُقدَّم عبر عنوانك.',
         runningLocal: 'يمكن فتحه من هذا الحاسوب فقط. أوقفه ثم شغّله من جديد لفتحه من أجهزة أخرى.',
@@ -918,7 +918,7 @@ export const arSettings = {
         startStages: {
           preparing: 'جارٍ تجهيز تطبيق الويب. قد يستغرق إنشاؤه بضع دقائق.',
           building: 'جارٍ إنشاء تطبيق الويب. قد يستغرق ذلك بضع دقائق.',
-          registering: 'جارٍ إعداد تسجيل الدخول عبر Nous لهذا العنوان.',
+          registering: 'جارٍ إعداد تسجيل الدخول عبر Kunomax لهذا العنوان.',
           restarting: 'جارٍ إعادة تشغيل البوابة لتقديم تطبيق الويب.'
         },
         startElapsed: time => `الوقت المنقضي: ${time}`,
@@ -1188,7 +1188,7 @@ export const arSettings = {
     backup: {
       sourceChanged: 'تغيّر عنوان المصدر أو تعذّر التحقق منه. ابدأ من جديد لتأكيد المصدر قبل النقل.',
       allowAccessTitle: 'السماح بالوصول إلى أجهزة Kunomax Cloud الخاصة بك',
-      allowAccessHelp: 'أنت مسجّل الدخول إلى Nous Portal. اسمح لـ Kunomax هذا مرة واحدة بفتح أجهزة Kunomax Cloud الخاصة بك، وستظهر هنا.',
+      allowAccessHelp: 'أنت مسجّل الدخول إلى Kunomax Portal. اسمح لـ Kunomax هذا مرة واحدة بفتح أجهزة Kunomax Cloud الخاصة بك، وستظهر هنا.',
       allowAccess: 'السماح بالوصول إلى أجهزة Kunomax Cloud الخاصة بك',
       machinesNotListed: 'تعذّر عرض أجهزتك السحابية حتى الآن.',
       newAgentTitle: 'جهاز سحابي جديد',
@@ -1242,7 +1242,7 @@ export const arSettings = {
       noProviderOptions: 'لا تحتوي مجموعة الأدوات هذه على خيارات مزوّد — فعّلها لتعمل مع إعدادك الحالي.',
       noProviders: 'لا يوجد مزوّدون متاحون لمجموعة الأدوات هذه الآن.',
       ready: 'جاهز',
-      nousIncluded: 'مُضمّن مع اشتراك Nous — سجّل الدخول إلى Nous Portal للتفعيل.',
+      nousIncluded: 'مُضمّن مع اشتراك Kunomax — سجّل الدخول إلى Kunomax Portal للتفعيل.',
       oauthAuthDoneTitle: provider => `تم ربط ${provider}`,
       oauthAuthDoneMessage: 'اكتمل تسجيل الدخول. هذه الخلفية جاهزة للاستخدام.',
       oauthAuthFailed: provider => `لم يكتمل تسجيل الدخول إلى ${provider}`,

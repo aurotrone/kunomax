@@ -304,9 +304,9 @@ export const jaOverrides = {
   ...jaNotices,
 
   sendDiagnostics: {
-    title: 'Nous に診断情報を送信',
+    title: 'Kunomax に診断情報を送信',
     privacyNotice:
-      'デバッグバンドルを Nous 内部ストレージにアップロードします（公開ペーストではありません）。システム情報（OS、バージョン、プロバイダー、設定済み API キーの種類 — キー自体は含まれません）と、エージェント/ゲートウェイ/デスクトップの完全なログ（各最大 512 KB。会話内容、ツール出力、ファイルパスを含む可能性が高い）が含まれます。シークレットはアップロード前にマスクされます。閲覧できるのは Nous スタッフと許可された Discord モデレーターのみで、14 日後に自動削除されます。',
+      'デバッグバンドルを Kunomax 内部ストレージにアップロードします（公開ペーストではありません）。システム情報（OS、バージョン、プロバイダー、設定済み API キーの種類 — キー自体は含まれません）と、エージェント/ゲートウェイ/デスクトップの完全なログ（各最大 512 KB。会話内容、ツール出力、ファイルパスを含む可能性が高い）が含まれます。シークレットはアップロード前にマスクされます。閲覧できるのは Kunomax スタッフと許可された Discord モデレーターのみで、14 日後に自動削除されます。',
     upload: 'アップロード',
     uploading: 'アップロード中…',
     cancel: 'キャンセル',
@@ -322,7 +322,7 @@ export const jaOverrides = {
     handoffLead: '続きは次の場所で:',
     links: {
       github: 'GitHub Issues',
-      portal: 'Nous Portal サポート',
+      portal: 'Kunomax Portal サポート',
       discord: 'Discord'
     }
   },
@@ -365,7 +365,7 @@ export const jaOverrides = {
     },
     memoryLayers: jaMemoryLayers,
     personalities: jaPersonalities,
-    // Window plans (Nous subscription with included usage). Other billing strings: overlay-gaps.json.
+    // Window plans (Kunomax subscription with included usage). Other billing strings: overlay-gaps.json.
     billing: {
       keepGoingOnCredits: {
         title: 'クレジットで続行',
@@ -1017,7 +1017,7 @@ export const jaOverrides = {
       'voice.gptLive.instructions':
         'ライブ音声ペルソナに追加する文（口調、速さ、言語）。Kunomax は独自のシステムプロンプトを維持します。',
       'voice.gptLive.model':
-        'OpenAI のライブ音声モデル。空欄のままにすると、Nous クレジットでは gpt-live-1.2、OpenAI API キーでは gpt-live-1.1 を使います。ChatGPT でのサインインは常に独自のモデルを使います。gpt-live-1 は非推奨です。',
+        'OpenAI のライブ音声モデル。空欄のままにすると、Kunomax クレジットでは gpt-live-1.2、OpenAI API キーでは gpt-live-1.1 を使います。ChatGPT でのサインインは常に独自のモデルを使います。gpt-live-1 は非推奨です。',
       'voice.gptLive.voice': 'GPT-Live モードの音声。カスタム音声 ID も使えます。',
       'voice.voiceChatMode':
         '「自動」は、下のライブ音声のうち開始できる最初のもの（GPT-Live、次に Grok Voice、次に Gemini Live）を選び、どれも使えなければチェーン方式にします。チェーン方式は話した内容を文字にして Kunomax に渡し、返答を下のプロバイダーで読み上げます。GPT-Live、Grok Voice、Gemini Live は 1 つのライブ音声モデルと会話し、実際の作業は Kunomax に任せます。GPT-Live は ChatGPT のサインインか OpenAI API キー（音声レイヤーは 1 分あたり $0.05）、Grok Voice は SuperGrok / X Premium+ のサインインか xAI API キー、Gemini Live は Gemini API キーで動作し、どれを使うかは下のアカウント欄で選べます。ElevenLabs Realtime は自分で選んだときだけ使われ、ElevenLabs API キーとプランのクレジット（1 分あたり $0.08 とモデルのトークン）を使います。',
@@ -1499,7 +1499,7 @@ export const jaOverrides = {
     backup: {
       sourceChanged: '転送元のアドレスが変更されたか、確認できませんでした。最初からやり直して、転送前に転送元を確認してください。',
       allowAccessTitle: 'Kunomax Cloud マシンへのアクセスを許可',
-      allowAccessHelp: 'Nous Portal にはサインイン済みです。この Kunomax が Kunomax Cloud マシンを開くことを一度許可すると、ここに表示されます。',
+      allowAccessHelp: 'Kunomax Portal にはサインイン済みです。この Kunomax が Kunomax Cloud マシンを開くことを一度許可すると、ここに表示されます。',
       allowAccess: 'Kunomax Cloud マシンへのアクセスを許可',
       machinesNotListed: 'クラウドマシンの一覧をまだ取得できません。',
       newAgentTitle: '新しいクラウドマシン',
@@ -1547,14 +1547,14 @@ export const jaOverrides = {
       activeBackend: '使用中',
       activeBackendHint: 'これが現在アクティブなバックエンドです',
       useBackend: 'このバックエンドを使う',
-      nousIncluded: 'Nous サブスクリプションに含まれています。有効にするには Nous Portal にサインインしてください。',
-      nousAuthNeededTitle: 'Nous Portal にサインイン',
+      nousIncluded: 'Kunomax サブスクリプションに含まれています。有効にするには Kunomax Portal にサインインしてください。',
+      nousAuthNeededTitle: 'Kunomax Portal にサインイン',
       nousAuthNeededMessage: provider =>
         `${provider} は保存されましたが、Nous Portal にサインインするまで有効になりません。`,
       nousAuthSignIn: 'サインイン',
-      nousAuthDoneTitle: 'Nous Portal に接続しました',
+      nousAuthDoneTitle: 'Kunomax Portal に接続しました',
       nousAuthDoneMessage: 'サブスクリプションのバックエンドが有効になりました。',
-      nousAuthFailed: 'Nous Portal のサインインが完了しませんでした',
+      nousAuthFailed: 'Kunomax Portal のサインインが完了しませんでした',
       oauthAuthDoneTitle: provider => `${provider} に接続しました`,
       oauthAuthDoneMessage: 'サインインが完了しました。このバックエンドを使用できます。',
       oauthAuthFailed: provider => `${provider} のサインインが完了しませんでした`,
@@ -1638,10 +1638,10 @@ export const jaOverrides = {
   skillDeepLink: jaSkillDeepLink,
   skills: {
     inventoryScopeHint:
-      'インストールは選択したエージェントとマシンに適用されます。エージェントごとのツールの有効化と個別設定はエージェント設定で管理します。ホスト型コネクタのアカウントは、同じ Nous アカウントを使うエージェント間で共有されます。',
+      'インストールは選択したエージェントとマシンに適用されます。エージェントごとのツールの有効化と個別設定はエージェント設定で管理します。ホスト型コネクタのアカウントは、同じ Kunomax アカウントを使うエージェント間で共有されます。',
     agentScopeHint: '変更はこのエージェントにのみ適用されます。既存の会話では現在のツールが維持されます。',
     toolSecretsHint:
-      'このエージェントが使う API キー、エンドポイント、プロバイダー。プロバイダーへのログイン情報はエージェント間で共有される場合があります。ホスト型コネクタのアカウントは、同じ Nous アカウントを使うエージェント間で共有されます。',
+      'このエージェントが使う API キー、エンドポイント、プロバイダー。プロバイダーへのログイン情報はエージェント間で共有される場合があります。ホスト型コネクタのアカウントは、同じ Kunomax アカウントを使うエージェント間で共有されます。',
     openAgentSettings: 'プロファイル設定',
     openToolLibrary: 'ツールライブラリを見る',
     remotePluginHint:
@@ -1919,14 +1919,14 @@ export const jaOverrides = {
     actions: count => `${count} アクション`,
     maintenance: {
       debugShare: 'デバッグ共有',
-      debugShareDesc: '完全なログを含むデバッグバンドルを Nous チームに非公開で送信します（公開ペーストではありません。14 日後に自動削除）',
-      debugShareConfirm: 'デバッグレポートを Nous チームに非公開で送信しますか？',
+      debugShareDesc: '完全なログを含むデバッグバンドルを Kunomax チームに非公開で送信します（公開ペーストではありません。14 日後に自動削除）',
+      debugShareConfirm: 'デバッグレポートを Kunomax チームに非公開で送信しますか？',
       debugShareConfirmDesc:
-        'デバッグバンドルを公開ペーストではなく Nous の内部ストレージにアップロードします。システム情報（OS、Python と Kunomax のバージョン、プロバイダー、設定済みの API キーの種類。キーそのものは含みません）と、エージェント/Kunomax サービス/デスクトップの完全なログ（各最大 512 KB。更新ログがあればそれも含む）が含まれ、会話の内容、ツールの出力、ファイルパスが含まれている可能性があります。シークレットはアップロード前に伏せ字にされます。閲覧できるのは Nous のスタッフと許可された Discord モデレーターのみで、14 日後に自動削除されます。',
-      debugShareSend: 'Nous に送信',
-      debugShareRunning: 'Nous に送信中...',
-      debugShareSent: 'Nous チームに非公開で送信しました',
-      debugShareSentDesc: 'このリンクを開けるのは Nous のスタッフのみです。サポートスレッドでリンクまたは参照 ID を共有してください。バンドルは 14 日後に自動削除されます。',
+        'デバッグバンドルを公開ペーストではなく Kunomax の内部ストレージにアップロードします。システム情報（OS、Python と Kunomax のバージョン、プロバイダー、設定済みの API キーの種類。キーそのものは含みません）と、エージェント/Kunomax サービス/デスクトップの完全なログ（各最大 512 KB。更新ログがあればそれも含む）が含まれ、会話の内容、ツールの出力、ファイルパスが含まれている可能性があります。シークレットはアップロード前に伏せ字にされます。閲覧できるのは Kunomax のスタッフと許可された Discord モデレーターのみで、14 日後に自動削除されます。',
+      debugShareSend: 'Kunomax に送信',
+      debugShareRunning: 'Kunomax に送信中...',
+      debugShareSent: 'Kunomax チームに非公開で送信しました',
+      debugShareSentDesc: 'このリンクを開けるのは Kunomax のスタッフのみです。サポートスレッドでリンクまたは参照 ID を共有してください。バンドルは 14 日後に自動削除されます。',
       debugShareViewLink: 'スタッフ用リンク',
       debugShareReference: '参照 ID',
       debugShareFailed: 'デバッグ共有に失敗しました',
@@ -2023,8 +2023,8 @@ export const jaOverrides = {
       qrAlt: (platform: string) => `共有 ${platform} ボットの QR コード`,
       managed: 'Team Gateway が管理',
       managedNote: (platform: string) => `このインスタンスではメッセージを Team Gateway が扱うため、ゲートウェイは起動のたびに ${platform} の直接接続をオフにします。リレーと併用するには、ゲートウェイの環境に GATEWAY_RELAY_ALLOW_DIRECT_PLATFORMS=true を設定してください（直接接続があるとインスタンスがゼロまでスケールダウンできず、メッセージが二重に届くことがあります）。`,
-      managedIntro: 'このエージェントのアカウントは Nous Portal からリンクします。',
-      openPortal: 'Nous Portal でアカウントをリンク',
+      managedIntro: 'このエージェントのアカウントは Kunomax Portal からリンクします。',
+      openPortal: 'Kunomax Portal でアカウントをリンク',
       noNewAccount: (platform: string) =>
         `コードは無効になり、新しいアカウントは表示されませんでした。${platform} アカウントが一覧にない場合は、新しいコードを取得してもう一度お試しください。`
     },
@@ -2757,33 +2757,33 @@ export const jaOverrides = {
     voiceControls: '音声',
     sessionControls: 'セッション設定',
     voiceEngineGeminiLive: 'Gemini Live（フルデュプレックス、Kunomax に委任）',
-    voiceEngineLiveNeedsKey: 'GPT-Live: Nous か ChatGPT にサインインするか、OpenAI API キーを追加してください',
+    voiceEngineLiveNeedsKey: 'GPT-Live: Kunomax か ChatGPT にサインインするか、OpenAI API キーを追加してください',
     voiceEngineGeminiLiveNeedsKey: 'Gemini Live: Gemini API キーを追加してください',
-    voiceEngineNotInNous: 'GPT-Live は Nous アカウント（有料アクセス）、ChatGPT へのサインイン、または OpenAI キーで動作します。その他のライブ音声はご自身の xAI・Google・ElevenLabs アカウントで動作します。音声認識 + Kunomax の音声は Nous で使えます。',
-    voiceAccessDescription: 'ライブ音声はサブスクリプションのサインイン、ご自身の API キー、または（GPT-Live）Nous アカウントで動作します。自動では、まずご自身のサインイン、次に API キー、最後に Nous クレジットを使い、前のものが通話を受けられないときに次へ移ります。',
+    voiceEngineNotInNous: 'GPT-Live は Kunomax アカウント（有料アクセス）、ChatGPT へのサインイン、または OpenAI キーで動作します。その他のライブ音声はご自身の xAI・Google・ElevenLabs アカウントで動作します。音声認識 + Kunomax の音声は Kunomax で使えます。',
+    voiceAccessDescription: 'ライブ音声はサブスクリプションのサインイン、ご自身の API キー、または（GPT-Live）Kunomax アカウントで動作します。自動では、まずご自身のサインイン、次に API キー、最後に Kunomax クレジットを使い、前のものが通話を受けられないときに次へ移ります。',
     voiceAccessUse: engine => `${engine} の接続方法`,
     voiceAccessAuto: 'サブスクリプション優先、次に API キー',
-    voiceAccessAutoNous: 'サブスクリプション優先、次に API キー、最後に Nous',
+    voiceAccessAutoNous: 'サブスクリプション優先、次に API キー、最後に Kunomax',
     voiceAccessSubscriptionOnly: 'サブスクリプションのみ',
     voiceAccessApiKeyOnly: vendor => `${vendor} API キーのみ`,
-    voiceAccessNousOnly: 'Nous クレジットのみ',
+    voiceAccessNousOnly: 'Kunomax クレジットのみ',
     voiceAccessSignedIn: account => `${account} サインイン: 接続済み`,
     voiceAccessNotSignedIn: account => `${account} サインイン: 未接続`,
     voiceAccessNoSubscription: (engine, vendor) =>
       `${engine} にはサインインの選択肢がありません。${vendor} API キーで動作します。`,
     voiceAccessKeyAdded: vendor => `${vendor} API キー: 追加済み`,
     voiceAccessKeyMissing: vendor => `${vendor} API キー: 未追加`,
-    voiceAccessNous: held => (held ? 'Nous クレジット: 利用可能（有料 Nous アカウント）' : 'Nous クレジット: 利用不可（有料 Nous アカウントが必要）'),
-    voiceAccessNousRefresh: 'Nous クレジット: 通話開始時に Nous のログインが更新されます',
+    voiceAccessNous: held => (held ? 'Kunomax クレジット: 利用可能（有料 Kunomax アカウント）' : 'Kunomax クレジット: 利用不可（有料 Kunomax アカウントが必要）'),
+    voiceAccessNousRefresh: 'Kunomax クレジット: 通話開始時に Kunomax のログインが更新されます',
     voiceAccessAddKey: 'API キーを追加',
     voiceAccessNextSubscription: account => `次の通話: ${account} プラン`,
     voiceAccessNextChain: steps => `次の通話: ${steps}（前のものが通話を受けられないときに次を使用）`,
     voiceAccessThen: (before, after) => `${before} → ${after}`,
     voiceAccessStepPlan: account => `${account} プラン`,
     voiceAccessStepApiKey: vendor => `${vendor} API キー`,
-    voiceAccessStepNous: 'Nous クレジット',
+    voiceAccessStepNous: 'Kunomax クレジット',
     voiceAccessNextApiKey: vendor => `次の通話: ${vendor} API キー（分単位で課金）`,
-    voiceAccessNextNous: '次の通話: Nous クレジット（秒単位で課金）',
+    voiceAccessNextNous: '次の通話: Kunomax クレジット（秒単位で課金）',
     voiceAccessNextNone: '次の通話: まだ利用できません。',
     voiceAccessNextPinned: '次の通話: この設定では利用できません。サインインするか、上で別の項目を選んでください。',
     voiceEngineGeminiLiveShort: 'Gemini Live',
@@ -3395,7 +3395,7 @@ export const jaOverrides = {
     localDownloadsHeading: 'ローカル',
     noAuthenticatedProviders: '認証済みプロバイダーがありません。',
     pro: 'Pro',
-    proNeedsSubscription: 'Pro モデルには有料の Nous サブスクリプションが必要です。',
+    proNeedsSubscription: 'Pro モデルには有料の Kunomax サブスクリプションが必要です。',
     free: '無料',
     freeTier: '無料プラン',
     priceTitle: '100 万トークンあたりの入力/出力価格',
@@ -4449,7 +4449,7 @@ export const jaOverrides = {
   freeTier: {
     offer: {
       heading: 'Kunomax を使い続ける',
-      body: '現在は無料枠をご利用中です。Kunomax を使い続けると、いずれ上限に達します。無料の Nous アカウントでサインインすると、より多くの利用枠が使えます。',
+      body: '現在は無料枠をご利用中です。Kunomax を使い続けると、いずれ上限に達します。無料の Kunomax アカウントでサインインすると、より多くの利用枠が使えます。',
       signIn: 'サインイン',
       notNow: '今はしない'
     }

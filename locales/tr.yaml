@@ -181,7 +181,7 @@ gateway:
     local_refused: "`/debug local` raporu Kunomax'in çalıştığı makinede tutar, bu yüzden sohbetten kullanılamaz. Özet raporu yüklemek için `/debug upload` gönderin."
     upload_hint: "Hiçbir şey yüklenmedi. Özet raporu yüklemek için `/debug upload` gönderin."
     upload_hint_local: "Hiçbir şey yüklenmedi. Özet raporu yüklemek için `/debug upload`, burada görüntülemek için `/debug local` gönderin."
-    nous_refused: "Hiçbir şey yüklenmedi. Özel Nous yüklemeleri buradan kullanılamaz: bir terminalde `kunomax debug share --nous` çalıştırın veya masaüstü uygulamasındaki Send diagnostics seçeneğini kullanın. `/debug upload` bunun yerine özeti herkese açık bir paste'e yükler."
+    nous_refused: "Hiçbir şey yüklenmedi. Özel Kunomax yüklemeleri buradan kullanılamaz: bir terminalde `kunomax debug share --nous` çalıştırın veya masaüstü uygulamasındaki Send diagnostics seçeneğini kullanın. `/debug upload` bunun yerine özeti herkese açık bir paste'e yükler."
   deny:
     stale: "❌ Komut reddedildi (onay geçersizdi)."
     no_pending: "Reddedilecek bekleyen komut yok."
@@ -605,7 +605,7 @@ gateway:
     private_only: "🔒 Hesap kullanımı (plan, harcama ve sıfırlamalar) yalnızca özel sohbette sahibine gösterilir. Görmek için bana doğrudan mesajla {command} gönder."
     account_unknown: "📈 Hesap kullanımı: bilinmiyor ({provider} plan, harcama veya sıfırlama zamanlarını bildirmedi)."
   credits:
-    not_logged_in: "Nous Portal'a giriş yapılmadı. Bakiyenizi görmek ve yükleme yapmak için giriş yapın."
+    not_logged_in: "Kunomax Portal'a giriş yapılmadı. Bakiyenizi görmek ve yükleme yapmak için giriş yapın."
   verbose:
     not_enabled: "`/verbose` komutu mesajlaşma platformlarında etkin değil.\n\n`config.yaml` içinde etkinleştirin:\n```yaml\ndisplay:\n  tool_progress_command: true\n```"
     mode_off: "⚙️ Araç ilerlemesi: **OFF** — araç etkinliği gösterilmez."
@@ -924,7 +924,7 @@ gateway:
     db_then_restart: "{action} Ardından `kunomax {profile_arg}gateway restart` çalıştırın."
     db_unavailable: "⚠️ Oturum veritabanı kullanılamıyor — mesajlar kaydedilmeyebilir ve /resume boş olacak. Neden: {cause}. {action}"
   nous_grant:
-    expiring: "⚠️ Bu ağ geçidinin Nous Portal oturumu {when} tarihinde sona eriyor (yaklaşık {days} gün sonra). Sonrasında Nous modelleri ve Tool Gateway araçları burada çalışmaz. Yenilemek için bana doğrudan mesajla /login gönder veya sunucuda `kunomax auth add nous --type oauth` çalıştır."
+    expiring: "⚠️ Bu ağ geçidinin Kunomax Portal oturumu {when} tarihinde sona eriyor (yaklaşık {days} gün sonra). Sonrasında Kunomax modelleri ve Tool Gateway araçları burada çalışmaz. Yenilemek için bana doğrudan mesajla /login gönder veya sunucuda `kunomax auth add nous --type oauth` çalıştır."
   cron_store:
     unwritable: "⚠️ Cron deposu {store} {since} tarihinden beri yazılamıyor ({error}). Yeniden yazma kabul edene kadar zamanlanmış işler atlanıyor. Çözüm: {fix}."
     recovered: "✅ Cron deposu {store} yeniden yazılabilir; {skipped} atlanan çalıştırma, her iş bir kez telafi edilecek."
@@ -1015,7 +1015,7 @@ gateway:
     upgrade_link: "Planını portalda değiştir: {url}"
     billing_unreachable: "Faturalandırma hizmetine ulaşılamadı — bağlantınızı kontrol edip yeniden deneyin."
     team_account: "Bu hesap {org} kuruluşuna ait. Ekipler tek bir bakiyeyi paylaşır · para eklemek için /billing topup komutunu kullanın."
-    header: "💳 **Nous bakiyesi**"
+    header: "💳 **Kunomax bakiyesi**"
     portal_link: "Faturalandırmayı portalda yönetin: {url}"
     hint: "Bakiye yükleme ve faturalandırma işlemlerini tarayıcıda yapın — bakiyeniz ardından burada güncellenir."
   login:
@@ -1702,11 +1702,11 @@ slash:
   usage:
     description: "Token kullanımını ve hız sınırlarını göster; `reset` biriktirilmiş Codex sınır sıfırlamasını kullanır"
   login:
-    description: "Nous hesabıyla giriş yap (bağlayıcılarınız korunur)"
+    description: "Kunomax hesabıyla giriş yap (bağlayıcılarınız korunur)"
   backup:
     description: "Durum anlık görüntüleri ve paylaşılabilir profil arşivleri (snapshot, export, import)"
   billing:
-    description: "Nous bakiyen ve planın; `topup` kredi ekler, `upgrade` planını değiştirir"
+    description: "Kunomax bakiyen ve planın; `topup` kredi ekler, `upgrade` planını değiştirir"
   platforms:
     description: "Mesajlaşma platformu durumunu göster; başarısız bir platformun yeniden bağlanmalarını duraklat veya sürdür"
   copy:
@@ -1755,7 +1755,7 @@ cli:
     subcommand_usage: "Kullanım: /billing [topup|upgrade]"
     load_failed: "{label}: {error}"
     load_failed_label: "Faturalandırma yüklenemedi"
-    not_logged_in: "Nous Portal'a giriş yapılmadı."
+    not_logged_in: "Kunomax Portal'a giriş yapılmadı."
     run_portal_then: "Giriş yapmak için `kunomax portal` komutunu çalıştırın, ardından {cmd}."
     org_line: "Kuruluş: {org}"
     org_line_role: "Kuruluş: {org} · {role}"
@@ -2561,7 +2561,7 @@ cli:
     empty_base_url: "⚠️  Sağlayıcı çözümleyici boş bir temel URL döndürdü. Sağlayıcı yapılandırmanızı kontrol edin veya şunu çalıştırın: kunomax setup"
     switching_to_fallback: "⚠️  {reason} — yedeğe geçiliyor: {provider} / {model}"
     first_run_no_provider: "☤ Henüz yapılandırılmış bir çıkarım sağlayıcısı yok — hadi bunu halledelim."
-    first_run_pick_provider: "Bir sağlayıcı (en hızlısı Nous Portal OAuth; API anahtarı gerekmez) ve bir model seçeceksiniz."
+    first_run_pick_provider: "Bir sağlayıcı (en hızlısı Kunomax Portal OAuth; API anahtarı gerekmez) ve bir model seçeceksiniz."
     first_run_prompt: "Şimdi bir sağlayıcı kurulsun mu? [Y/n]:"
     first_run_skipped: "Atlandı. İstediğiniz zaman 'kunomax model' veya 'kunomax setup' komutunu çalıştırın."
     first_run_cancelled: "Kurulum iptal edildi. İstediğiniz zaman 'kunomax model' komutunu çalıştırın."
@@ -3927,7 +3927,7 @@ tips:
   t305: "kunomax curator rollback, skill'leri çalıştırma öncesi anlık görüntüden geri yükler — yedekler skills/.curator_backups/ altında durur."
   t306: "kunomax auth reset <provider> [target], bekleme sürelerini ve tükenme işaretlerini tüm kimlik bilgisi havuzunda ya da dizin, id veya etikete göre tek bir kimlik bilgisinde temizler."
   t307: "credential_pool_strategies.<provider>: round_robin, varsayılan fill_first yerine anahtarları eşit biçimde sırayla kullanır."
-  t308: "Araç başına use_gateway: true, web, image, tts veya browser'ı Nous aboneliğiniz üzerinden yönlendirir — ek anahtar gerekmez."
+  t308: "Araç başına use_gateway: true, web, image, tts veya browser'ı Kunomax aboneliğiniz üzerinden yönlendirir — ek anahtar gerekmez."
   t309: "provider_routing.data_collection: deny, OpenRouter'da veri saklayan sağlayıcıları dışarıda bırakır."
   t310: "provider_routing.require_parameters: true, yalnızca isteğinizdeki her parametreyi destekleyen sağlayıcılara yönlendirir."
   t311: "KUNOMAX_TUI_RESUME=1, başlatıldığında en son TUI oturumuna otomatik olarak yeniden bağlanır — SSH kopmalarından sonra işe yarar."
@@ -4010,7 +4010,7 @@ tips:
     p10: "Bir hatırlatıcı kur veya yinelenen bir görev zamanla"
     p11: "Komutlara göz atmak için / yazın, palet için Ctrl+P"
 
-# Window plans (Nous subscription with included usage): picker chips (Free, the 1× basis line), limit lines.
+# Window plans (Kunomax subscription with included usage): picker chips (Free, the 1× basis line), limit lines.
 account_usage:
   persistent:
     summary: "{label}: %{used} kullanıldı (%{remaining} kaldı)"

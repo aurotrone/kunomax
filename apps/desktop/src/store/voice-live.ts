@@ -171,7 +171,7 @@ export function autoFallbackMode(
 }
 
 /** The live engine a conversation starts on now, or null for Voice Chat: the engine the backend
- *  resolved, when it says that engine can start (an expired Nous login the call refreshes counts:
+ *  resolved, when it says that engine can start (an expired Kunomax login the call refreshes counts:
  *  the start resolves it and reports a real refusal). */
 export function liveEngineToStart(status: null | VoiceLiveStatus = $voiceLiveStatus.get()): LiveEngineMode | null {
   const mode = selectedVoiceChatMode(status)

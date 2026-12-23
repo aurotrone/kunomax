@@ -59,7 +59,7 @@ export function handSavedCloudRows(
 
 /**
  * The Machines page's Kunomax Cloud view, one implementation for native Desktop and the Webapp:
- * Saved Cloud machines (rows saved by hand), then this Kunomax's own Nous account with its machines
+ * Saved Cloud machines (rows saved by hand), then this Kunomax's own Kunomax account with its machines
  * (status, Use machine, Start, This device), or how to sign in with no account yet.
  */
 export function CloudModePanel({ activeConnectionId, connectingId, connections, onUse, pending }: CloudModePanelProps) {

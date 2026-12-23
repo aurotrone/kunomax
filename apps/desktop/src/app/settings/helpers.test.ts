@@ -206,7 +206,7 @@ describe('settings helpers', () => {
     it('keeps the managed Nous subscription selectable for TTS and STT', () => {
       // The runtime routes ``nous`` through its OpenAI audio path, so it is a
       // real selection even though it is not a native OpenAI provider name.
-      // Without it in the display list, switching away from Nous erased the
+      // Without it in the display list, switching away from Kunomax erased the
       // option for good (the select could only show the current value).
       expect(enumOptionsFor('tts.provider', 'edge', config)).toContain('nous')
       expect(enumOptionsFor('stt.provider', 'local', config)).toContain('nous')

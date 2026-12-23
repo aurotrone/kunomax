@@ -2,7 +2,7 @@
 import { afterEach, beforeEach, expect, it, vi } from 'vitest'
 
 // The user's own open of a connection carries `wake` to its dial (the Webapp reaches a Cloud machine
-// first on it, so a sleeping one wakes and a refused Nous login says so); nothing else does. These
+// first on it, so a sleeping one wakes and a refused Kunomax login says so); nothing else does. These
 // pin the two doors a user's open can take: an activation, and joining a dial already in flight.
 
 const sockets: Array<{ connectionState: string }> = []
@@ -172,7 +172,7 @@ it('the user’s Reconnect during the ladder’s own redial joins it, and redoes
   expect(dials.slice(1)).toEqual([expect.objectContaining({ connectionId: 'owl', wake: true })])
 })
 
-// A cached descriptor, then the ticket mint meets the refused Nous login (Desktop main's structured
+// A cached descriptor, then the ticket mint meets the refused Kunomax login (Desktop main's structured
 // IPC rejection): the user's open still ends in the one Sign in again prompt, never a generic toast.
 it('a refusal at the ticket mint, after a cached descriptor, is the one sign-in prompt', async () => {
   const { cloudSignInIpcSentinel, unwrapCloudSignInIpc } = await import('@kunomax/shared')

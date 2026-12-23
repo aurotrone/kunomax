@@ -211,7 +211,7 @@ describe('gateway `error` event → error card + toast', () => {
   })
 })
 
-// One credits toast per key stands for every chat that raised it; a chat leaving the Nous route
+// One credits toast per key stands for every chat that raised it; a chat leaving the Kunomax route
 // (`notification.clear` with `scope: 'session'`, agent/credits_tracker.py clear_off_route_notices)
 // withdraws only its own claim.
 describe('credits notice shared across sessions', () => {

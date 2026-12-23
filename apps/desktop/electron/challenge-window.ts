@@ -5,7 +5,7 @@ import { createWindowOpenHandler } from './window-open-policy'
 /**
  * The free tier's browser challenge, desktop half.
  *
- * The Nous account service can ask an anonymous install to clear a challenge
+ * The Kunomax account service can ask an anonymous install to clear a challenge
  * before it mints a token (`kunomax_cli/anon_challenge.py`). The challenge is a
  * portal page; everything it does (bot detection, an in-browser proof of work,
  * an interactive fallback) belongs to the portal and changes without a Desktop

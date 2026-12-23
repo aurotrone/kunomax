@@ -1,7 +1,7 @@
 /**
  * portal-session.ts
  *
- * Kunomax Desktop's own session with the Nous portal, as the public OAuth
+ * Kunomax Desktop's own session with the Kunomax portal, as the public OAuth
  * client `kunomax-desktop` (see portal-oauth.ts for the wire shapes).
  *
  *   - Sign-in opens the user's DEFAULT BROWSER (RFC 8252 loopback + PKCE);
@@ -94,7 +94,7 @@ function isRefreshRejection(error: unknown): boolean {
   return status === 401 || (status === 400 && (code === 'invalid_grant' || code === 'unauthorized_client'))
 }
 
-// Canonical Nous portal base URL, overridable for staging/dev. Mirrors the CLI
+// Canonical Kunomax portal base URL, overridable for staging/dev. Mirrors the CLI
 // convention (kunomax_cli/auth.py DEFAULT_NOUS_PORTAL_URL + the same env names)
 // so a single override flips every Kunomax surface to the same portal.
 const DEFAULT_NOUS_PORTAL_URL = 'https://portal.nousresearch.com'

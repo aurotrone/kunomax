@@ -1,7 +1,7 @@
 /**
  * cloud-gateway-machines.ts
  *
- * Kunomax Cloud rows the LOCAL gateway saved (V2: the gateway holds every Nous account, its
+ * Kunomax Cloud rows the LOCAL gateway saved (V2: the gateway holds every Kunomax account, its
  * machine listings and the auto-saved rows; Electron only dials them):
  *
  *   - LISTING: `GET /api/cloud/machines` on the local gateway, cached and fetched at most
@@ -121,7 +121,7 @@ function parseMachine(raw: any): ListedMachine | null {
   }
 }
 
-/** The local gateway's token-route refusal codes (it never answers 401): a new Nous sign-in (typed
+/** The local gateway's token-route refusal codes (it never answers 401): a new Kunomax sign-in (typed
  *  as the relay's `cloud_signin_required` with the code as its reason), or access lost. */
 const SIGN_IN_REFUSALS = new Set([
   'portal_signin_required',
@@ -402,7 +402,7 @@ export function createGatewayCloudMachines(deps: GatewayCloudMachinesDeps) {
     }
 
     // Parked like the Webapp's dial: a login the portal refused is re-asked only by the user's own
-    // open (a row click, a manual reconnect, Sign in to Nous then the next click), never by boot,
+    // open (a row click, a manual reconnect, Sign in to Kunomax then the next click), never by boot,
     // background polls or automatic redials.
     // Keyed by the whole binding: the same machine reassigned to another account or row is a new ask.
     const binding = JSON.stringify([ids.accountId, machineId, ids.connectionId ?? ''])
@@ -473,7 +473,7 @@ export function createGatewayCloudMachines(deps: GatewayCloudMachinesDeps) {
     return true
   }
 
-  /** A Nous sign-in succeeded: every parked refusal is stale (the next ask, background too, may mint). */
+  /** A Kunomax sign-in succeeded: every parked refusal is stale (the next ask, background too, may mint). */
   const forgetRefusedLogins = () => refusedLogins.clear()
 
   return { routes, confirmedMachineId, isBindingCurrent, mint, shouldDeferRoster, forgetRefusedLogins }

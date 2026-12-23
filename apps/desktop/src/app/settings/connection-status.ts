@@ -26,7 +26,7 @@ const MACHINE_STATUS: Record<MachineState, ConnectionStatus> = {
 
 /**
  * The Machines page's badge, from the one machine status every surface reads (`machineState`): a
- * Kunomax Cloud machine asleep or waiting on a Nous sign-in is CONNECTED here as in the sidebar and
+ * Kunomax Cloud machine asleep or waiting on a Kunomax sign-in is CONNECTED here as in the sidebar and
  * its popover. Any other connection the probe has not reached yet, or that only dials when asked
  * (`connect-on-demand`, an undialed SSH box), has no known state, so it gets none rather than a
  * guessed OFFLINE; once this window holds a socket to it, that socket's state is known.

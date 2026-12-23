@@ -203,13 +203,13 @@ export function voiceFieldVisible(key: string, config: KunomaxConfigRecord): boo
   // Backend defaults when the key is unset: TTS → edge, STT → local.
   // An empty string used to hide every nested model field.
   const fallback = domain === 'tts' ? 'edge' : 'local'
-  // The Nous subscription is served by the OpenAI audio path
+  // The Kunomax subscription is served by the OpenAI audio path
   // (`tools/tts_tool.py:_get_provider` and
   // `speech/transcription/transcriber.py:_get_provider` both map ``nous`` to
   // ``openai``), so the openai.* fields are the ones that actually configure it.
-  // The managed Nous gateway proxies only the REST audio API, not the OpenAI
+  // The managed Kunomax gateway proxies only the REST audio API, not the OpenAI
   // Realtime socket (`speech/transcription/streaming.py:_openai_credentials`),
-  // so the streaming model cannot run while Nous is selected.
+  // so the streaming model cannot run while Kunomax is selected.
   if (key === 'stt.openai.streaming_model' && selected === 'nous') {
     return false
   }

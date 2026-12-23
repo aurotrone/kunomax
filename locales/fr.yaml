@@ -207,7 +207,7 @@ gateway:
     local_refused: "`/debug local` garde le rapport sur la machine qui exécute Kunomax ; il n'est donc pas disponible depuis une discussion. Envoyez `/debug upload` pour téléverser le rapport de synthèse."
     upload_hint: "Rien n'a été téléversé. Envoyez `/debug upload` pour téléverser le rapport de synthèse."
     upload_hint_local: "Rien n'a été téléversé. Envoyez `/debug upload` pour téléverser le rapport de synthèse, ou `/debug local` pour l'afficher ici."
-    nous_refused: "Rien n'a été téléversé. Les envois privés vers Nous ne sont pas disponibles ici : lancez `kunomax debug share --nous` dans un terminal, ou utilisez Send diagnostics dans l'application de bureau. `/debug upload` téléverse plutôt la synthèse vers un paste public."
+    nous_refused: "Rien n'a été téléversé. Les envois privés vers Kunomax ne sont pas disponibles ici : lancez `kunomax debug share --nous` dans un terminal, ou utilisez Send diagnostics dans l'application de bureau. `/debug upload` téléverse plutôt la synthèse vers un paste public."
   deny:
     stale: "❌ Commande refusée (l'approbation était périmée)."
     no_pending: "Aucune commande en attente de refus."
@@ -692,7 +692,7 @@ gateway:
     private_only: "🔒 L'utilisation du compte (forfait, dépenses et réinitialisations) n'est affichée qu'au propriétaire dans une conversation privée. Envoyez-moi {command} en message direct pour la voir."
     account_unknown: "📈 Utilisation du compte : inconnue ({provider} n'a indiqué ni forfait, ni dépenses, ni réinitialisations)."
   credits:
-    not_logged_in: "Non connecté à Nous Portal. Connecte-toi pour voir ton solde de crédits et recharger."
+    not_logged_in: "Non connecté à Kunomax Portal. Connecte-toi pour voir ton solde de crédits et recharger."
   verbose:
     not_enabled: "La commande `/verbose` n'est pas activée pour les plateformes de messagerie.\n\nActivez-la dans `config.yaml` :\n```yaml\ndisplay:\n  tool_progress_command: true\n```"
     mode_off: "⚙️ Progression des outils : **OFF** — aucune activité d'outil affichée."
@@ -1085,7 +1085,7 @@ gateway:
     db_then_restart: "{action} Puis `kunomax {profile_arg}gateway restart`."
     db_unavailable: "⚠️ Base de données des sessions indisponible — les messages risquent de ne pas être enregistrés et /resume sera vide. Cause : {cause}. {action}"
   nous_grant:
-    expiring: "⚠️ La connexion Nous Portal de cette passerelle expire le {when} (dans environ {days} jour(s)). Ensuite, les modèles Nous et les outils Tool Gateway cesseront de fonctionner ici. Pour la renouveler, envoie-moi /login en message direct, ou lance `kunomax auth add nous --type oauth` sur l'hôte."
+    expiring: "⚠️ La connexion Kunomax Portal de cette passerelle expire le {when} (dans environ {days} jour(s)). Ensuite, les modèles Kunomax et les outils Tool Gateway cesseront de fonctionner ici. Pour la renouveler, envoie-moi /login en message direct, ou lance `kunomax auth add nous --type oauth` sur l'hôte."
   cron_store:
     unwritable: "⚠️ Le stockage cron {store} n'est plus accessible en écriture ({error}) depuis {since}. Les tâches planifiées sont ignorées jusqu'à ce qu'il accepte à nouveau les écritures. Correctif : {fix}."
     recovered: "✅ Le stockage cron {store} est de nouveau accessible en écriture ; {skipped} exécution(s) ignorée(s), chaque tâche est rattrapée une fois."
@@ -1197,7 +1197,7 @@ gateway:
     upgrade_link: "Change ton forfait sur le portail : {url}"
     billing_unreachable: "Impossible de joindre le service de facturation — vérifiez votre connexion, puis réessayez."
     team_account: "Ce compte fait partie de {org}. Les équipes partagent un solde unique · utilisez /billing topup pour ajouter des fonds."
-    header: "💳 **Solde Nous**"
+    header: "💳 **Solde Kunomax**"
     portal_link: "Gérez votre facturation sur le portail : {url}"
     hint: "Rechargez et gérez votre facturation dans le navigateur — votre solde sera mis à jour ici ensuite."
   login:
@@ -1942,11 +1942,11 @@ slash:
   usage:
     description: "Afficher la consommation de tokens et les limites de débit ; `reset` utilise une réinitialisation de limite Codex mise en réserve"
   login:
-    description: "Se connecter avec un compte Nous (conserve vos connecteurs)"
+    description: "Se connecter avec un compte Kunomax (conserve vos connecteurs)"
   backup:
     description: "Instantanés d'état et archives de profil partageables (snapshot, export, import)"
   billing:
-    description: "Ton solde et ton forfait Nous ; `topup` ajoute des crédits, `upgrade` change ton forfait"
+    description: "Ton solde et ton forfait Kunomax ; `topup` ajoute des crédits, `upgrade` change ton forfait"
   platforms:
     description: "Afficher l'état des plateformes de messagerie ; suspendre ou reprendre les reconnexions d'une plateforme en échec"
   copy:
@@ -1995,7 +1995,7 @@ cli:
     subcommand_usage: "Utilisation : /billing [topup|upgrade]"
     load_failed: "{label} : {error}"
     load_failed_label: "Facturation indisponible"
-    not_logged_in: "Non connecté à Nous Portal."
+    not_logged_in: "Non connecté à Kunomax Portal."
     run_portal_then: "Lancez `kunomax portal` pour vous connecter, puis {cmd}."
     org_line: "Org : {org}"
     org_line_role: "Org : {org} · {role}"
@@ -2822,7 +2822,7 @@ cli:
     empty_base_url: "⚠️  Le résolveur de fournisseur a renvoyé une URL de base vide. Vérifiez la configuration de votre fournisseur ou exécutez : kunomax setup"
     switching_to_fallback: "⚠️  {reason} — bascule vers le fournisseur de secours : {provider} / {model}"
     first_run_no_provider: "☤ Aucun fournisseur d'inférence n'est encore configuré — réglons cela."
-    first_run_pick_provider: "Vous allez choisir un fournisseur (Nous Portal OAuth est le plus rapide ; aucune clé API requise) puis un modèle."
+    first_run_pick_provider: "Vous allez choisir un fournisseur (Kunomax Portal OAuth est le plus rapide ; aucune clé API requise) puis un modèle."
     first_run_prompt: "Configurer un fournisseur maintenant ? [Y/n] :"
     first_run_skipped: "Ignoré. Exécutez 'kunomax model' ou 'kunomax setup' à tout moment."
     first_run_cancelled: "Configuration annulée. Exécutez 'kunomax model' à tout moment."
@@ -4240,7 +4240,7 @@ tips:
   t305: "kunomax curator rollback restaure les skills depuis un instantané pré-exécution — les sauvegardes vivent sous skills/.curator_backups/."
   t306: "kunomax auth reset <provider> [target] efface les temps de repos et les indicateurs d'épuisement d'un pool d'identifiants entier, ou d'un seul identifiant par index, id ou libellé."
   t307: "credential_pool_strategies.<provider>: round_robin fait tourner les clés de façon équitable au lieu du fill_first par défaut."
-  t308: "use_gateway: true par outil route web, image, tts ou browser via votre abonnement Nous — aucune clé supplémentaire."
+  t308: "use_gateway: true par outil route web, image, tts ou browser via votre abonnement Kunomax — aucune clé supplémentaire."
   t309: "provider_routing.data_collection: deny exclut les fournisseurs qui conservent les données sur OpenRouter."
   t310: "provider_routing.require_parameters: true ne route que vers les fournisseurs prenant en charge chaque paramètre de votre requête."
   t311: "KUNOMAX_TUI_RESUME=1 se rattache automatiquement à la session TUI la plus récente au lancement — pratique après une coupure SSH."
@@ -4323,7 +4323,7 @@ tips:
     p10: "Définis un rappel ou planifie une tâche récurrente"
     p11: "Tapez / pour parcourir les commandes, ou Ctrl+P pour la palette"
 
-# Window plans (Nous subscription with included usage): picker chips (Free, the 1× basis line), limit lines.
+# Window plans (Kunomax subscription with included usage): picker chips (Free, the 1× basis line), limit lines.
 account_usage:
   persistent:
     summary: "{label} : {used}% utilisé ({remaining}% restant)"

@@ -13,7 +13,7 @@ import { CARD_ACTION_CLASS } from '../setup-beat/card-type'
 import { useLookPreview } from './look-preview'
 
 export interface AccentPickerCardProps {
-  /** Answers with a swatch id, `custom:#rrggbb`, or null for the theme's own accent (Nous blue); true once sent. */
+  /** Answers with a swatch id, `custom:#rrggbb`, or null for the theme's own accent (Kunomax blue); true once sent. */
   onContinue: (accent: null | string) => boolean
 }
 

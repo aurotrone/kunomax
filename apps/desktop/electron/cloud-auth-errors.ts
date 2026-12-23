@@ -63,8 +63,8 @@ export function cloudLoginRequiredError(message: string, cause?: unknown): Cloud
 }
 
 /**
- * The local gateway will not mint a Cloud machine's pass for this Kunomax's Nous login (a login made
- * before the Cloud consent, an expired one, one without a team): only a new Nous sign-in helps. It
+ * The local gateway will not mint a Cloud machine's pass for this Kunomax's Kunomax login (a login made
+ * before the Cloud consent, an expired one, one without a team): only a new Kunomax sign-in helps. It
  * stays a needsCloudLogin verdict for main's classifiers and carries its facts (`cloudSignIn`: the
  * row's id, the portal's `reason`); IPC handlers resolve it as the structured sentinel
  * (`withCloudSignInSentinel`), so the renderer never reads a refusal from message text.
@@ -90,7 +90,7 @@ export function cloudSignInRequiredError(
   return error
 }
 
-/** What an IPC handler resolves with for a refused Nous login (preload turns it back into the
+/** What an IPC handler resolves with for a refused Kunomax login (preload turns it back into the
  *  structured rejection, `apps/shared/src/cloud-signin-ipc.ts`); null for any other failure. */
 export function cloudSignInIpcSentinelOf(error: unknown): CloudSignInIpcSentinel | null {
   return isCloudSignInRequired(error) ? cloudSignInIpcSentinel(error.cloudSignIn) : null
@@ -218,7 +218,7 @@ export function isCloudDiscoveryUnavailable(error: unknown): boolean {
 }
 
 /** An IPC handler whose every answer is main's envelope (apps/shared/src/cloud-signin-ipc.ts): its
- *  result as `ok`, a refused Nous login as the sentinel, an expected 404 as `not-found`. Preload
+ *  result as `ok`, a refused Kunomax login as the sentinel, an expected 404 as `not-found`. Preload
  *  reads only the variant, so remote data inside `ok` is never mistaken for either. */
 export function withCloudSignInSentinel<A extends unknown[], R>(
   handler: (...args: A) => Promise<R>
@@ -246,7 +246,7 @@ export function withCloudSignInSentinel<A extends unknown[], R>(
 }
 
 /** A boot failure only a new sign-in ends: the gateway's own re-auth (*isReauth*), or a Cloud
- *  machine's refused Nous login. Neither is retried by the boot loop. */
+ *  machine's refused Kunomax login. Neither is retried by the boot loop. */
 export function needsNewSignIn(error: unknown, isReauth: (error: unknown) => boolean): boolean {
   return isReauth(error) || isCloudSignInRequired(error)
 }

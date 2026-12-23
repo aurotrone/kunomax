@@ -209,7 +209,7 @@ describe('ModelMenuPanel search', () => {
   it('lists Nous Portal first, then the rest alphabetically, whatever provider is current', async () => {
     $currentProvider.set('google')
     $currentModel.set('gemini-3.1-pro')
-    // The backend floats the current provider first; Nous is named to sort last alphabetically.
+    // The backend floats the current provider first; Kunomax is named to sort last alphabetically.
     getGlobalModelOptions.mockResolvedValue({
       providers: [GOOGLE_PROVIDER, DEEPSEEK_PROVIDER, { models: ['kunomax-5'], name: 'Zz Nous Portal', slug: 'nous' }]
     })

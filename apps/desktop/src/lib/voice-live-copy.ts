@@ -39,7 +39,7 @@ export function engineShortName(c: ComposerCopy, mode: Exclude<VoiceChatMode, 'a
 }
 
 /** The one-time notice for a call Auto moved off a credential that could not take it (`auth_fallback`):
- *  onto the user's Nous credits, or from the plan onto the API key. Null on an engine without a sign-in. */
+ *  onto the user's Kunomax credits, or from the plan onto the API key. Null on an engine without a sign-in. */
 export function authFallbackNotice(t: Translations, fallback: LiveAuthFallback, mode: LiveEngineMode): string | null {
   const signIn = LIVE_ENGINE_SIGN_IN[mode]
 

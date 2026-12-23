@@ -42,7 +42,7 @@ export type LiveEngineMode = (typeof LIVE_ENGINE_MODES)[number]
 export const LIVE_ENGINE_SIGN_IN: Partial<
   Record<LiveEngineMode, { account: string; authKey: string; nous?: boolean; plan: string; provider: string }>
 > = {
-  // `nous`: the Nous tool gateway also runs GPT-Live on the user's paid Nous credits.
+  // `nous`: the Kunomax tool gateway also runs GPT-Live on the user's paid Kunomax credits.
   'gpt-live': {
     account: 'ChatGPT',
     authKey: 'voice.gpt_live.auth',
@@ -54,7 +54,7 @@ export const LIVE_ENGINE_SIGN_IN: Partial<
 }
 
 /** The env key each live engine reads; a missing-key row opens Providers → API keys on that
- *  vendor's card (GPT-Live's Nous-credits route needs no key of the user's). */
+ *  vendor's card (GPT-Live's Kunomax-credits route needs no key of the user's). */
 const ENGINE_KEY: Record<LiveEngineMode, string> = {
   'elevenlabs-live': 'ELEVENLABS_API_KEY',
   'gemini-live': 'GEMINI_API_KEY',
@@ -99,9 +99,9 @@ export interface LiveEngineStatus {
    *  backend that predates the choice. */
   auth?: LiveAuthMode
   /** Which credentials the profile holds (never the credentials); `nous` from an engine with a
-   *  Nous route (a paid Nous account can run it). */
+   *  Kunomax route (a paid Kunomax account can run it). */
   credentials?: { apiKey: boolean; nous?: boolean; subscription: boolean }
-  /** `refresh`: the Nous login has expired and the next call refreshes it (not verified yet). */
+  /** `refresh`: the Kunomax login has expired and the next call refreshes it (not verified yet). */
   nousLogin?: 'ready' | 'refresh'
 }
 
@@ -613,7 +613,7 @@ export class VoiceLiveSession implements VoiceLiveTransport {
     }
   )
   sessionId: null | string = null
-  /** A call on Nous credits: the gateway session the backend ends at hang-up (`release_id` in the
+  /** A call on Kunomax credits: the gateway session the backend ends at hang-up (`release_id` in the
    *  session answer; `handleStarted` replaces `sessionId` with the vendor's own id). Cleared once
    *  the release is asked for, so it is asked for once. */
   private releaseId: null | string = null
@@ -778,7 +778,7 @@ export class VoiceLiveSession implements VoiceLiveTransport {
       timeoutMs: 45_000
     })
 
-    // A session the backend opened on Nous credits is billed until it is released, also when
+    // A session the backend opened on Kunomax credits is billed until it is released, also when
     // the hangup landed during the request.
     this.releaseId = typeof response?.release_id === 'string' && response.release_id ? response.release_id : null
     this.releaseOwner = requestOwner
@@ -1085,7 +1085,7 @@ export class VoiceLiveSession implements VoiceLiveTransport {
 
   /** Hang up: the user's media stops now (mic, both captures, the talk-over detector, the voice),
    *  `session.close` goes out on the data channel at once, and the call tears down on
-   *  `session.closed` (or a timeout). On Nous credits the gateway close runs beside it, never
+   *  `session.closed` (or a timeout). On Kunomax credits the gateway close runs beside it, never
    *  gating it. */
   close(): void {
     if (this.finalized || this.hangingUp) {
@@ -1132,7 +1132,7 @@ export class VoiceLiveSession implements VoiceLiveTransport {
     this.closeTimer = window.setTimeout(() => this.finish('close_requested', null), CLOSE_TIMEOUT_MS)
   }
 
-  /** End a Nous-credits session on the gateway through the backend (which holds the credential
+  /** End a Kunomax-credits session on the gateway through the backend (which holds the credential
    *  that opened it): once, best effort. A missed close is billed at most until the gateway's
    *  5-minute sweep, so nothing retries it or waits on it. */
   private release(): void {
@@ -1170,7 +1170,7 @@ export class VoiceLiveSession implements VoiceLiveTransport {
     this.events?.close()
     this.peer?.close()
     this.audio.srcObject = null
-    // A call that dropped on Nous credits is still released.
+    // A call that dropped on Kunomax credits is still released.
     this.release()
     this.handlers.onClosed(reason, usageSeconds)
   }

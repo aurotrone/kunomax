@@ -26,7 +26,7 @@ test('a row with the machine link is a Kunomax Cloud machine whatever kind it wa
   )
 })
 
-// An awake Cloud machine whose pass this Nous login is refused, on a fresh start (nothing cached):
+// An awake Cloud machine whose pass this Kunomax login is refused, on a fresh start (nothing cached):
 // it stays in the sidebar with its default agent and the refusal, never vanishes (INTENT rule 2).
 test('a Cloud machine whose first enumeration is refused keeps its default agent and the reason', () => {
   const cloud = { kind: 'cloud' as const, cloudAccountId: 'user-1:o1', cloudMachineId: 'm2' }

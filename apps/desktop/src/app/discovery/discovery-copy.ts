@@ -41,7 +41,7 @@ export interface DiscoveryCopy {
   updateItem: { title: string; description: string; action: string }
   /** A routine finished with a result: the card's title is the routine's name, this its line. */
   routineResult: { description: (agent: string, when: string) => string; action: string }
-  /** Kunomax Mobile is out. The Cloud lines show only to a person on a paid Nous Portal plan. */
+  /** Kunomax Mobile is out. The Cloud lines show only to a person on a paid Kunomax Portal plan. */
   mobileApp: {
     title: string
     description: string

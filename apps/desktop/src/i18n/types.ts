@@ -521,7 +521,7 @@ export interface Translations extends NoticeTranslations, BillingTranslations {
       authFallbackQuota: (engine: string, account: string, vendor: string) => string
       authFallbackRefused: (engine: string, account: string, vendor: string) => string
       /** The plan (`fromKey` false) or the API key could not take the call (refused it, ran out, or
-       *  was unavailable or unreachable; the notice detail says which) and Auto moved it to Nous. */
+       *  was unavailable or unreachable; the notice detail says which) and Auto moved it to Kunomax. */
       authFallbackToNous: (engine: string, account: string, vendor: string, fromKey: boolean) => string
       /** A chosen engine's subscription call was refused and nothing took over. */
       subscriptionRefused: (engine: string, account: string, vendor: string, hasKey: boolean) => string
@@ -3205,26 +3205,26 @@ export interface Translations extends NoticeTranslations, BillingTranslations {
     voiceEngineLiveNeedsKey: string
     voiceEngineGeminiLive: string
     voiceEngineGeminiLiveNeedsKey: string
-    /** Under the missing-key rows: live engines are the vendor's, not a Nous subscription's. */
+    /** Under the missing-key rows: live engines are the vendor's, not a Kunomax subscription's. */
     voiceEngineNotInNous: string
     /** Live voice accounts panel (Settings → Voice): subscription sign-in vs API key per engine. */
     voiceAccessDescription: string
     voiceAccessUse: (engine: string) => string
     voiceAccessAuto: string
-    /** Auto on an engine with a Nous route: the plan first, then the key, then the Nous account. */
+    /** Auto on an engine with a Kunomax route: the plan first, then the key, then the Kunomax account. */
     voiceAccessAutoNous: string
     voiceAccessSubscriptionOnly: string
     voiceAccessApiKeyOnly: (vendor: string) => string
-    /** GPT-Live on the user's paid Nous credits (the Nous tool gateway). */
+    /** GPT-Live on the user's paid Kunomax credits (the Kunomax tool gateway). */
     voiceAccessNousOnly: string
     voiceAccessSignedIn: (account: string) => string
     voiceAccessNotSignedIn: (account: string) => string
     voiceAccessNoSubscription: (engine: string, vendor: string) => string
     voiceAccessKeyAdded: (vendor: string) => string
     voiceAccessKeyMissing: (vendor: string) => string
-    /** `held`: a paid Nous account can run this engine on its credits. */
+    /** `held`: a paid Kunomax account can run this engine on its credits. */
     voiceAccessNous: (held: boolean) => string
-    /** An expired Nous login the next call refreshes. */
+    /** An expired Kunomax login the next call refreshes. */
     voiceAccessNousRefresh: string
     voiceAccessAddKey: string
     /** `fallsBack`: an API key will take over when the plan refuses or runs out. */
@@ -3743,7 +3743,7 @@ export interface Translations extends NoticeTranslations, BillingTranslations {
   onboarding: OnboardingTranslations
 
   freeTier: {
-    /** Settings › Providers row title while the Nous identity is the free tier. */
+    /** Settings › Providers row title while the Kunomax identity is the free tier. */
     providerRowTitle: string
     /** The featured row's pitch while the identity is the free tier: what signing in adds. */
     providerRowPitch: string
@@ -3813,7 +3813,7 @@ export interface Translations extends NoticeTranslations, BillingTranslations {
       powRequired: string
       locked: string
       generic: string
-      /** The sign-in door, when the account service is reachable: the Nous row sits right below. */
+      /** The sign-in door, when the account service is reachable: the Kunomax row sits right below. */
       signInBelow: string
       tryAgain: string
       retrying: string
@@ -4492,7 +4492,7 @@ export interface Translations extends NoticeTranslations, BillingTranslations {
       errorAddCredits: string
       /** Error card button: opens Settings → Billing in-app (Keep going, buy credits). */
       errorOpenBillingSettings: string
-      /** Error card body when a Nous account is out of credits (its button opens Settings → Billing). */
+      /** Error card body when a Kunomax account is out of credits (its button opens Settings → Billing). */
       errorCompressConversation: string
       errorCompressFailed: string
       errorOpenKunomaxFolder: string

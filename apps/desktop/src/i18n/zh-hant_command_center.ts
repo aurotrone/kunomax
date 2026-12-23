@@ -147,14 +147,14 @@ export const zhHantCommandCenter = {
     actions: count => `${count} 次動作`,
     maintenance: {
       debugShare: '偵錯分享',
-      debugShareDesc: '將包含完整日誌的偵錯套件私密傳送給 Nous 團隊（不是公開貼上服務；14 天後自動刪除）',
-      debugShareConfirm: '要將偵錯報告私密傳送給 Nous 團隊嗎？',
+      debugShareDesc: '將包含完整日誌的偵錯套件私密傳送給 Kunomax 團隊（不是公開貼上服務；14 天後自動刪除）',
+      debugShareConfirm: '要將偵錯報告私密傳送給 Kunomax 團隊嗎？',
       debugShareConfirmDesc:
-        '將偵錯套件上傳到 Nous 內部儲存空間，而不是公開貼上服務。其中包含系統資訊（作業系統、Python 與 Kunomax 版本、供應商、已設定哪些 API 金鑰，但絕不包含金鑰本身），以及完整的智慧體、Kunomax 服務與桌面端日誌（每個最多 512 KB，若有更新日誌也會一併包含），這些日誌可能含有對話內容、工具輸出與檔案路徑。上傳前會遮蔽機密資訊。只有 Nous 員工與經授權的 Discord 版主可以檢視，14 天後自動刪除。',
-      debugShareSend: '傳送給 Nous',
-      debugShareRunning: '正在傳送給 Nous…',
-      debugShareSent: '已私密傳送給 Nous 團隊',
-      debugShareSentDesc: '只有 Nous 員工可以開啟此連結。請在支援討論串中分享此連結或參考 ID。偵錯套件將在 14 天後自動刪除。',
+        '將偵錯套件上傳到 Kunomax 內部儲存空間，而不是公開貼上服務。其中包含系統資訊（作業系統、Python 與 Kunomax 版本、供應商、已設定哪些 API 金鑰，但絕不包含金鑰本身），以及完整的智慧體、Kunomax 服務與桌面端日誌（每個最多 512 KB，若有更新日誌也會一併包含），這些日誌可能含有對話內容、工具輸出與檔案路徑。上傳前會遮蔽機密資訊。只有 Kunomax 員工與經授權的 Discord 版主可以檢視，14 天後自動刪除。',
+      debugShareSend: '傳送給 Kunomax',
+      debugShareRunning: '正在傳送給 Kunomax…',
+      debugShareSent: '已私密傳送給 Kunomax 團隊',
+      debugShareSentDesc: '只有 Kunomax 員工可以開啟此連結。請在支援討論串中分享此連結或參考 ID。偵錯套件將在 14 天後自動刪除。',
       debugShareViewLink: '員工連結',
       debugShareReference: '參考 ID',
       debugShareFailed: '偵錯分享失敗',
@@ -247,8 +247,8 @@ export const zhHantCommandCenter = {
       qrAlt: (platform: string) => `共用 ${platform} 機器人的 QR 碼`,
       managed: '由 Team Gateway 管理',
       managedNote: (platform: string) => `此執行個體的訊息由 Team Gateway 承載，因此閘道每次啟動都會關閉 ${platform} 的直接連線。若要與中繼同時使用，請在閘道環境中設定 GATEWAY_RELAY_ALLOW_DIRECT_PLATFORMS=true（直接連線會使執行個體無法縮減到零，並可能重複傳遞訊息）。`,
-      managedIntro: '此代理的帳號在 Nous Portal 中連結。',
-      openPortal: '在 Nous Portal 中連結帳號',
+      managedIntro: '此代理的帳號在 Kunomax Portal 中連結。',
+      openPortal: '在 Kunomax Portal 中連結帳號',
       noNewAccount: (platform: string) =>
         `此代碼已失效，且沒有出現新帳號。如果你的 ${platform} 帳號不在清單中，請取得新代碼後再試一次。`
     },

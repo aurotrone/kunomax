@@ -184,7 +184,7 @@ gateway:
     local_refused: "A `/debug local` azon a gépen tartja a jelentést, amelyen a Kunomax fut, ezért csevegésből nem érhető el. Küldd el a `/debug upload` parancsot az összefoglaló jelentés feltöltéséhez."
     upload_hint: "Semmi sem lett feltöltve. Küldd el a `/debug upload` parancsot az összefoglaló jelentés feltöltéséhez."
     upload_hint_local: "Semmi sem lett feltöltve. Küldd el a `/debug upload` parancsot az összefoglaló jelentés feltöltéséhez, vagy a `/debug local` parancsot a megtekintéséhez itt."
-    nous_refused: "Semmi sem lett feltöltve. A privát Nous-feltöltés innen nem érhető el: futtasd a `kunomax debug share --nous` parancsot egy terminálban, vagy használd a Send diagnostics funkciót az asztali alkalmazásban. A `/debug upload` ehelyett nyilvános paste-be tölti fel az összefoglalót."
+    nous_refused: "Semmi sem lett feltöltve. A privát Kunomax-feltöltés innen nem érhető el: futtasd a `kunomax debug share --nous` parancsot egy terminálban, vagy használd a Send diagnostics funkciót az asztali alkalmazásban. A `/debug upload` ehelyett nyilvános paste-be tölti fel az összefoglalót."
   deny:
     stale: "❌ Parancs elutasítva (a jóváhagyás elavult)."
     no_pending: "Nincs elutasítható függőben lévő parancs."
@@ -608,7 +608,7 @@ gateway:
     private_only: "🔒 A fiókhasználat (csomag, költés és visszaállítások) csak a tulajdonosnak jelenik meg privát csevegésben. Küldd el nekem a {command} parancsot közvetlen üzenetben a megtekintéséhez."
     account_unknown: "📈 Fiókhasználat: ismeretlen (a(z) {provider} nem jelentett csomagot, költést vagy visszaállítási időt)."
   credits:
-    not_logged_in: "Nincs bejelentkezve a Nous Portalra. Jelentkezz be a kreditegyenleg megtekintéséhez és feltöltéséhez."
+    not_logged_in: "Nincs bejelentkezve a Kunomax Portalra. Jelentkezz be a kreditegyenleg megtekintéséhez és feltöltéséhez."
   verbose:
     not_enabled: "A `/verbose` parancs nincs engedélyezve az üzenetküldő platformokon.\n\nEngedélyezd a `config.yaml` fájlban:\n```yaml\ndisplay:\n  tool_progress_command: true\n```"
     mode_off: "⚙️ Eszközfolyamat: **OFF** — nem jelenik meg eszközaktivitás."
@@ -936,7 +936,7 @@ gateway:
     db_then_restart: "{action} Ezután: `kunomax {profile_arg}gateway restart`."
     db_unavailable: "⚠️ A munkamenet-adatbázis nem érhető el — az üzenetek mentése sikertelen lehet, és a /resume üres lesz. Ok: {cause}. {action}"
   nous_grant:
-    expiring: "⚠️ Ennek az átjárónak a Nous Portal-bejelentkezése lejár: {when} (kb. {days} nap múlva). Ezután a Nous-modellek és a Tool Gateway eszközei itt nem működnek. A megújításhoz küldd el nekem a /login parancsot közvetlen üzenetben, vagy futtasd a gazdagépen: `kunomax auth add nous --type oauth`."
+    expiring: "⚠️ Ennek az átjárónak a Kunomax Portal-bejelentkezése lejár: {when} (kb. {days} nap múlva). Ezután a Kunomax-modellek és a Tool Gateway eszközei itt nem működnek. A megújításhoz küldd el nekem a /login parancsot közvetlen üzenetben, vagy futtasd a gazdagépen: `kunomax auth add nous --type oauth`."
   cron_store:
     unwritable: "⚠️ A(z) {store} cron tároló {since} óta nem írható ({error}). Az ütemezett feladatok kimaradnak, amíg újra el nem fogadja az írást. Javítás: {fix}."
     recovered: "✅ A(z) {store} cron tároló újra írható; {skipped} kihagyott futás, minden feladat egyszer pótlódik."
@@ -1029,7 +1029,7 @@ gateway:
     upgrade_link: "Csomagváltás a portálon: {url}"
     billing_unreachable: "A számlázási szolgáltatás nem érhető el — ellenőrizd a kapcsolatot, majd próbáld újra."
     team_account: "Ez a fiók a következőhöz tartozik: {org}. A csapatok egy közös egyenleget használnak · a /billing topup paranccsal tölthetsz fel pénzt."
-    header: "💳 **Nous-egyenleg**"
+    header: "💳 **Kunomax-egyenleg**"
     portal_link: "Számlázás kezelése a portálon: {url}"
     hint: "Feltöltés és számlázás a böngészőben — az egyenleged utána itt is frissül."
   login:
@@ -1719,11 +1719,11 @@ slash:
   usage:
     description: "Tokenhasználat és sebességkorlátok megjelenítése; a `reset` beváltja a félretett Codex limit-visszaállítást"
   login:
-    description: "Bejelentkezés Nous fiókkal (a csatlakoztatott appjaid megmaradnak)"
+    description: "Bejelentkezés Kunomax fiókkal (a csatlakoztatott appjaid megmaradnak)"
   backup:
     description: "Állapot-pillanatképek és megosztható profilarchívumok (snapshot, export, import)"
   billing:
-    description: "Nous egyenleged és csomagod; a `topup` kreditet ad hozzá, az `upgrade` csomagot vált"
+    description: "Kunomax egyenleged és csomagod; a `topup` kreditet ad hozzá, az `upgrade` csomagot vált"
   platforms:
     description: "Üzenetküldő platformok állapota; egy hibázó platform újracsatlakozásainak szüneteltetése vagy folytatása"
   copy:
@@ -1772,7 +1772,7 @@ cli:
     subcommand_usage: "Használat: /billing [topup|upgrade]"
     load_failed: "{label}: {error}"
     load_failed_label: "Nem sikerült betölteni a számlázást"
-    not_logged_in: "Nincs bejelentkezve a Nous Portalra."
+    not_logged_in: "Nincs bejelentkezve a Kunomax Portalra."
     run_portal_then: "Jelentkezz be a `kunomax portal` paranccsal, majd: {cmd}."
     org_line: "Szervezet: {org}"
     org_line_role: "Szervezet: {org} · {role}"
@@ -2578,7 +2578,7 @@ cli:
     empty_base_url: "⚠️  A szolgáltatófeloldó üres alap-URL-t adott vissza. Ellenőrizd a szolgáltató konfigurációját, vagy futtasd: kunomax setup"
     switching_to_fallback: "⚠️  {reason} — átváltás tartalékra: {provider} / {model}"
     first_run_no_provider: "☤ Még nincs beállítva inferencia-szolgáltató — pótoljuk."
-    first_run_pick_provider: "Választasz egy szolgáltatót (a Nous Portal OAuth a leggyorsabb; nem kell API-kulcs) és egy modellt."
+    first_run_pick_provider: "Választasz egy szolgáltatót (a Kunomax Portal OAuth a leggyorsabb; nem kell API-kulcs) és egy modellt."
     first_run_prompt: "Beállítasz most egy szolgáltatót? [Y/n]:"
     first_run_skipped: "Kihagyva. Bármikor futtathatod a 'kunomax model' vagy a 'kunomax setup' parancsot."
     first_run_cancelled: "Beállítás megszakítva. Bármikor futtathatod a 'kunomax model' parancsot."
@@ -3944,7 +3944,7 @@ tips:
   t305: "A kunomax curator rollback egy futás előtti pillanatképből állítja vissza a skilleket — a mentések a skills/.curator_backups/ alatt vannak."
   t306: "A kunomax auth reset <provider> [target] törli a várakozási időket és a kimerülési jelzőket egy teljes hitelesítőadat-készleten, vagy egyetlen elemen index, azonosító vagy címke alapján."
   t307: "credential_pool_strategies.<provider>: a round_robin egyenletesen váltogatja a kulcsokat az alapértelmezett fill_first helyett."
-  t308: "Az eszközönkénti use_gateway: true a web-, kép-, TTS- vagy böngészőeszközt a Nous-előfizetéseden át irányítja — külön kulcsok nélkül."
+  t308: "Az eszközönkénti use_gateway: true a web-, kép-, TTS- vagy böngészőeszközt a Kunomax-előfizetéseden át irányítja — külön kulcsok nélkül."
   t309: "A provider_routing.data_collection: deny kizárja az adatokat tároló szolgáltatókat az OpenRouteren."
   t310: "A provider_routing.require_parameters: true csak olyan szolgáltatókhoz irányít, amelyek a kérésed minden paraméterét támogatják."
   t311: "A KUNOMAX_TUI_RESUME=1 indításkor automatikusan visszacsatlakozik a legutóbbi TUI-munkamenethez — jól jön, ha megszakad az SSH."
@@ -4027,7 +4027,7 @@ tips:
     p10: "Állíts be emlékeztetőt, vagy ütemezz ismétlődő feladatot"
     p11: "Írj / jelet a parancsokhoz, vagy nyomj Ctrl+P-t a palettához"
 
-# Window plans (Nous subscription with included usage): picker chips (Free, the 1× basis line), limit lines.
+# Window plans (Kunomax subscription with included usage): picker chips (Free, the 1× basis line), limit lines.
 account_usage:
   persistent:
     summary: "{label}: {used}% felhasználva ({remaining}% maradt)"

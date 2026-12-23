@@ -360,8 +360,8 @@ function OAuthPicker({
 
   const select = (p: OAuthProvider) => startManualProviderOAuth(p.id, profile)
 
-  // The free tier holds a token but no account: it is never "connected"; the featured Nous row
-  // names it (Nous · free tier) and offers the sign-in that keeps its connectors.
+  // The free tier holds a token but no account: it is never "connected"; the featured Kunomax row
+  // names it (Kunomax · free tier) and offers the sign-in that keeps its connectors.
   const isConnected = providerSignedIn
   // A known expired account needs a visible recovery, never a Connected badge or a hidden first sign-in.
   const expiredRows = ordered.filter(p => p.status?.expired === true).map(provider => (

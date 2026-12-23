@@ -44,7 +44,7 @@ const SYSTEM_MONO =
 export const DEFAULT_TYPOGRAPHY: DesktopThemeTypography = { fontSans: SYSTEM_SANS, fontMono: SYSTEM_MONO }
 
 /**
- * Nous — the canonical Kunomax desktop identity, forked from the GitHub VS Code
+ * Kunomax — the canonical Kunomax desktop identity, forked from the GitHub VS Code
  * theme (github.github-vscode-theme). Light is GitHub Light Default, dark is
  * GitHub Dark Default, both converted through the same path a Marketplace
  * install takes, so the palette here is byte-identical to importing the
@@ -115,7 +115,7 @@ export const githubTheme: DesktopTheme = {
 /** Catppuccin — Latte in light, Mocha in dark (Catppuccin.catppuccin-vsc). */
 
 /**
- * Nous — the canonical Kunomax desktop identity: GitHub's chrome carrying Nous
+ * Kunomax — the canonical Kunomax desktop identity: GitHub's chrome carrying Kunomax
  * blue. Forked from github.github-vscode-theme (Light Default / Dark Default),
  * with only the accent family re-seeded; every neutral is upstream's.
  *
@@ -322,7 +322,7 @@ export const solarizedTheme: DesktopTheme = {
 }
 
 /**
- * Nous Alt — the hand-authored Nous from before the GitHub fork. Light is
+ * Kunomax Alt — the hand-authored Kunomax from before the GitHub fork. Light is
  * glass neutrals with brand blue; dark is cream on mission-blue.
  */
 export const nousAltTheme: DesktopTheme = {
@@ -343,7 +343,7 @@ export const nousAltTheme: DesktopTheme = {
 // one change: the ink. The CLI's `#5C4718` is a single-weight terminal color,
 // but Desktop sets secondary and tertiary text at 74% / 54% of it, which left
 // them at 4.2:1 / 2.7:1. A deeper ink of the same brown gives 6.5:1 / 3.5:1,
-// the levels Nous Light has.
+// the levels Kunomax Light has.
 const CLASSIC_DARK_SKIN_COLORS = {
   status_bar_bg: '#1a1a2e',
   banner_text: '#FFF8DC',

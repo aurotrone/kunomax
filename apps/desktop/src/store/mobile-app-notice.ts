@@ -3,7 +3,7 @@
  *
  * The item itself is news once for every install that reaches this version; its × clears it for
  * good (the tray's own cleared ledger: its token never changes). This module only answers whether
- * the item may also offer a transfer to Kunomax Cloud: only for a person signed in to Nous Portal on a
+ * the item may also offer a transfer to Kunomax Cloud: only for a person signed in to Kunomax Portal on a
  * paid plan (which includes a Kunomax Cloud machine), and never where the agent already is one.
  *
  * The plan is the server's verdict (`subscription.state` → `paid_plan`, the same one the free-plan

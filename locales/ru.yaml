@@ -181,7 +181,7 @@ gateway:
     local_refused: "`/debug local` оставляет отчёт на машине, где работает Kunomax, поэтому недоступна из чата. Отправьте `/debug upload`, чтобы загрузить краткий отчёт."
     upload_hint: "Ничего не загружено. Отправьте `/debug upload`, чтобы загрузить краткий отчёт."
     upload_hint_local: "Ничего не загружено. Отправьте `/debug upload`, чтобы загрузить краткий отчёт, или `/debug local`, чтобы посмотреть его здесь."
-    nous_refused: "Ничего не загружено. Приватная загрузка в Nous отсюда недоступна: выполните `kunomax debug share --nous` в терминале или воспользуйтесь Send diagnostics в настольном приложении. `/debug upload` вместо этого загрузит краткий отчёт в публичный paste."
+    nous_refused: "Ничего не загружено. Приватная загрузка в Kunomax отсюда недоступна: выполните `kunomax debug share --nous` в терминале или воспользуйтесь Send diagnostics в настольном приложении. `/debug upload` вместо этого загрузит краткий отчёт в публичный paste."
   deny:
     stale: "❌ Команда отклонена (одобрение устарело)."
     no_pending: "Нет команды для отклонения."
@@ -605,7 +605,7 @@ gateway:
     private_only: "🔒 Использование аккаунта (тариф, расходы и сбросы) показывается только владельцу в личном чате. Отправьте мне {command} в личном сообщении, чтобы увидеть его."
     account_unknown: "📈 Использование аккаунта: неизвестно ({provider} не сообщил тариф, расходы или время сброса)."
   credits:
-    not_logged_in: "Вы не вошли в Nous Portal. Войдите, чтобы увидеть баланс кредитов и пополнить его."
+    not_logged_in: "Вы не вошли в Kunomax Portal. Войдите, чтобы увидеть баланс кредитов и пополнить его."
   verbose:
     not_enabled: "Команда `/verbose` не включена для платформ обмена сообщениями.\n\nВключите в `config.yaml`:\n```yaml\ndisplay:\n  tool_progress_command: true\n```"
     mode_off: "⚙️ Прогресс инструментов: **OFF** — активность инструментов не показывается."
@@ -924,7 +924,7 @@ gateway:
     db_then_restart: "{action} Затем `kunomax {profile_arg}gateway restart`."
     db_unavailable: "⚠️ База данных сеансов недоступна — сообщения могут не сохраняться, а /resume будет пуст. Причина: {cause}. {action}"
   nous_grant:
-    expiring: "⚠️ Вход этого шлюза в Nous Portal истекает {when} (примерно через {days} дн.). После этого модели Nous и инструменты Tool Gateway здесь перестанут работать. Чтобы продлить вход, отправь мне /login в личном сообщении или выполни `kunomax auth add nous --type oauth` на хосте."
+    expiring: "⚠️ Вход этого шлюза в Kunomax Portal истекает {when} (примерно через {days} дн.). После этого модели Kunomax и инструменты Tool Gateway здесь перестанут работать. Чтобы продлить вход, отправь мне /login в личном сообщении или выполни `kunomax auth add nous --type oauth` на хосте."
   cron_store:
     unwritable: "⚠️ Хранилище cron {store} недоступно для записи ({error}) с {since}. Запланированные задания пропускаются, пока запись снова не станет возможной. Исправление: {fix}."
     recovered: "✅ Хранилище cron {store} снова доступно для записи; пропущено запусков: {skipped}, каждое задание будет выполнено один раз."
@@ -1015,7 +1015,7 @@ gateway:
     upgrade_link: "Смените тариф на портале: {url}"
     billing_unreachable: "Не удалось связаться с сервисом оплаты — проверьте соединение и повторите."
     team_account: "Этот аккаунт относится к {org}. Команды используют один общий баланс · пополнить его можно через /billing topup."
-    header: "💳 **Баланс Nous**"
+    header: "💳 **Баланс Kunomax**"
     portal_link: "Управление оплатой на портале: {url}"
     hint: "Пополняйте баланс и управляйте оплатой в браузере — баланс здесь обновится после этого."
   login:
@@ -1702,11 +1702,11 @@ slash:
   usage:
     description: "Показать расход токенов и лимиты; `reset` использует накопленный сброс лимита Codex"
   login:
-    description: "Войти с аккаунтом Nous (ваши коннекторы сохраняются)"
+    description: "Войти с аккаунтом Kunomax (ваши коннекторы сохраняются)"
   backup:
     description: "Снимки состояния и архивы профилей для обмена (snapshot, export, import)"
   billing:
-    description: "Баланс и тариф Nous; `topup` пополняет кредиты, `upgrade` меняет тариф"
+    description: "Баланс и тариф Kunomax; `topup` пополняет кредиты, `upgrade` меняет тариф"
   platforms:
     description: "Показать состояние платформ обмена сообщениями; приостановить или возобновить переподключения сбойной платформы"
   copy:
@@ -1755,7 +1755,7 @@ cli:
     subcommand_usage: "Использование: /billing [topup|upgrade]"
     load_failed: "{label}: {error}"
     load_failed_label: "Не удалось загрузить данные биллинга"
-    not_logged_in: "Вы не вошли в Nous Portal."
+    not_logged_in: "Вы не вошли в Kunomax Portal."
     run_portal_then: "Выполните `kunomax portal`, чтобы войти, затем {cmd}."
     org_line: "Организация: {org}"
     org_line_role: "Организация: {org} · {role}"
@@ -2561,7 +2561,7 @@ cli:
     empty_base_url: "⚠️  Резолвер провайдера вернул пустой базовый URL. Проверьте конфигурацию провайдера или выполните: kunomax setup"
     switching_to_fallback: "⚠️  {reason} — переключаемся на резервный вариант: {provider} / {model}"
     first_run_no_provider: "☤ Провайдер инференса ещё не настроен — давайте это исправим."
-    first_run_pick_provider: "Вы выберете провайдера (Nous Portal OAuth — самый быстрый способ; API-ключ не нужен) и модель."
+    first_run_pick_provider: "Вы выберете провайдера (Kunomax Portal OAuth — самый быстрый способ; API-ключ не нужен) и модель."
     first_run_prompt: "Настроить провайдера сейчас? [Y/n]:"
     first_run_skipped: "Пропущено. Выполните 'kunomax model' или 'kunomax setup' в любое время."
     first_run_cancelled: "Настройка отменена. Выполните 'kunomax model' в любое время."
@@ -3927,7 +3927,7 @@ tips:
   t305: "kunomax curator rollback восстанавливает навыки из снимка перед запуском — резервные копии лежат в skills/.curator_backups/."
   t306: "kunomax auth reset <провайдер> [цель] сбрасывает задержки и флаги исчерпания для всего пула учётных данных или для одного из них — по индексу, id или метке."
   t307: "credential_pool_strategies.<провайдер>: round_robin перебирает ключи по кругу вместо стратегии fill_first по умолчанию."
-  t308: "use_gateway: true для отдельного инструмента направляет web, image, tts или browser через вашу подписку Nous — без дополнительных ключей."
+  t308: "use_gateway: true для отдельного инструмента направляет web, image, tts или browser через вашу подписку Kunomax — без дополнительных ключей."
   t309: "provider_routing.data_collection: deny исключает провайдеров OpenRouter, которые хранят данные."
   t310: "provider_routing.require_parameters: true направляет запросы только к провайдерам, поддерживающим каждый параметр вашего запроса."
   t311: "KUNOMAX_TUI_RESUME=1 автоматически подключается к последнему сеансу TUI при запуске — удобно после обрыва SSH."
@@ -4010,7 +4010,7 @@ tips:
     p10: "Поставь напоминание или запланируй повторяющуюся задачу"
     p11: "Введите / для просмотра команд или Ctrl+P для палитры"
 
-# Window plans (Nous subscription with included usage): picker chips (Free, the 1× basis line), limit lines.
+# Window plans (Kunomax subscription with included usage): picker chips (Free, the 1× basis line), limit lines.
 account_usage:
   persistent:
     summary: "{label}: использовано {used}% (осталось {remaining}%)"

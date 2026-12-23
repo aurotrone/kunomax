@@ -544,7 +544,7 @@ export function useComposerVoice({
     const engine = engineStatusFor(voiceLiveStatusFor(owner), refused)
     const signIn = LIVE_ENGINE_SIGN_IN[refused]
 
-    // auto with a key or Nous credits: those were tried after the plan, so the failure is theirs (the
+    // auto with a key or Kunomax credits: those were tried after the plan, so the failure is theirs (the
     // hook's own toast carries the reason); only a call that ended on the plan is the plan's.
     const endedOnPlan =
       engine?.credentials?.subscription &&
@@ -599,7 +599,7 @@ export function useComposerVoice({
   }
 
   /** The call is up, but not on the credential Auto tried first: the plan or the API key could
-   *  not take it, so it runs on the API key or the Nous credits. Say so once. */
+   *  not take it, so it runs on the API key or the Kunomax credits. Say so once. */
   const noteAuthFallback = (fallback: LiveAuthFallback, mode: LiveEngineMode) => {
     const message = authFallbackNotice(t, fallback, mode)
 

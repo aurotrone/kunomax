@@ -81,14 +81,14 @@ export interface OAuthProviderStatus {
   account_email?: null | string
   /** External CLI providers: whether a login is actually there (`logged_in` only says the CLI is installed). */
   auth_verified?: boolean
-  /** Nous only: the tier name the token resolves to, when the backend knows
+  /** Kunomax only: the tier name the token resolves to, when the backend knows
    *  one. Null for a free-tier identity and for older backends. */
   account_tier?: null | string
   email?: null | string
   error?: string
   expired?: boolean
   expires_at?: null | string
-  /** Nous only: true when the stored token belongs to a free-tier identity
+  /** Kunomax only: true when the stored token belongs to a free-tier identity
    *  rather than a signed-in account. `logged_in` stays true either way — a
    *  token exists — so this is the only way to tell the two apart. */
   free_tier?: boolean
@@ -203,7 +203,7 @@ export interface OAuthPollResponse {
   cli_message?: null | string
   error_message?: null | string
   expires_at?: null | number
-  /** Approved Nous sign-ins only: the free tier's handoff the sign-in ran
+  /** Approved Kunomax sign-ins only: the free tier's handoff the sign-in ran
    *  (what moved, what to reconnect). Null when it replaced no free tier. */
   handoff_status?: AppHandoffStatus | null
   /** Approved sign-ins only: the default model the backend settled on. Null
@@ -214,10 +214,10 @@ export interface OAuthPollResponse {
    *  the account service's `anon_*` verdicts (status `error`). `error_message`
    *  carries the matching user-facing text. */
   reason?: null | string
-  /** Failed Nous sign-ins: the seconds the account service asked the client
+  /** Failed Kunomax sign-ins: the seconds the account service asked the client
    *  to wait before trying again (0 or absent when none). */
   retry_after?: null | number
-  /** Failed Nous sign-ins: whether a later attempt can succeed. */
+  /** Failed Kunomax sign-ins: whether a later attempt can succeed. */
   retryable?: boolean | null
   session_id: string
   status: 'approved' | 'denied' | 'error' | 'expired' | 'pending'
@@ -247,7 +247,7 @@ export interface FreeTierStatus {
   available: boolean
   enabled: boolean
   has_guest: boolean
-  /** Display name for the route, e.g. "Nous · free tier". */
+  /** Display name for the route, e.g. "Kunomax · free tier". */
   label: string
   model: string
   /** True until the one-time introduction has been acknowledged. */
@@ -462,7 +462,7 @@ export interface RelayLinkedAccount {
 }
 
 export interface RelayLinksResponse {
-  /** "portal" when the Nous Portal access setting governs this agent: links are made there. */
+  /** "portal" when the Kunomax Portal access setting governs this agent: links are made there. */
   managed_by?: 'connector' | 'portal'
   portal_url?: string
   platforms: { accounts: RelayLinkedAccount[]; bot_url: null | string; platform: string }[]
@@ -542,7 +542,7 @@ export interface MessagingPlatformTestResponse {
 }
 
 // -- Telegram QR onboarding ---------------------------------------------------
-// The Nous pairing service mints a bot on the user's behalf: the desktop shows
+// The Kunomax pairing service mints a bot on the user's behalf: the desktop shows
 // a QR/deep link, Telegram confirms, the backend receives the token and writes
 // it (plus the allowlist) into the target profile's .env, then restarts the
 // gateway best-effort.
@@ -1347,7 +1347,7 @@ export interface ToolProvider {
   /** True when this is the provider currently written to config (mirrors the
    *  CLI `kunomax tools` active-provider detection). */
   is_active: boolean
-  /** Honest readiness computed server-side (keys ∧ Nous entitlement ∧
+  /** Honest readiness computed server-side (keys ∧ Kunomax entitlement ∧
    *  post-setup install state). Optional for older backends. */
   status?: ToolProviderStatus
   /** Web toolset only: the backend key written to web.*backend config
@@ -1364,13 +1364,13 @@ export interface ToolProvider {
   stt_provider?: string
   /** A credential the runtime also accepts instead of this row's sign-in (xAI's XAI_API_KEY). */
   alt_env_vars?: ToolEnvVar[]
-  /** Managed (Nous) rows that need auth: signed out, or signed in on a plan without this feature. */
+  /** Managed (Kunomax) rows that need auth: signed out, or signed in on a plan without this feature. */
   auth_detail?: 'signed_out' | 'not_entitled'
   /** Web toolset only: capabilities this backend can serve. Search-only
    *  providers (ddgs, brave-free) report ['search']. */
   capabilities?: WebCapability[]
-  /** Set on the "Nous Subscription" rows (e.g. 'web'): served through the
-   *  Nous Tool Gateway rather than the user's own key. */
+  /** Set on the "Kunomax Subscription" rows (e.g. 'web'): served through the
+   *  Kunomax Tool Gateway rather than the user's own key. */
   managed_nous_feature?: null | string
 }
 
@@ -1389,7 +1389,7 @@ export interface ToolsetConfig {
   active_search_backend?: string | null
   /** Web toolset only: backend the web_extract tool resolves to right now. */
   active_extract_backend?: string | null
-  /** Web toolset only: web_search / web_extract currently go through the Nous
+  /** Web toolset only: web_search / web_extract currently go through the Kunomax
    *  Tool Gateway (billed to the subscription) instead of the user's own key. */
   search_via_nous?: boolean
   extract_via_nous?: boolean
@@ -1936,7 +1936,7 @@ export interface CuratorStatusResponse {
   archive_after_days: number | null
 }
 
-/** `POST /api/ops/debug-share` — `kunomax debug share --nous`: the bundle went privately to Nous
+/** `POST /api/ops/debug-share` — `kunomax debug share --nous`: the bundle went privately to Kunomax
  *  storage; support finds it by the staff-only view URL or, failing that, the reference id. */
 export interface DebugShareResponse {
   ok: boolean
@@ -1950,8 +1950,8 @@ export interface DebugShareResponse {
 export interface ModelAssignmentResponse {
   /** Persisted endpoint URL for custom/local providers (echoed back). */
   base_url?: string
-  /** Toolset keys auto-routed through the Nous Tool Gateway as a result of
-   *  switching the main provider to Nous. Empty unless provider === 'nous'
+  /** Toolset keys auto-routed through the Kunomax Tool Gateway as a result of
+   *  switching the main provider to Kunomax. Empty unless provider === 'nous'
    *  and the user is a paid subscriber with unconfigured tools. */
   gateway_tools?: string[]
   confirm_message?: string

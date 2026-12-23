@@ -52,7 +52,7 @@ describe('desktop connection scope', () => {
     expect(desktop.getGatewayWsUrl).not.toHaveBeenCalled()
   })
 
-  // A manual Reconnect after Sign in to Nous: the descriptor is cached from an earlier connect, so
+  // A manual Reconnect after Sign in to Kunomax: the descriptor is cached from an earlier connect, so
   // the fresh ticket is the only mint, and it must carry the user's intent or main answers it with
   // the parked refusal again.
   it.each(authModes)("the user's reconnect carries wake to the fresh-ticket mint (%s)", async authMode => {

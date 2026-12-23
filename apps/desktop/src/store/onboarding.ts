@@ -109,7 +109,7 @@ export type OnboardingFlow =
       // must not write it back (#161244).
       savedModel?: boolean
       saving: boolean
-      // A Nous sign-in's account and what the free tier's apps did, shown on the screen it happened on.
+      // A Kunomax sign-in's account and what the free tier's apps did, shown on the screen it happened on.
       signedIn?: OnboardingSignedIn
       status: 'confirming_model'
     }
@@ -395,7 +395,7 @@ function notifyReady(provider: string) {
   notify({ kind: 'success', title: 'Kunomax is ready', message: `${provider} connected.` })
 }
 
-// Human-friendly labels for tools auto-routed through the Nous Tool Gateway,
+// Human-friendly labels for tools auto-routed through the Kunomax Tool Gateway,
 // mirroring kunomax_cli/nous_subscription._GATEWAY_TOOL_LABELS so the GUI and
 // CLI describe the same thing.
 const GATEWAY_TOOL_LABELS: Record<string, string> = {
@@ -406,7 +406,7 @@ const GATEWAY_TOOL_LABELS: Record<string, string> = {
   web: 'web search & extract'
 }
 
-// When switching to Nous auto-routes unconfigured tools through the Tool
+// When switching to Kunomax auto-routes unconfigured tools through the Tool
 // Gateway, tell the user which ones — same information the CLI prints. Silent
 // when nothing changed (subscriber already configured, has own keys, etc.).
 function notifyGatewayTools(tools: string[] | undefined) {
@@ -508,7 +508,7 @@ async function fetchProviderDefaultModel(
   }
 
   // Prefer the backend's recommended default — it mirrors the curation
-  // `kunomax model` does (for Nous it honors the user's free/paid tier, so a
+  // `kunomax model` does (for Kunomax it honors the user's free/paid tier, so a
   // free user gets a free model rather than a paid default like opus). Fall
   // back to the first curated model if the endpoint can't resolve one.
   let defaultModel = String(models[0])
@@ -844,7 +844,7 @@ export function startManualProviderOAuth(providerId: string, profile?: ProfileSc
   }
 }
 
-/** Where a Kunomax Cloud sign-in lands: the Nous login is the install's (one grant every profile
+/** Where a Kunomax Cloud sign-in lands: the Kunomax login is the install's (one grant every profile
  *  shares), held by the gateway that owns Cloud machines -- this computer's on Desktop, the serving
  *  one in the Webapp -- under its default profile, whichever connection the window shows. `authHost`:
  *  that default is this machine's own even under a remote override for it, the one the pass mint reads. */
@@ -854,8 +854,8 @@ export const CLOUD_NOUS_SIGN_IN_SCOPE = {
   profile: 'default'
 } as const
 
-/** Sign in to Nous again for Kunomax Cloud (a login the portal refuses machines to). Its success is
- *  heard like every Nous sign-in's (lib/cloud-signin.ts). */
+/** Sign in to Kunomax again for Kunomax Cloud (a login the portal refuses machines to). Its success is
+ *  heard like every Kunomax sign-in's (lib/cloud-signin.ts). */
 export function startCloudNousSignIn() {
   startManualProviderOAuth('nous', CLOUD_NOUS_SIGN_IN_SCOPE)
 }

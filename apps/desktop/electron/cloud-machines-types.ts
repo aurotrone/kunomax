@@ -1,9 +1,9 @@
 /**
  * The Kunomax Cloud machines contract between the gateway's `/api/cloud/*` routes and the renderer.
  *
- * A Nous sign-in is pinned to ONE team, so the unit is an *account*: one person in one team.
+ * A Kunomax sign-in is pinned to ONE team, so the unit is an *account*: one person in one team.
  * The gateway the app is attached to (the local gateway for Desktop, the serving gateway for the
- * Webapp) holds the install's own Nous login, lists its machines and is the only writer of the
+ * Webapp) holds the install's own Kunomax login, lists its machines and is the only writer of the
  * auto-saved `cloud` connections. The renderer implements this bridge once over those routes
  * (src/lib/cloud-machines-client.ts) for both shells.
  */
@@ -94,7 +94,7 @@ export interface CloudOrg {
   role: string
 }
 
-/** One signed-in Nous Portal account: a person (`userId`, the token's `sub`) in one team. */
+/** One signed-in Kunomax Portal account: a person (`userId`, the token's `sub`) in one team. */
 export interface CloudAccount {
   /** Stable key `${userId}:${org.id}`; the IPC handle for every per-account call. */
   id: string
@@ -104,7 +104,7 @@ export interface CloudAccount {
   org: CloudOrg
   /** True when the sign-in granted `agents:write` (create and start machines). */
   canCreate: boolean
-  /** Which sign-in this account is: `install` = the Kunomax install's own Nous login (the
+  /** Which sign-in this account is: `install` = the Kunomax install's own Kunomax login (the
    *  model-provider sign-in the gateway holds; removed only with `kunomax auth logout nous`). */
   source: 'install'
   /** False while the portal cannot mint machine tokens for this account's sign-in (no Cloud

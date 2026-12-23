@@ -1,7 +1,7 @@
 /**
  * Transfer this agent into a Kunomax Cloud agent: `kunomax backup` on the source, stream the archive
  * chunk by chunk to the cloud agent, which restores it with `kunomax import --keep-host` (it keeps
- * its own Nous Portal sign-in, model and provider, Kunomax Cloud tools and scheduler).
+ * its own Kunomax Portal sign-in, model and provider, Kunomax Cloud tools and scheduler).
  * Pure async over an injected `request`, so it is tested without Electron. Never opens a dialog.
  */
 

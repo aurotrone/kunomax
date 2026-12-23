@@ -700,7 +700,7 @@ contextBridge.exposeInMainWorld('kunomaxDesktop', {
     return () => ipcRenderer.removeListener('kunomax:deep-link', listener)
   },
   signalDeepLinkReady: () => ipcRenderer.invoke('kunomax:deep-link-ready'),
-  // A pop-out's Sign in to Nous: the main window runs it (electron/cloud-signin-window.ts).
+  // A pop-out's Sign in to Kunomax: the main window runs it (electron/cloud-signin-window.ts).
   requestCloudSignIn: () => ipcRenderer.send('kunomax:cloud-signin:request'),
   takeCloudSignInRequest: () => ipcRenderer.invoke('kunomax:cloud-signin:take'),
   onCloudSignInRequested: callback => {

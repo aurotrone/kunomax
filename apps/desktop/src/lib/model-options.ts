@@ -46,7 +46,7 @@ export function persistentReasoningOffered(
   return base ? capabilities[base]?.persistent_reasoning === true : false
 }
 
-/** The picker's provider order on every surface: Nous Portal first when the catalog has it, then
+/** The picker's provider order on every surface: Kunomax Portal first when the catalog has it, then
  *  alphabetical by name. Stable across switches (the backend floats the CURRENT provider first). */
 export function compareCatalogProviders(
   a: Pick<ModelOptionProvider, 'name' | 'slug'>,

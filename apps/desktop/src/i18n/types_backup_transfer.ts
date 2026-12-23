@@ -18,7 +18,7 @@ export interface BackupTransferTranslations {
   signInTitle: string
   signInHelp: string
   signIn: string
-  /** Signed in to Nous Portal, but the login predates the Kunomax Cloud scope: one re-consent. */
+  /** Signed in to Kunomax Portal, but the login predates the Kunomax Cloud scope: one re-consent. */
   allowAccessTitle: string
   allowAccessHelp: string
   allowAccess: string

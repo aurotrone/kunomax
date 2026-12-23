@@ -152,7 +152,7 @@ interface DiscoveryToken {
   pending: boolean
 }
 
-/** Nous sign-in and agent discovery, with the team picker a multi-team account needs. */
+/** Kunomax sign-in and agent discovery, with the team picker a multi-team account needs. */
 function useCloudAgents(
   selection: Selection | null,
   onSignedOut: () => void,
@@ -198,7 +198,7 @@ function useCloudAgents(
       const token: DiscoveryToken = { org: orgId, pending: true, view: 'list' }
       generation.current = token
       try {
-        // This Kunomax's own Nous Portal login (Settings ▸ Providers) lists the machines and mints
+        // This Kunomax's own Kunomax Portal login (Settings ▸ Providers) lists the machines and mints
         // each one's pass itself: no second sign-in. Without it, the desktop's own sign-in below.
         const install = orgId ? false : await viaInstallLogin(token)
         if (typeof install === 'string') {
@@ -342,7 +342,7 @@ function TransferCard({ copy, hint, owner }: TransferCardProps) {
     if (selection.kind !== 'consent') {
       return
     }
-    // The re-consent is the install's Nous sign-in; once it lands, list the machines.
+    // The re-consent is the install's Kunomax sign-in; once it lands, list the machines.
     return $desktopOnboarding.listen(({ flow }) => {
       if (flow.status === 'success' && flow.provider.id === 'nous') {
         setSelection({ kind: 'agents' })

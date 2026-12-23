@@ -83,7 +83,7 @@ it('applies a saved startup reauth error on finishBootOverlay for foreground pri
   expect(state.failDesktopBoot).toHaveBeenCalledWith(WEBAPP_LAUNCH_REQUIRED)
 })
 
-// A Cloud machine as the window's primary: its refused Nous login (Desktop's IPC message) stops the
+// A Cloud machine as the window's primary: its refused Kunomax login (Desktop's IPC message) stops the
 // automatic redials as a sign-in verdict and shows the one Sign in again prompt, not a lost connection.
 it("latches a Cloud machine's refused Nous login on the primary and offers the Nous sign-in", async () => {
   const { listenForCloudSignIn } = await import('@/lib/cloud-signin')

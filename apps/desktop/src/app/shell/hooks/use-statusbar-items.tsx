@@ -450,7 +450,7 @@ export function useStatusbarItems({
   // A resumed/idle chat has no reply headers in this gateway process yet, so
   // its usage payload carries no plan gauge until the first turn. The composer
   // already cached this session's model catalog — with the account's window
-  // gauges on a Nous usage-window plan — so read that cache (never fetch) and
+  // gauges on a Kunomax usage-window plan — so read that cache (never fetch) and
   // fall back to it; the right-click menu's Plan usage row follows the same
   // gauge, so it does not silently disappear while the chat sits idle.
   // Read the exact entry the focused chat's composer fills: a tile's catalog lives under its own

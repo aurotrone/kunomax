@@ -943,7 +943,7 @@ export interface ModelCapabilities {
   persistent_reasoning?: boolean
   reasoning_efforts?: string[] | null
 }
-/** ``kunomax_cli/inventory.py::_apply_pricing`` — formatted $/Mtok strings (``""`` unknown, ``"free"``); the sale fields are Nous Portal-only. */
+/** ``kunomax_cli/inventory.py::_apply_pricing`` — formatted $/Mtok strings (``""`` unknown, ``"free"``); the sale fields are Kunomax Portal-only. */
 export interface ModelPricing {
   input: string
   output: string
@@ -5430,14 +5430,14 @@ export interface SessionStats {
 export interface SessionAccountUsageParams {
   session_id: string
 }
-/** ``gateway/session_usage.py::account_usage``: the account blocks of ``/usage``. ``lines``: the route's provider plan limits. ``nous_lines``: the Nous balance whenever Nous is signed in on the profile, after them (headed as a separate account off a Nous route). ``nous_route``: the route is Nous inference, so the ``/topup`` CTA applies. ``nous_usage``: on a Nous route, the same account read's dollar model, so the CLI draws its two bars without reading the account again. */
+/** ``gateway/session_usage.py::account_usage``: the account blocks of ``/usage``. ``lines``: the route's provider plan limits. ``nous_lines``: the Kunomax balance whenever Kunomax is signed in on the profile, after them (headed as a separate account off a Kunomax route). ``nous_route``: the route is Kunomax inference, so the ``/topup`` CTA applies. ``nous_usage``: on a Kunomax route, the same account read's dollar model, so the CLI draws its two bars without reading the account again. */
 export interface SessionAccountUsage {
   lines: string[]
   nous_lines?: string[]
   nous_route: boolean
   nous_usage?: NousUsageDollars | null
 }
-/** ``agent.billing_usage.UsageModel`` in numbers: the classic CLI's two-bar Nous balance block. */
+/** ``agent.billing_usage.UsageModel`` in numbers: the classic CLI's two-bar Kunomax balance block. */
 export interface NousUsageDollars {
   available: boolean
   status?: string
@@ -6872,7 +6872,7 @@ export interface NotificationShowPayload {
   id?: string | null
   detail?: string | null
 }
-/** ``scope`` names what ended. ``session``: the emitting session no longer needs the notice (it left the Nous route, or its free model suppresses the line). ``account``: the account recovered, for every session of this backend/profile. A client showing one notice per key for many sessions withdraws only those claims and dismisses once no owner remains. Absent (older gateways): the notice is withdrawn outright. */
+/** ``scope`` names what ended. ``session``: the emitting session no longer needs the notice (it left the Kunomax route, or its free model suppresses the line). ``account``: the account recovered, for every session of this backend/profile. A client showing one notice per key for many sessions withdraws only those claims and dismisses once no owner remains. Absent (older gateways): the notice is withdrawn outright. */
 export interface NotificationClearPayload {
   key: string
   scope?: 'session' | 'account' | null
@@ -7120,7 +7120,7 @@ export interface RpcMethods {
   'billing.charge_status': { params: BillingChargeStatusParams; result: BillingChargeStatusResult }
   /** Window plans: turn 'Keep going on credits' on/off (billing:manage). */
   'billing.keep_going_on_credits': { params: BillingKeepGoingOnCreditsParams; result: BillingMutationResult }
-  /** Read-only billing view (no scope); the Nous free tier is answered locally without a portal call. */
+  /** Read-only billing view (no scope); the Kunomax free tier is answered locally without a portal call. */
   'billing.state': { params: ProfileParams; result: BillingStateResult }
   /** Run the billing:manage device flow; the URL/code arrive via billing.step_up.verification. */
   'billing.step_up': { params: BillingStepUpParams; result: BillingStepUpResult }
@@ -7192,7 +7192,7 @@ export interface RpcMethods {
   'delegation.pause': { params: DelegationPauseParams; result: DelegationPauseResult }
   /** Running subagent tree plus the spawn pause flag and limits. */
   'delegation.status': { params: ProfileParams; result: DelegationStatusResult }
-  /** Upload a force-redacted debug bundle to Nous-internal diagnostics storage. */
+  /** Upload a force-redacted debug bundle to Kunomax-internal diagnostics storage. */
   'diagnostics.share_nous': { params: DiagnosticsShareNousParams; result: DiagnosticsShareNousResult }
   /** Run the distro package install on the gateway host; progress streams as display.install.log/.done. */
   'display.install': { params: ProfileParams; result: DisplayInstallResult }
@@ -7534,7 +7534,7 @@ export interface RpcMethods {
   'session.title': { params: SessionTitleParams; result: SessionTitleResult }
   /** Drop the last user turn (and everything after it) from an idle session. */
   'session.undo': { params: SessionUndoParams; result: SessionUndoResult }
-  /** Token / context / cost counters for the session (+ Nous credit lines when available). */
+  /** Token / context / cost counters for the session (+ Kunomax credit lines when available). */
   'session.usage': { params: SessionUsageParams; result: SessionUsageResult }
   /** Re-home a stored session's workspace; git identity is replaced and a live agent follows. */
   'session.workspace.move': { params: SessionWorkspaceMoveParams; result: SessionWorkspaceMoveResult }
@@ -8006,7 +8006,7 @@ export interface CanonicalRpcMethods {
   'rollback.session_diff': { params: RollbackSessionDiffParams; result: RollbackSessionDiffResult }
   /** Owner identity and the canonical capabilities a client may rely on. */
   'runtime.describe': { params: RuntimeDescribeParams; result: RuntimeDescribeResult }
-  /** The /usage account blocks for this session's route: provider plan limits, then the Nous balance. */
+  /** The /usage account blocks for this session's route: provider plan limits, then the Kunomax balance. */
   'session.account_usage': { params: SessionAccountUsageParams; result: SessionAccountUsage }
   /** The classic CLI's /goal, /subgoal, /loop, /heartbeat manager calls (state writes, the goal judge, quality gates), run by the owner on the session's row. */
   'session.automation': { params: SessionAutomationParams; result: SessionAutomationResult }

@@ -440,7 +440,7 @@ export const ruOverrides = {
   settings: {
     memoryLayers: ruMemoryLayers,
     personalities: ruPersonalities,
-    // Window plans (Nous subscription with included usage). Other billing strings: overlay-gaps.json.
+    // Window plans (Kunomax subscription with included usage). Other billing strings: overlay-gaps.json.
     billing: {
       keepGoingOnCredits: {
         title: 'Продолжать за кредиты',
@@ -959,7 +959,7 @@ export const ruOverrides = {
       'voice.gptLive.instructions':
         'Дополнительные предложения для персоны живого голоса (тон, темп, язык). Kunomax сохраняет свой системный промпт.',
       'voice.gptLive.model':
-        'Живая голосовая модель OpenAI. Оставьте пустым, чтобы использовать gpt-live-1.2 на кредитах Nous и gpt-live-1.1 с ключом API OpenAI; вход через ChatGPT всегда использует собственную модель. gpt-live-1 устарела.',
+        'Живая голосовая модель OpenAI. Оставьте пустым, чтобы использовать gpt-live-1.2 на кредитах Kunomax и gpt-live-1.1 с ключом API OpenAI; вход через ChatGPT всегда использует собственную модель. gpt-live-1 устарела.',
       'voice.gptLive.voice': 'Голос для режима GPT-Live. Можно указать ID собственного голоса.',
       'voice.voiceChatMode':
         '«Авто» выбирает первый живой голос ниже, который может запуститься (GPT-Live, затем Grok Voice, затем Gemini Live), иначе — цепочку. Цепочка превращает вашу речь в текст для Kunomax, а ответ зачитывает через провайдеров ниже. GPT-Live, Grok Voice и Gemini Live разговаривают через одну живую голосовую модель, которая передаёт настоящие задачи Kunomax. GPT-Live работает по входу ChatGPT или по API-ключу OpenAI ($0.05 в минуту за голосовой слой), Grok Voice — по входу SuperGrok / X Premium+ или по API-ключу xAI, Gemini Live — по API-ключу Gemini; аккаунты ниже определяют, что использует каждый. ElevenLabs Realtime включается только вручную: он использует ваш API-ключ ElevenLabs и кредиты плана ($0.08 в минуту плюс токены модели).',
@@ -1575,7 +1575,7 @@ export const ruOverrides = {
     backup: {
       sourceChanged: 'Адрес источника изменился или его не удалось проверить. Начните заново, чтобы подтвердить источник перед переносом.',
       allowAccessTitle: 'Разрешить доступ к вашим машинам Kunomax Cloud',
-      allowAccessHelp: 'Вы уже вошли в Nous Portal. Один раз разрешите этому Kunomax открывать ваши машины Kunomax Cloud, и они появятся здесь.',
+      allowAccessHelp: 'Вы уже вошли в Kunomax Portal. Один раз разрешите этому Kunomax открывать ваши машины Kunomax Cloud, и они появятся здесь.',
       allowAccess: 'Разрешить доступ к вашим машинам Kunomax Cloud',
       machinesNotListed: 'Пока не удалось получить список ваших облачных машин.',
       newAgentTitle: 'Новая облачная машина',
@@ -1635,13 +1635,13 @@ export const ruOverrides = {
       activeBackend: 'Активен',
       activeBackendHint: 'Это ваш активный бэкенд',
       useBackend: 'Использовать этот бэкенд',
-      nousIncluded: 'Входит в подписку Nous — войдите в Nous Portal, чтобы активировать.',
-      nousAuthNeededTitle: 'Войдите в Nous Portal',
+      nousIncluded: 'Входит в подписку Kunomax — войдите в Kunomax Portal, чтобы активировать.',
+      nousAuthNeededTitle: 'Войдите в Kunomax Portal',
       nousAuthNeededMessage: provider => `${provider} сохранён, но не активируется, пока вы не войдёте в Nous Portal.`,
       nousAuthSignIn: 'Войти',
-      nousAuthDoneTitle: 'Nous Portal подключён',
+      nousAuthDoneTitle: 'Kunomax Portal подключён',
       nousAuthDoneMessage: 'Ваши бэкенды по подписке теперь активны.',
-      nousAuthFailed: 'Вход в Nous Portal не завершён',
+      nousAuthFailed: 'Вход в Kunomax Portal не завершён',
       oauthAuthDoneTitle: provider => `${provider} подключён`,
       oauthAuthDoneMessage: 'Вход выполнен. Этот бэкенд готов к работе.',
       oauthAuthFailed: provider => `Вход в ${provider} не завершён`,
@@ -1703,11 +1703,11 @@ export const ruOverrides = {
   skillDeepLink: ruSkillDeepLink,
   skills: {
     inventoryScopeHint:
-      'Установки относятся к выбранным агенту и компьютеру. Включение инструментов и индивидуальные переопределения задаются в настройках агента. Учётные записи размещённых коннекторов общие для агентов, использующих одну учётную запись Nous.',
+      'Установки относятся к выбранным агенту и компьютеру. Включение инструментов и индивидуальные переопределения задаются в настройках агента. Учётные записи размещённых коннекторов общие для агентов, использующих одну учётную запись Kunomax.',
     agentScopeHint:
       'Изменения применяются только к этому агенту. В существующих беседах сохраняются текущие инструменты.',
     toolSecretsHint:
-      'Ключи API, адреса подключения и провайдеры, используемые этим агентом. Авторизация у провайдеров может быть общей для нескольких агентов; учётные записи размещённых коннекторов общие для агентов, использующих одну учётную запись Nous.',
+      'Ключи API, адреса подключения и провайдеры, используемые этим агентом. Авторизация у провайдеров может быть общей для нескольких агентов; учётные записи размещённых коннекторов общие для агентов, использующих одну учётную запись Kunomax.',
     openAgentSettings: 'Настройки профиля',
     openToolLibrary: 'Открыть библиотеку инструментов',
     remotePluginHint:
@@ -2056,15 +2056,15 @@ export const ruOverrides = {
       backupDesc: 'Сжатие конфигурации, памяти, навыков и сеансов в zip',
       debugShare: 'Поделиться отладкой',
       debugShareDesc:
-        'Отправить отладочный пакет с полными журналами команде Nous в закрытом режиме (не публичный paste; автоудаление через 14 дней)',
-      debugShareConfirm: 'Отправить отладочный отчёт команде Nous в закрытом режиме?',
+        'Отправить отладочный пакет с полными журналами команде Kunomax в закрытом режиме (не публичный paste; автоудаление через 14 дней)',
+      debugShareConfirm: 'Отправить отладочный отчёт команде Kunomax в закрытом режиме?',
       debugShareConfirmDesc:
-        'Загружает отладочный пакет во внутреннее хранилище Nous, а не в публичный paste-сервис. В него входят сведения о системе (ОС, версии Python и Kunomax, провайдер, какие API-ключи настроены, но не сами ключи) и полные журналы агента, службы Kunomax и настольного приложения (до 512 КБ каждый, а также журналы обновлений, если они есть), которые, скорее всего, содержат фрагменты разговоров, вывод инструментов и пути к файлам. Секреты скрываются перед загрузкой. Просматривать пакет могут только сотрудники Nous и допущенные модераторы Discord; он автоматически удаляется через 14 дней.',
-      debugShareSend: 'Отправить в Nous',
-      debugShareRunning: 'Отправка в Nous...',
-      debugShareSent: 'Отправлено команде Nous в закрытом режиме',
+        'Загружает отладочный пакет во внутреннее хранилище Kunomax, а не в публичный paste-сервис. В него входят сведения о системе (ОС, версии Python и Kunomax, провайдер, какие API-ключи настроены, но не сами ключи) и полные журналы агента, службы Kunomax и настольного приложения (до 512 КБ каждый, а также журналы обновлений, если они есть), которые, скорее всего, содержат фрагменты разговоров, вывод инструментов и пути к файлам. Секреты скрываются перед загрузкой. Просматривать пакет могут только сотрудники Kunomax и допущенные модераторы Discord; он автоматически удаляется через 14 дней.',
+      debugShareSend: 'Отправить в Kunomax',
+      debugShareRunning: 'Отправка в Kunomax...',
+      debugShareSent: 'Отправлено команде Kunomax в закрытом режиме',
       debugShareSentDesc:
-        'Открыть эту ссылку могут только сотрудники Nous. Поделитесь ею или идентификатором в своей ветке поддержки. Пакет автоматически удаляется через 14 дней.',
+        'Открыть эту ссылку могут только сотрудники Kunomax. Поделитесь ею или идентификатором в своей ветке поддержки. Пакет автоматически удаляется через 14 дней.',
       debugShareViewLink: 'Ссылка для сотрудников',
       debugShareReference: 'Идентификатор',
       debugShareFailed: 'Ошибка шаринга отладки',
@@ -2239,8 +2239,8 @@ export const ruOverrides = {
       qrAlt: (platform: string) => `QR-код общего бота ${platform}`,
       managed: 'Под управлением Team Gateway',
       managedNote: (platform: string) => `На этом экземпляре сообщения идут через Team Gateway, поэтому шлюз отключает прямое подключение ${platform} при каждом запуске. Чтобы использовать его вместе с ретранслятором, задайте GATEWAY_RELAY_ALLOW_DIRECT_PLATFORMS=true в окружении шлюза (прямое подключение не даёт экземпляру масштабироваться до нуля и может доставлять сообщения дважды).`,
-      managedIntro: 'Аккаунты этого агента привязываются в Nous Portal.',
-      openPortal: 'Привязать аккаунты в Nous Portal',
+      managedIntro: 'Аккаунты этого агента привязываются в Kunomax Portal.',
+      openPortal: 'Привязать аккаунты в Kunomax Portal',
       noNewAccount: (platform: string) =>
         `Код больше не активен, и новый аккаунт не появился. Если вашего аккаунта ${platform} нет в списке, получите новый код и попробуйте снова.`
     },
@@ -2974,33 +2974,33 @@ export const ruOverrides = {
     voiceControls: 'Голос',
     sessionControls: 'Управление сеансом',
     voiceEngineGeminiLive: 'Gemini Live (полнодуплексный, делегирует Kunomax)',
-    voiceEngineLiveNeedsKey: 'GPT-Live: войдите в Nous или ChatGPT либо добавьте API-ключ OpenAI',
+    voiceEngineLiveNeedsKey: 'GPT-Live: войдите в Kunomax или ChatGPT либо добавьте API-ключ OpenAI',
     voiceEngineGeminiLiveNeedsKey: 'Gemini Live: добавьте API-ключ Gemini',
-    voiceEngineNotInNous: 'GPT-Live работает через ваш аккаунт Nous (платный доступ), вход в ChatGPT или ключ OpenAI; другие живые голоса — через ваш собственный аккаунт xAI, Google или ElevenLabs. Распознавание речи + голос Kunomax работают с Nous.',
-    voiceAccessDescription: 'Живые голоса работают через вход в подписку, ваш API-ключ или (GPT-Live) аккаунт Nous. В режиме «Авто» сначала используется ваша подписка, затем API-ключ, затем кредиты Nous — каждый, когда предыдущий не может принять звонок.',
+    voiceEngineNotInNous: 'GPT-Live работает через ваш аккаунт Kunomax (платный доступ), вход в ChatGPT или ключ OpenAI; другие живые голоса — через ваш собственный аккаунт xAI, Google или ElevenLabs. Распознавание речи + голос Kunomax работают с Kunomax.',
+    voiceAccessDescription: 'Живые голоса работают через вход в подписку, ваш API-ключ или (GPT-Live) аккаунт Kunomax. В режиме «Авто» сначала используется ваша подписка, затем API-ключ, затем кредиты Kunomax — каждый, когда предыдущий не может принять звонок.',
     voiceAccessUse: engine => `${engine} работает через`,
     voiceAccessAuto: 'Сначала подписка, потом API-ключ',
-    voiceAccessAutoNous: 'Сначала подписка, потом API-ключ, потом Nous',
+    voiceAccessAutoNous: 'Сначала подписка, потом API-ключ, потом Kunomax',
     voiceAccessSubscriptionOnly: 'Только подписка',
     voiceAccessApiKeyOnly: vendor => `Только API-ключ ${vendor}`,
-    voiceAccessNousOnly: 'Только кредиты Nous',
+    voiceAccessNousOnly: 'Только кредиты Kunomax',
     voiceAccessSignedIn: account => `Вход ${account}: подключён`,
     voiceAccessNotSignedIn: account => `Вход ${account}: не подключён`,
     voiceAccessNoSubscription: (engine, vendor) =>
       `У ${engine} нет входа по подписке: он работает по вашему API-ключу ${vendor}.`,
     voiceAccessKeyAdded: vendor => `API-ключ ${vendor}: добавлен`,
     voiceAccessKeyMissing: vendor => `API-ключ ${vendor}: не добавлен`,
-    voiceAccessNous: held => (held ? 'Кредиты Nous: доступны (платный аккаунт Nous)' : 'Кредиты Nous: недоступны (нужен платный аккаунт Nous)'),
-    voiceAccessNousRefresh: 'Кредиты Nous: вход в Nous обновится при начале звонка',
+    voiceAccessNous: held => (held ? 'Кредиты Kunomax: доступны (платный аккаунт Kunomax)' : 'Кредиты Kunomax: недоступны (нужен платный аккаунт Kunomax)'),
+    voiceAccessNousRefresh: 'Кредиты Kunomax: вход в Kunomax обновится при начале звонка',
     voiceAccessAddKey: 'Добавить API-ключ',
     voiceAccessNextSubscription: account => `Следующий звонок: план ${account}`,
     voiceAccessNextChain: steps => `Следующий звонок: ${steps} — каждый, когда предыдущий не может принять звонок`,
     voiceAccessThen: (before, after) => `${before}, затем ${after}`,
     voiceAccessStepPlan: account => `план ${account}`,
     voiceAccessStepApiKey: vendor => `ваш API-ключ ${vendor}`,
-    voiceAccessStepNous: 'ваши кредиты Nous',
+    voiceAccessStepNous: 'ваши кредиты Kunomax',
     voiceAccessNextApiKey: vendor => `Следующий звонок: ваш API-ключ ${vendor} (поминутная оплата)`,
-    voiceAccessNextNous: 'Следующий звонок: ваши кредиты Nous (посекундная оплата)',
+    voiceAccessNextNous: 'Следующий звонок: ваши кредиты Kunomax (посекундная оплата)',
     voiceAccessNextNone: 'Следующий звонок: пока недоступен.',
     voiceAccessNextPinned: 'Следующий звонок: недоступен при этом выборе. Войдите или выберите другой вариант выше.',
     voiceEngineGeminiLiveShort: 'Gemini Live',
@@ -3597,7 +3597,7 @@ export const ruOverrides = {
     loadFailed: 'Не удалось загрузить модели',
     noAuthenticatedProviders: 'Нет провайдеров с аутентификацией.',
     pro: 'Pro',
-    proNeedsSubscription: 'Модели Pro требуют платной подписки Nous.',
+    proNeedsSubscription: 'Модели Pro требуют платной подписки Kunomax.',
     free: 'Free',
     freeTier: 'Бесплатный тариф',
     priceTitle: 'Цена вход / выход за миллион токенов',
@@ -4502,7 +4502,7 @@ export const ruOverrides = {
   freeTier: {
     offer: {
       heading: 'Продолжайте с Kunomax',
-      body: 'Вы пользуетесь бесплатным лимитом. Если продолжите работать с Kunomax, скоро начнёте упираться в ограничения. Войдите с бесплатной учётной записью Nous, чтобы получить больший лимит.',
+      body: 'Вы пользуетесь бесплатным лимитом. Если продолжите работать с Kunomax, скоро начнёте упираться в ограничения. Войдите с бесплатной учётной записью Kunomax, чтобы получить больший лимит.',
       signIn: 'Войти',
       notNow: 'Не сейчас'
     }

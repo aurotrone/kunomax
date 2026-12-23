@@ -7,7 +7,7 @@
  *     desktop token authenticates portal discovery and mints per-agent bearers by RFC 8693
  *     exchange (portal-session.ts, cloud-agent-auth.ts). It serves the `kunomax:cloud:*` IPC
  *     (Settings ▸ Backup & Transfer, the boot overlay, hand-saved cloud rows);
- *   - the rows the local gateway saved for its Nous accounts (cloud-gateway-machines.ts),
+ *   - the rows the local gateway saved for its Kunomax accounts (cloud-gateway-machines.ts),
  *     which mint through that gateway instead;
  *   - `tokenRoute`, the per-URL choice between the two the native-token coordinator uses.
  *

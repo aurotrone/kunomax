@@ -148,14 +148,14 @@ export const en: Translations = {
       showAllMatches: 'Show all matches',
       segmentNoMatch: (segment: string) => `No match in ${segment}, so every match is shown.`,
       freeTierNote: 'Connections stay on this computer until you sign in.',
-      signInLine: 'Sign in to Nous to use managed apps.',
+      signInLine: 'Sign in to Kunomax to use managed apps.',
       signIn: 'Sign in',
       managedUnavailable: 'Managed apps are not available for this account yet.',
       writeFailed: 'That change was not saved.',
       refreshFailed: 'The tool list was not refreshed.',
       disconnectNoAccount: 'Kunomax has no account to disconnect here. Refresh the page and try again.',
       disconnectRefused:
-        'Nous could not remove this sign-in right now. Turn the app off with the switch instead, or try again later.'
+        'Kunomax could not remove this sign-in right now. Turn the app off with the switch instead, or try again later.'
     },
 
     add: {
@@ -203,7 +203,7 @@ export const en: Translations = {
       appSwitch: (name: string) => `Kunomax can use ${name}`,
       providedByPlugin: (plugin: string) => `Provided by plugin ${plugin}`,
       openPlugins: 'Open the Plugins tab',
-      nousLine: 'Nous apps follow your account, not the profile.',
+      nousLine: 'Kunomax apps follow your account, not the profile.',
       rulesReadOnly: 'Rules cannot be changed right now.',
       rulesAppOff: (name: string) => `Turn ${name} on to change its tools.`,
       rulesSignIn: 'Sign in to change what Kunomax may do here.',
@@ -259,7 +259,7 @@ export const en: Translations = {
       remove: 'Remove',
       offTitle: (name: string) => `${name} is off.`,
       offBody: 'Turn it on with the switch above to read the tools it brings.',
-      signedOutTitle: 'Sign in to Nous to read the tool list.',
+      signedOutTitle: 'Sign in to Kunomax to read the tool list.',
       signedOutBody: 'Your servers on this computer are unaffected.',
       conflictTitle: 'Someone changed this rule while you were editing.',
       // Two sentences at most, and the second says the work is still here.
@@ -484,7 +484,7 @@ export const en: Translations = {
       autoFallback: (engine, vendor, next) => `${engine} didn't start with your ${vendor} account, so Auto is using ${next} for this call.`,
       authFallbackQuota: (engine, account, vendor) => `Your ${account} voice allowance is used up, so this ${engine} call runs on your ${vendor} API key (billed per minute).`,
       authFallbackRefused: (engine, account, vendor) => `Your ${account} plan refused ${engine}, so this call runs on your ${vendor} API key (billed per minute).`,
-      authFallbackToNous: (engine, account, vendor, fromKey) => (fromKey ? `Your ${vendor} API key couldn't take this ${engine} call, so it runs on your Nous credits (billed per second).` : `Your ${account} plan couldn't take this ${engine} call, so it runs on your Nous credits (billed per second).`),
+      authFallbackToNous: (engine, account, vendor, fromKey) => (fromKey ? `Your ${vendor} API key couldn't take this ${engine} call, so it runs on your Kunomax credits (billed per second).` : `Your ${account} plan couldn't take this ${engine} call, so it runs on your Nous credits (billed per second).`),
       subscriptionRefused: (engine, account, vendor, hasKey) => hasKey ? `${engine} couldn't start on your ${account} plan: its voice allowance is used up or voice isn't included. Switch ${engine} to your ${vendor} API key to keep talking.` : `${engine} couldn't start on your ${account} plan: its voice allowance is used up or voice isn't included. Add an ${vendor} API key to keep talking.`,
       useApiKey: vendor => `Use ${vendor} API key`,
       microphoneAccessDenied: 'Microphone access denied.',
@@ -563,9 +563,9 @@ export const en: Translations = {
   ...enBilling,
 
   sendDiagnostics: {
-    title: 'Send diagnostics to Nous',
+    title: 'Send diagnostics to Kunomax',
     privacyNotice:
-      'This uploads a debug bundle to Nous-internal storage (not a public paste). It includes system info (OS, versions, provider, which API keys are configured — never the keys themselves) and full agent, gateway, and desktop logs (up to 512 KB each), which likely contain conversation content, tool outputs, and file paths. Secrets are redacted before upload. The bundle is viewable only by Nous staff and allowlisted Discord moderators, and auto-deletes after 14 days.',
+      'This uploads a debug bundle to Kunomax-internal storage (not a public paste). It includes system info (OS, versions, provider, which API keys are configured — never the keys themselves) and full agent, gateway, and desktop logs (up to 512 KB each), which likely contain conversation content, tool outputs, and file paths. Secrets are redacted before upload. The bundle is viewable only by Kunomax staff and allowlisted Discord moderators, and auto-deletes after 14 days.',
     upload: 'Upload',
     uploading: 'Uploading…',
     cancel: 'Cancel',
@@ -581,7 +581,7 @@ export const en: Translations = {
     handoffLead: 'Pick up the discussion in:',
     links: {
       github: 'GitHub Issues',
-      portal: 'Nous Portal Support',
+      portal: 'Kunomax Portal Support',
       discord: 'Discord'
     }
   },
@@ -862,7 +862,7 @@ export const en: Translations = {
         repoLabel: 'Repository',
         verified: 'Verified',
         unverified: 'Unverified',
-        reviewedByNous: 'Reviewed by Nous.',
+        reviewedByNous: 'Reviewed by Kunomax.',
         installsAndEnables: profile => `Installs for ${profile} and turns on right away.`,
         installsOnly: profile => `Installs for ${profile}.`,
         advanced: 'Advanced',
@@ -1693,13 +1693,13 @@ export const en: Translations = {
       usageLabel: label => `${label} usage`,
       freeTier: {
         signIn: 'Sign in',
-        title: "You're on the Nous free tier",
-        message: 'Sign in with a Nous account to unlock more models and tools.',
+        title: "You're on the Kunomax free tier",
+        message: 'Sign in with a Kunomax account to unlock more models and tools.',
         caption:
           'Runs on nous/welcome with connectors included. Signing in keeps your connectors and adds the tools that need an account and every other model.',
-        name: 'Nous · free tier',
+        name: 'Kunomax · free tier',
         footnote:
-          'The free tier has no balance and nothing to pay. Payment and usage appear when you sign in with a Nous account.',
+          'The free tier has no balance and nothing to pay. Payment and usage appear when you sign in with a Kunomax account.',
         plan: 'Free tier',
         model: 'Model',
         connectors: 'Connectors',
@@ -1817,8 +1817,8 @@ export const en: Translations = {
       state: {
         notice: {
           loggedOut: {
-            title: 'Connect your Nous account',
-            message: 'Sign in with your Nous account to see your balance, plan and usage here.',
+            title: 'Connect your Kunomax account',
+            message: 'Sign in with your Kunomax account to see your balance, plan and usage here.',
             action: 'Sign in'
           },
           openPortal: 'Open portal ↗',
@@ -2083,14 +2083,14 @@ export const en: Translations = {
       activeBackend: 'Active',
       activeBackendHint: 'This is your active backend',
       useBackend: 'Use this backend',
-      nousIncluded: 'Included with a Nous subscription — sign in with your Nous account to activate.',
-      nousAuthNeededTitle: 'Sign in with your Nous account',
+      nousIncluded: 'Included with a Kunomax subscription — sign in with your Kunomax account to activate.',
+      nousAuthNeededTitle: 'Sign in with your Kunomax account',
       nousAuthNeededMessage: provider =>
         `${provider} is saved but will only work once you sign in with your Nous account.`,
       nousAuthSignIn: 'Sign in',
-      nousAuthDoneTitle: 'Nous account connected',
+      nousAuthDoneTitle: 'Kunomax account connected',
       nousAuthDoneMessage: 'Your subscription backends are now active.',
-      nousAuthFailed: 'Nous sign-in did not complete',
+      nousAuthFailed: 'Kunomax sign-in did not complete',
       nousAuthFailedMessage: 'Try again.',
       nousAuthTryAgain: 'Try again',
       oauthAuthDoneTitle: provider => `${provider} connected`,
@@ -2195,10 +2195,10 @@ export const en: Translations = {
   skillDeepLink: enSkillDeepLink,
   skills: {
     inventoryScopeHint:
-      'Installations are scoped to the selected agent and machine. Agent-specific tool enablement and overrides live in Agent settings. Hosted connector accounts are shared by agents using the same Nous account.',
+      'Installations are scoped to the selected agent and machine. Agent-specific tool enablement and overrides live in Agent settings. Hosted connector accounts are shared by agents using the same Kunomax account.',
     agentScopeHint: 'Changes apply only to this agent. Existing conversations keep their current tools.',
     toolSecretsHint:
-      'API keys, endpoints and providers used by this agent. Provider sign-ins can be shared across agents; hosted connector accounts are shared by agents using the same Nous account.',
+      'API keys, endpoints and providers used by this agent. Provider sign-ins can be shared across agents; hosted connector accounts are shared by agents using the same Kunomax account.',
     openAgentSettings: 'Profile settings',
     openToolLibrary: 'Browse the tool library',
     remotePluginHint:
@@ -2652,15 +2652,15 @@ export const en: Translations = {
       backupDesc: 'Zip config, memories, skills, and sessions',
       debugShare: 'Debug share',
       debugShareDesc:
-        'Send a debug bundle with full logs privately to the Nous team (not a public paste; auto-deletes after 14 days)',
-      debugShareConfirm: 'Send debug report privately to the Nous team?',
+        'Send a debug bundle with full logs privately to the Kunomax team (not a public paste; auto-deletes after 14 days)',
+      debugShareConfirm: 'Send debug report privately to the Kunomax team?',
       debugShareConfirmDesc:
-        'Uploads a debug bundle to Nous-internal storage, not a public paste. It includes system info (OS, Python and Kunomax versions, provider, which API keys are configured, never the keys themselves) and the full agent, Kunomax service and desktop logs (up to 512 KB each, plus update logs when present), which likely contain conversation content, tool outputs and file paths. Secrets are redacted before upload. Only Nous staff and allowlisted Discord moderators can view it, and it auto-deletes after 14 days.',
-      debugShareSend: 'Send to Nous',
-      debugShareRunning: 'Sending to Nous...',
-      debugShareSent: 'Sent privately to the Nous team',
+        'Uploads a debug bundle to Kunomax-internal storage, not a public paste. It includes system info (OS, Python and Kunomax versions, provider, which API keys are configured, never the keys themselves) and the full agent, Kunomax service and desktop logs (up to 512 KB each, plus update logs when present), which likely contain conversation content, tool outputs and file paths. Secrets are redacted before upload. Only Kunomax staff and allowlisted Discord moderators can view it, and it auto-deletes after 14 days.',
+      debugShareSend: 'Send to Kunomax',
+      debugShareRunning: 'Sending to Kunomax...',
+      debugShareSent: 'Sent privately to the Kunomax team',
       debugShareSentDesc:
-        'Only Nous staff can open this link. Share it, or the reference ID, in your support thread. The bundle auto-deletes after 14 days.',
+        'Only Kunomax staff can open this link. Share it, or the reference ID, in your support thread. The bundle auto-deletes after 14 days.',
       debugShareViewLink: 'Staff link',
       debugShareReference: 'Reference ID',
       debugShareFailed: 'Debug share failed',
@@ -2837,8 +2837,8 @@ export const en: Translations = {
       qrAlt: (platform: string) => `QR code for the shared ${platform} bot`,
       managed: 'Managed by Team Gateway',
       managedNote: (platform: string) => `Team Gateway carries messaging on this deployment, so the gateway turns the direct ${platform} connection off at every start. To run it alongside the relay, set GATEWAY_RELAY_ALLOW_DIRECT_PLATFORMS=true in the gateway's environment (a direct connection keeps the instance from scaling to zero and can deliver messages twice).`,
-      managedIntro: "This agent's accounts are linked from Nous Portal.",
-      openPortal: 'Link accounts in Nous Portal',
+      managedIntro: "This agent's accounts are linked from Kunomax Portal.",
+      openPortal: 'Link accounts in Kunomax Portal',
       noNewAccount: (platform: string) =>
         `The code is no longer active and no new account appeared. If your ${platform} account isn't listed, get a new code and try again.`
     },
@@ -3629,34 +3629,34 @@ export const en: Translations = {
     voiceEngine: 'Voice chat engine',
     voiceEngineChained: 'Speech-to-text + Kunomax voice',
     voiceEngineLive: 'GPT-Live (full-duplex, delegates to Kunomax)',
-    voiceEngineLiveNeedsKey: 'GPT-Live: sign in to Nous or ChatGPT, or add an OpenAI API key',
+    voiceEngineLiveNeedsKey: 'GPT-Live: sign in to Kunomax or ChatGPT, or add an OpenAI API key',
     voiceEngineGeminiLive: 'Gemini Live (full-duplex, delegates to Kunomax)',
     voiceEngineGeminiLiveNeedsKey: 'Gemini Live: add a Gemini API key',
-    voiceEngineNotInNous: 'GPT-Live runs on your Nous account (paid access), your ChatGPT sign-in or an OpenAI key; the other live voices run on your own xAI, Google or ElevenLabs account. Speech-to-text + Kunomax voice works with Nous.',
-    voiceAccessDescription: 'Live voices run on your subscription sign-in, your own API key or (GPT-Live) your Nous account. Under Auto your own sign-in goes first, then your API key, then Nous credits, each used when the one before can\'t take the call.',
+    voiceEngineNotInNous: 'GPT-Live runs on your Kunomax account (paid access), your ChatGPT sign-in or an OpenAI key; the other live voices run on your own xAI, Google or ElevenLabs account. Speech-to-text + Kunomax voice works with Kunomax.',
+    voiceAccessDescription: 'Live voices run on your subscription sign-in, your own API key or (GPT-Live) your Kunomax account. Under Auto your own sign-in goes first, then your API key, then Kunomax credits, each used when the one before can\'t take the call.',
     voiceAccessUse: engine => `${engine} runs on`,
     voiceAccessAuto: 'Subscription first, then API key',
-    voiceAccessAutoNous: 'Subscription first, then API key, then Nous',
+    voiceAccessAutoNous: 'Subscription first, then API key, then Kunomax',
     voiceAccessSubscriptionOnly: 'Subscription only',
     voiceAccessApiKeyOnly: vendor => `${vendor} API key only`,
-    voiceAccessNousOnly: 'Nous credits only',
+    voiceAccessNousOnly: 'Kunomax credits only',
     voiceAccessSignedIn: account => `${account} sign-in: connected`,
     voiceAccessNotSignedIn: account => `${account} sign-in: not connected`,
     voiceAccessNoSubscription: (engine, vendor) =>
       `${engine} has no sign-in option: it runs on your ${vendor} API key.`,
     voiceAccessKeyAdded: vendor => `${vendor} API key: added`,
     voiceAccessKeyMissing: vendor => `${vendor} API key: not added`,
-    voiceAccessNous: held => (held ? 'Nous credits: available (paid Nous account)' : 'Nous credits: not available (needs a paid Nous account)'),
-    voiceAccessNousRefresh: 'Nous credits: your Nous login refreshes when a call starts',
+    voiceAccessNous: held => (held ? 'Kunomax credits: available (paid Kunomax account)' : 'Kunomax credits: not available (needs a paid Kunomax account)'),
+    voiceAccessNousRefresh: 'Kunomax credits: your Kunomax login refreshes when a call starts',
     voiceAccessAddKey: 'Add API key',
     voiceAccessNextSubscription: account => `Next call: your ${account} plan`,
     voiceAccessNextChain: steps => `Next call: ${steps}, each used when the one before can't take the call`,
     voiceAccessThen: (before, after) => `${before}, then ${after}`,
     voiceAccessStepPlan: account => `your ${account} plan`,
     voiceAccessStepApiKey: vendor => `your ${vendor} API key`,
-    voiceAccessStepNous: 'your Nous credits',
+    voiceAccessStepNous: 'your Kunomax credits',
     voiceAccessNextApiKey: vendor => `Next call: your ${vendor} API key (billed per minute)`,
-    voiceAccessNextNous: 'Next call: your Nous credits (billed per second)',
+    voiceAccessNextNous: 'Next call: your Kunomax credits (billed per second)',
     voiceAccessNextNone: 'Next call: not available yet.',
     voiceAccessNextPinned: 'Next call: not available with this choice. Sign in, or pick another option above.',
     voiceEngineChangeFailed: 'Could not change the voice chat engine',
@@ -4325,21 +4325,21 @@ export const en: Translations = {
   onboarding: enOnboarding,
 
   freeTier: {
-    providerRowTitle: 'Nous · free tier',
-    providerRowPitch: 'Sign in with a Nous account to unlock more models and tools.',
+    providerRowTitle: 'Kunomax · free tier',
+    providerRowPitch: 'Sign in with a Kunomax account to unlock more models and tools.',
     readyTitle: 'Kunomax is ready.',
     readyCaption: 'Free · connectors included',
     begin: 'Begin',
-    signInInstead: 'Sign in with a Nous account instead',
+    signInInstead: 'Sign in with a Kunomax account instead',
     otherProviders: 'Other providers',
-    stripTitle: 'Free Nous inference and connectors are now available.',
-    stripBody: 'Open the model picker to try them, or sign in with a Nous account.',
+    stripTitle: 'Free Kunomax inference and connectors are now available.',
+    stripBody: 'Open the model picker to try them, or sign in with a Kunomax account.',
     openModelPicker: 'Open model picker',
     dismiss: 'Dismiss',
-    providerName: 'Nous',
+    providerName: 'Kunomax',
     statusLabel: model => `Nous · ${model}`,
     signIn: 'Sign in',
-    signInHeading: 'Sign in with a Nous account to unlock more models and tools.',
+    signInHeading: 'Sign in with a Kunomax account to unlock more models and tools.',
     settingUp: 'Setting up free inference…',
     finishInBrowser: 'Finish in your browser',
     doNotShare: 'Do not share it.',
@@ -4359,37 +4359,37 @@ export const en: Translations = {
     tryAgain: 'Try again',
     didNotComplete: "Sign-in didn't finish",
     timedOutHeading: 'That sign-in link has expired',
-    timedOutBody: "Start again whenever you're ready. You're still on the free Nous service.",
+    timedOutBody: "Start again whenever you're ready. You're still on the free Kunomax service.",
     errorBody: "Sign-in didn't finish. Try again whenever you're ready.",
     busyHeading: 'Almost there',
     busyBody: wait =>
       `Kunomax couldn't finish signing you in because the Nous service is busy. Try again in ${wait}. Your session is still here in the meantime.`,
     unreachableBody:
-      "Kunomax couldn't reach the Nous service to finish signing you in. Check your internet connection and try again. Your session is still here.",
+      "Kunomax couldn't reach the Kunomax service to finish signing you in. Check your internet connection and try again. Your session is still here.",
     alreadySignedInHeading: 'Already signed in.',
-    alreadySignedInBody: 'This Kunomax is already signed in to a Nous account.',
+    alreadySignedInBody: 'This Kunomax is already signed in to a Kunomax account.',
     offer: {
       heading: 'Keep going with Kunomax',
-      body: "You're on the free allowance. If you keep using Kunomax, you'll start running into limits. Sign in with a free Nous account for a bigger allowance.",
+      body: "You're on the free allowance. If you keep using Kunomax, you'll start running into limits. Sign in with a free Kunomax account for a bigger allowance.",
       signIn: 'Sign in',
       notNow: 'Not now'
     },
     setupFailed: {
       gateClosed:
-        "This version of Kunomax can't start without a Nous account. Sign in or create one, it's free and only takes a minute.",
+        "This version of Kunomax can't start without a Kunomax account. Sign in or create one, it's free and only takes a minute.",
       paused:
         'Using Kunomax without signing in is paused for a moment. Kunomax will keep checking. Signing in is free and gets you going right now.',
       rateLimited: wait =>
         `Lots of people are getting started right now, so Kunomax will try again in ${wait}. Signing in is free and skips the wait.`,
       unreachable:
-        "Kunomax couldn't reach the Nous service. Check your internet connection, then tap Try again. Or connect another provider for now.",
-      serverError: 'The Nous service had a hiccup. Tap Try again in a moment, or connect another provider for now.',
+        "Kunomax couldn't reach the Kunomax service. Check your internet connection, then tap Try again. Or connect another provider for now.",
+      serverError: 'The Kunomax service had a hiccup. Tap Try again in a moment, or connect another provider for now.',
       powRequired:
-        "The Nous server asked for a proof of work, but that isn't implemented in your Agent yet. Sign in or create a free Nous account to continue.",
-      locked: "This session can't continue without signing in. Sign in or create a free Nous account to keep going.",
+        "The Kunomax server asked for a proof of work, but that isn't implemented in your Agent yet. Sign in or create a free Kunomax account to continue.",
+      locked: "This session can't continue without signing in. Sign in or create a free Kunomax account to keep going.",
       generic:
         "Kunomax couldn't set up free access without signing in. Signing in is free, or connect another provider.",
-      signInBelow: 'Signing in is free. Pick Nous below.',
+      signInBelow: 'Signing in is free. Pick Kunomax below.',
       tryAgain: 'Try again',
       retrying: 'Trying again…'
     }
@@ -4408,7 +4408,7 @@ export const en: Translations = {
     localDownloadsHeading: 'Local',
     noAuthenticatedProviders: 'No authenticated providers.',
     pro: 'Pro',
-    proNeedsSubscription: 'Pro models need a paid Nous subscription.',
+    proNeedsSubscription: 'Pro models need a paid Kunomax subscription.',
     free: 'Free',
     freeTier: 'Free tier',
     priceTitle: 'Input / Output price per million tokens',
@@ -5010,7 +5010,7 @@ export const en: Translations = {
       errorOpenKunomaxFolderFailed: 'Could not open the Kunomax folder',
       errorUpdateApiKey: 'Update API key',
       errorSignInAgain: provider => `Sign in to ${provider} again`,
-      errorSignInFreeTier: 'Sign in or sign up for Nous Portal',
+      errorSignInFreeTier: 'Sign in or sign up for Kunomax Portal',
       errorConnectProvider: 'Use a different provider',
       errorOauthExpired: provider => `Your ${provider} sign-in expired or was revoked. Sign in again to keep chatting.`,
       errorOpenLogs: 'Open logs',

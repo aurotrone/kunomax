@@ -5,8 +5,8 @@ import { setApiRequestConnection, setApiRequestProfile } from '@/api/client'
 
 import { VoiceLiveSession } from './voice-live'
 
-// A GPT-Live call on Nous credits is billed by the Nous tool gateway until the session is closed
-// there. Hanging up (or the call dropping) must ask the backend, which holds the Nous token, to
+// A GPT-Live call on Kunomax credits is billed by the Kunomax tool gateway until the session is closed
+// there. Hanging up (or the call dropping) must ask the backend, which holds the Kunomax token, to
 // release it, exactly once; a call on the user's own credentials has nothing to release.
 
 const RELEASE = '/api/audio/voice-live/release'

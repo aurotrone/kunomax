@@ -136,7 +136,7 @@ describe('MaintenancePanel debug share', () => {
   })
 
   // `kunomax debug share --nous`, never the public paste: the consent the request carries is the
-  // Nous one, so an older backend (whose route only knows `consent`) refuses instead of pasting.
+  // Kunomax one, so an older backend (whose route only knows `consent`) refuses instead of pasting.
   it('asks for Nous-private consent and sends only that consent', async () => {
     const actual = await vi.importActual<typeof KunomaxApi>('@/kunomax')
     const api = vi.fn(async (_request: { body?: unknown; path: string }) => NOUS_SHARE)

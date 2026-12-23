@@ -809,7 +809,7 @@ describe('ModelPickerDialog search ranking', () => {
 })
 
 describe('Enter with no query', () => {
-  // The provider order changed (Nous first, then alphabetical); Enter must still keep the
+  // The provider order changed (Kunomax first, then alphabetical); Enter must still keep the
   // current model instead of committing whichever row the new order put on top.
   it.each([
     ['without Nous', []],
