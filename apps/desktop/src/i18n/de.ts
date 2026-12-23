@@ -2042,7 +2042,7 @@ export const deOverrides = {
       sshErrHostKey:
         'Der Host-Key hat sich seit Ihrer letzten Verbindung GEÄNDERT. Prüfen Sie, ob das erwartet ist, führen Sie dann ssh-keygen -R <host> aus und verbinden Sie sich erneut.',
       sshErrNotInstalled:
-        'Kunomax ist auf dem Remote-Host nicht installiert. Installieren Sie es dort (curl -fsSL https://kunomaxagent.com/install.sh | sh) oder legen Sie den Kunomax-Pfad fest.',
+        'Kunomax ist auf dem Remote-Host nicht installiert. Installieren Sie es dort (curl -fsSL https://kunomax.cc.cd/install.sh | sh) oder legen Sie den Kunomax-Pfad fest.',
       sshErrPlatform:
         'Nicht unterstützte Remote-Plattform. Der Desktop-SSH-Modus von Kunomax unterstützt Linux-, macOS- und Windows-Remote-Hosts.',
       sshRetryPaused: (seconds: number) => `Erneuter Versuch für ${seconds} Sek. pausiert.`,

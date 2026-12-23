@@ -86,7 +86,7 @@ kunomax webhook subscribe todoist-kunomax \
   --deliver telegram --deliver-chat-id "12345"
 ```
 
-Full filter syntax: https://kunomaxagent.com/docs/user-guide/messaging/webhooks#payload-filters
+Full filter syntax: https://kunomax.cc.cd/docs/user-guide/messaging/webhooks#payload-filters
 
 ### List subscriptions
 ```bash

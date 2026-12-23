@@ -8,7 +8,7 @@ import { FUMADOCS_INDEX } from '../src/lib/search.ts';
 import { splitLocalePath } from '../src/lib/urls.ts';
 import { UA, checkAlgolia, checkHitPagesOpen, readDeployedConfig } from './live-search-probe.mjs';
 
-const DOCS_URL = (process.env.DOCS_URL || 'https://kunomaxagent.com/docs').replace(/\/$/, '');
+const DOCS_URL = (process.env.DOCS_URL || 'https://kunomax.cc.cd/docs').replace(/\/$/, '');
 // The whole probe gets one deadline, so a slow-drip server fails the check
 // with time left to retry and alert instead of running into the job's timeout.
 const PROBE_DEADLINE_MS = 240_000;

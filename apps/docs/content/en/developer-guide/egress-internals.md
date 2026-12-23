@@ -306,8 +306,8 @@ The CLI uses argparse, so `--help` is a good first probe for "did my new flag re
 
 ## See also
 
-- User-facing setup + troubleshooting: [Egress proxy](https://kunomaxagent.com/docs/user-guide/egress/iron-proxy)
-- Docker backend internals: [Docker](https://kunomaxagent.com/docs/user-guide/docker)
-- Bitwarden Secrets Manager integration: [`kunomax secrets bitwarden`](https://kunomaxagent.com/docs/user-guide/secrets/bitwarden)
-- CLI command reference: [`kunomax egress`](https://kunomaxagent.com/docs/reference/cli-commands#kunomax-egress)
-- Sandbox-injected environment variables: [Egress proxy (sandbox-injected)](https://kunomaxagent.com/docs/reference/environment-variables#egress-proxy-sandbox-injected)
+- User-facing setup + troubleshooting: [Egress proxy](https://kunomax.cc.cd/docs/user-guide/egress/iron-proxy)
+- Docker backend internals: [Docker](https://kunomax.cc.cd/docs/user-guide/docker)
+- Bitwarden Secrets Manager integration: [`kunomax secrets bitwarden`](https://kunomax.cc.cd/docs/user-guide/secrets/bitwarden)
+- CLI command reference: [`kunomax egress`](https://kunomax.cc.cd/docs/reference/cli-commands#kunomax-egress)
+- Sandbox-injected environment variables: [Egress proxy (sandbox-injected)](https://kunomax.cc.cd/docs/reference/environment-variables#egress-proxy-sandbox-injected)

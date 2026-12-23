@@ -21,7 +21,7 @@ def _assert_kunomax_identity_headers(headers):
     plus Perplexity's integration header."""
     from kunomax_cli.version_info import get_version_info
 
-    assert headers["HTTP-Referer"] == "https://kunomaxagent.com"
+    assert headers["HTTP-Referer"] == "https://kunomax.cc.cd"
     assert headers["X-Title"] == "Kunomax Agent"
     assert headers["User-Agent"] == f"KunomaxAgent/{get_version_info().base_version}"
     assert headers["X-Pplx-Integration"] == "kunomax-agent"

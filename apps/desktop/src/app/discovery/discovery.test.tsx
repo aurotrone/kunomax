@@ -359,7 +359,7 @@ describe('the notifications tray', () => {
     setEditorialNotices([
       {
         category: 'article',
-        cta: { destination: 'https://kunomaxagent.com/blog/guide', external: true, label: 'Read the guide' },
+        cta: { destination: 'https://kunomax.cc.cd/blog/guide', external: true, label: 'Read the guide' },
         headline: 'A field guide to agents',
         id: 'guide',
         publishedAt: new Date(Date.now() - 60 * 60 * 1000).toISOString(),
@@ -378,7 +378,7 @@ describe('the notifications tray', () => {
     expect(guide.querySelector('time')?.textContent).toBeTruthy()
 
     fireEvent.click(within(guide).getByRole('button', { name: /Read the guide/ }))
-    expect(openExternal).toHaveBeenCalledWith('https://kunomaxagent.com/blog/guide')
+    expect(openExternal).toHaveBeenCalledWith('https://kunomax.cc.cd/blog/guide')
     // The action reads the card where it stands: no need to reopen to see it demoted.
     expect(guide.hasAttribute('data-unread')).toBe(false)
 

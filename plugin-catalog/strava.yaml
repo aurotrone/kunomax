@@ -1,6 +1,6 @@
 # Catalog entry for the Kunomax plugin catalog.
 # Schema: plugin-catalog/README.md in aurotrone/kunomax
-# (mirrored at https://kunomaxagent.com/docs/developer-guide/plugins/catalog-submission)
+# (mirrored at https://kunomax.cc.cd/docs/developer-guide/plugins/catalog-submission)
 #
 # 2026-12-15: re-pinned after teknium1's review of PR #168729 — the plugin is
 # now a native Kunomax plugin (flat root) using Kunomax-managed OAuth

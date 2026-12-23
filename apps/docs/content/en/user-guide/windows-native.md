@@ -28,7 +28,7 @@ No admin rights required. The installer goes to `%LOCALAPPDATA%\kunomax\` and ad
 **Installer options** use a scriptblock:
 
 ```powershell
-& ([scriptblock]::Create((irm https://kunomaxagent.com/install.ps1))) -NonInteractive -Channel main
+& ([scriptblock]::Create((irm https://kunomax.cc.cd/install.ps1))) -NonInteractive -Channel main
 ```
 
 | Parameter | Purpose |

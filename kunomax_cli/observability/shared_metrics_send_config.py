@@ -12,7 +12,7 @@ logger = logging.getLogger(__name__)
 #: environment variable: AGENTS.md reserves KUNOMAX_* for secrets, and an inherited variable
 #: could silently redirect consented metrics to any host with nothing visible in config.
 #: Tests and the staging E2E write this key into a throwaway profile instead.
-DEFAULT_ENDPOINT = "https://telemetry.kunomaxagent.com/v1/telemetry"
+DEFAULT_ENDPOINT = "https://telemetry.kunomax.cc.cd/v1/telemetry"
 
 _LOCAL_HOSTS = frozenset({"localhost", "127.0.0.1", "::1", "[::1]"})
 

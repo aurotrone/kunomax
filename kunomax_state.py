@@ -27,7 +27,7 @@ if _typing.TYPE_CHECKING:
 
 _REMOVAL_RELEASE = "v0.27.0"
 _MIGRATION_GUIDE = (
-    "https://kunomaxagent.com/docs/developer-guide/plugins#kunomax_state-deprecated-use-the-storage-interface"
+    "https://kunomax.cc.cd/docs/developer-guide/plugins#kunomax_state-deprecated-use-the-storage-interface"
 )
 
 _logger = _logging.getLogger("kunomax_state")
@@ -630,7 +630,7 @@ def _engine_session_db(engine: "Any", db_path: "Path", read_only: "bool") -> "_S
             f"context engine {type(engine).__module__}.{type(engine).__qualname__} gets session_db, a "
             f"kunomax_state.SessionDB, which is deprecated and is removed in {_REMOVAL_RELEASE}; accept the "
             "persistence= keyword in its bind_session_state and on_session_start to read through the agent's store "
-            "handle instead (https://kunomaxagent.com/docs/developer-guide/context-engine-plugin"
+            "handle instead (https://kunomax.cc.cd/docs/developer-guide/context-engine-plugin"
             "#session-storage).", DeprecationWarning, stacklevel=3)
     return db
 

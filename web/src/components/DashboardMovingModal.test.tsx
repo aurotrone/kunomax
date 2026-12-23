@@ -11,7 +11,7 @@ import { I18nProvider } from "@/i18n";
 import { DashboardMovingModal } from "./DashboardMovingModal";
 import type { StatusResponse } from "@/lib/api";
 
-const WEBAPP = "https://otter--app.agents.kunomaxagent.com";
+const WEBAPP = "https://otter--app.agents.kunomax.cc.cd";
 
 let container: HTMLDivElement;
 let root: Root;

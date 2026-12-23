@@ -1,7 +1,7 @@
 # Kunomax CLI Reference
 
 Live sources when anything looks stale: `kunomax --help`, `kunomax <command> --help`,
-https://kunomaxagent.com/docs/reference/cli-commands
+https://kunomax.cc.cd/docs/reference/cli-commands
 
 ### Global Flags
 
@@ -79,7 +79,7 @@ kunomax gateway run|install|start|stop|restart|status|setup
 ```
 
 20+ platforms: Telegram, Discord, Slack, WhatsApp (Baileys + Business Cloud API), iMessage (Photon — `kunomax photon setup`), Signal, Email, SMS, Matrix, Mattermost, Teams, LINE, SimpleX, ntfy, Google Chat, Home Assistant, DingTalk, Feishu, WeCom, Weixin, API Server, Webhooks. Open WebUI connects via the API Server adapter. Most adapters ship under `plugins/platforms/`.
-Docs: https://kunomaxagent.com/docs/user-guide/messaging/
+Docs: https://kunomax.cc.cd/docs/user-guide/messaging/
 
 ### Sessions
 
@@ -142,10 +142,10 @@ Plugin- and provider-supplied subcommands (e.g. `kunomax photon setup`) only app
 
 | Looking for... | Location |
 |---|---|
-| Config options | `kunomax config edit` · [Configuration docs](https://kunomaxagent.com/docs/user-guide/configuration) |
-| Tools / toolsets | `kunomax tools list` · [Tools reference](https://kunomaxagent.com/docs/reference/tools-reference) |
-| Skills catalog | `kunomax skills browse` · [Skills catalog](https://kunomaxagent.com/docs/reference/skills-catalog) |
-| Provider setup | `kunomax model` · [Providers guide](https://kunomaxagent.com/docs/integrations/providers) |
-| Env variables | `kunomax config env-path` · [Env vars reference](https://kunomaxagent.com/docs/reference/environment-variables) |
+| Config options | `kunomax config edit` · [Configuration docs](https://kunomax.cc.cd/docs/user-guide/configuration) |
+| Tools / toolsets | `kunomax tools list` · [Tools reference](https://kunomax.cc.cd/docs/reference/tools-reference) |
+| Skills catalog | `kunomax skills browse` · [Skills catalog](https://kunomax.cc.cd/docs/reference/skills-catalog) |
+| Provider setup | `kunomax model` · [Providers guide](https://kunomax.cc.cd/docs/integrations/providers) |
+| Env variables | `kunomax config env-path` · [Env vars reference](https://kunomax.cc.cd/docs/reference/environment-variables) |
 | Gateway logs | `~/.kunomax/logs/gateway.log` (or `kunomax logs`) |
 | Sessions | `kunomax sessions browse` (reads state.db) |

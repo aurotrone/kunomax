@@ -39,7 +39,7 @@ export const UPDATE_HOSTS = [
   'codeload.github.com',
   'objects.githubusercontent.com',
   'release-assets.githubusercontent.com',
-  'assets.kunomaxagent.com',
+  'assets.kunomax.cc.cd',
   'registry.npmjs.org',
   'pypi.org',
   'files.pythonhosted.org',

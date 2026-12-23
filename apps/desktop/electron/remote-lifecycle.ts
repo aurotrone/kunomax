@@ -269,7 +269,7 @@ async function locateKunomax(ssh, remoteKunomaxPath) {
 
   const err: any = new Error(
     'Kunomax is not installed on the remote host (could not find a `kunomax` executable). ' +
-      'Install it on the remote with:  curl -fsSL https://kunomaxagent.com/install.sh | sh  ' +
+      'Install it on the remote with:  curl -fsSL https://kunomax.cc.cd/install.sh | sh  ' +
       '— or set the Kunomax path explicitly in the SSH connection settings.'
   )
 

@@ -1,6 +1,6 @@
 # Contributor Quick Reference
 
-For occasional contributors and PR authors. Full developer docs: https://kunomaxagent.com/docs/developer-guide/
+For occasional contributors and PR authors. Full developer docs: https://kunomax.cc.cd/docs/developer-guide/
 
 ### Project Layout
 

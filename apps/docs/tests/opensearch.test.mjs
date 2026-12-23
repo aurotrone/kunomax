@@ -10,27 +10,27 @@ test('the English descriptor points at the English search page and itself', () =
   assert.ok(xml.includes('<ShortName>Kunomax Agent</ShortName>'));
   assert.ok(xml.includes('<InputEncoding>UTF-8</InputEncoding>'));
   assert.ok(xml.includes(
-    '<Url type="text/html" method="get" template="https://kunomaxagent.com/docs/search?q={searchTerms}"/>',
+    '<Url type="text/html" method="get" template="https://kunomax.cc.cd/docs/search?q={searchTerms}"/>',
   ));
   assert.ok(xml.includes(
-    '<Url type="application/opensearchdescription+xml" rel="self" template="https://kunomaxagent.com/docs/opensearch.xml" />',
+    '<Url type="application/opensearchdescription+xml" rel="self" template="https://kunomax.cc.cd/docs/opensearch.xml" />',
   ));
   assert.ok(xml.includes(
-    '<Image width="16" height="16" type="image/x-icon">https://kunomaxagent.com/docs/img/favicon.ico</Image>',
+    '<Image width="16" height="16" type="image/x-icon">https://kunomax.cc.cd/docs/img/favicon.ico</Image>',
   ));
-  assert.ok(xml.includes('<moz:SearchForm>https://kunomaxagent.com/docs</moz:SearchForm>'));
+  assert.ok(xml.includes('<moz:SearchForm>https://kunomax.cc.cd/docs</moz:SearchForm>'));
 });
 
 test('the Chinese descriptor localizes search while sharing the canonical icon', () => {
   const xml = openSearchXml('zh-Hans');
   assert.ok(xml.includes(
-    '<Url type="text/html" method="get" template="https://kunomaxagent.com/docs/zh-Hans/search?q={searchTerms}"/>',
+    '<Url type="text/html" method="get" template="https://kunomax.cc.cd/docs/zh-Hans/search?q={searchTerms}"/>',
   ));
   assert.ok(xml.includes(
-    '<Url type="application/opensearchdescription+xml" rel="self" template="https://kunomaxagent.com/docs/zh-Hans/opensearch.xml" />',
+    '<Url type="application/opensearchdescription+xml" rel="self" template="https://kunomax.cc.cd/docs/zh-Hans/opensearch.xml" />',
   ));
   assert.ok(xml.includes(
-    '<Image width="16" height="16" type="image/x-icon">https://kunomaxagent.com/docs/img/favicon.ico</Image>',
+    '<Image width="16" height="16" type="image/x-icon">https://kunomax.cc.cd/docs/img/favicon.ico</Image>',
   ));
-  assert.ok(xml.includes('<moz:SearchForm>https://kunomaxagent.com/docs/zh-Hans</moz:SearchForm>'));
+  assert.ok(xml.includes('<moz:SearchForm>https://kunomax.cc.cd/docs/zh-Hans</moz:SearchForm>'));
 });

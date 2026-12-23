@@ -30,10 +30,10 @@ afterEach(() => {
 
 describe('notification tray QR code', () => {
   it('accepts only https URLs without credentials', () => {
-    expect(safeQrUrl('https://kunomaxagent.com/mobile/download')).toBe('https://kunomaxagent.com/mobile/download')
-    expect(safeQrUrl('http://kunomaxagent.com/mobile/download')).toBeNull()
+    expect(safeQrUrl('https://kunomax.cc.cd/mobile/download')).toBe('https://kunomax.cc.cd/mobile/download')
+    expect(safeQrUrl('http://kunomax.cc.cd/mobile/download')).toBeNull()
     expect(safeQrUrl('javascript:alert(1)')).toBeNull()
-    expect(safeQrUrl('https://user:pass@kunomaxagent.com/mobile/download')).toBeNull()
+    expect(safeQrUrl('https://user:pass@kunomax.cc.cd/mobile/download')).toBeNull()
   })
 
   it('attaches the mobile download QR code to the Kunomax Mobile tray card without duplicating it', async () => {

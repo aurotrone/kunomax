@@ -10,7 +10,7 @@ from __future__ import annotations
 
 from kunomax_cli.dashboard_auth.registry import list_session_entries
 
-DOCS_URL = "https://kunomaxagent.com/docs/user-guide/features/web-dashboard#one-owner-per-kunomax"
+DOCS_URL = "https://kunomax.cc.cd/docs/user-guide/features/web-dashboard#one-owner-per-kunomax"
 
 
 def multi_account_providers() -> list[str]:

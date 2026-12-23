@@ -66,7 +66,7 @@ class TestDiscordToolPreviewFormatting:
         from agent.display import prepare_tool_preview
 
         adapter = _make_discord_adapter()
-        url = "https://kunomaxagent.com/docs/gateway/discord/tool-progress"
+        url = "https://kunomax.cc.cd/docs/gateway/discord/tool-progress"
         visible = url[:37] + "..."
 
         prepared = prepare_tool_preview("web_extract", {"urls": [url]}, fallback=url, max_len=40)

@@ -34,9 +34,9 @@ import {
 
 import { ListRow, Pill } from './primitives'
 
-export const CANARY_DOWNLOADS_URL = 'https://assets.kunomaxagent.com/releases/canary/index.html'
-export const CANARY_DOCS_URL = 'https://kunomaxagent.com/docs/getting-started/updating#canary-nightly-builds'
-export const STABLE_DOWNLOADS_URL = 'https://kunomaxagent.com/'
+export const CANARY_DOWNLOADS_URL = 'https://assets.kunomax.cc.cd/releases/canary/index.html'
+export const CANARY_DOCS_URL = 'https://kunomax.cc.cd/docs/getting-started/updating#canary-nightly-builds'
+export const STABLE_DOWNLOADS_URL = 'https://kunomax.cc.cd/'
 
 interface SourceUpdateChannelRowProps {
   saved: SourceUpdateChannel

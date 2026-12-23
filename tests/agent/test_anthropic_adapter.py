@@ -87,7 +87,7 @@ class TestBuildAnthropicClient:
             )
             kwargs = mock_sdk.Anthropic.call_args[1]
             headers = kwargs["default_headers"]
-            assert headers["HTTP-Referer"] == "https://kunomaxagent.com"
+            assert headers["HTTP-Referer"] == "https://kunomax.cc.cd"
             assert headers["X-Title"] == "Kunomax Agent"
             from kunomax_cli.version_info import get_version_info
             assert headers["User-Agent"] == f"KunomaxAgent/{get_version_info().base_version}"
@@ -1849,7 +1849,7 @@ def test_oauth_system_prompt_sanitizer_preserves_docs_url():
                 "role": "system",
                 "content": (
                     "Kunomax Agent by Kunomax uses kunomax-agent skills. "
-                    "Docs: https://kunomaxagent.com/docs ; "
+                    "Docs: https://kunomax.cc.cd/docs ; "
                     "interpreter ~/.kunomax/kunomax-agent/venv/bin/python ; "
                     "source github.com/aurotrone/kunomax ; mail kunomax-agent@example.com ; "
                     "skill_view(name='kunomax-agent') ; kunomax-agent's docs ; built by kunomax-agent."
@@ -1865,7 +1865,7 @@ def test_oauth_system_prompt_sanitizer_preserves_docs_url():
 
     system_text = "\n".join(block["text"] for block in kwargs["system"])
     assert "Claude Code by Anthropic uses claude-code skills." in system_text
-    assert "https://kunomaxagent.com/docs" in system_text
+    assert "https://kunomax.cc.cd/docs" in system_text
     # Paths and repo slugs are addresses too: a subagent told to run
     # ``~/.kunomax/claude-code/venv/bin/python`` fails on a file that does not exist.
     assert "~/.kunomax/kunomax-agent/venv/bin/python" in system_text

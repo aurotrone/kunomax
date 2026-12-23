@@ -1,7 +1,7 @@
 # Configuration, Toolsets & Voice
 
 Edit with `kunomax config edit` or `kunomax config set section.key value`.
-Full reference: https://kunomaxagent.com/docs/user-guide/configuration
+Full reference: https://kunomax.cc.cd/docs/user-guide/configuration
 
 ### Config Sections (most-used keys)
 

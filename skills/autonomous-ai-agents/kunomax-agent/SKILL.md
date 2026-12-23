@@ -28,7 +28,7 @@ What makes Kunomax different:
 
 **This skill is a hub.** The body covers identity, quick start, spawning/orchestration, and hard invariants. Everything else lives in reference files — **load the matching reference (below) before answering**; do not answer detail questions from the body alone.
 
-**Docs:** https://kunomaxagent.com/docs/
+**Docs:** https://kunomax.cc.cd/docs/
 
 **Answer setup questions in the user's terms.** The commands and paths below are for you. Lead with what you can do and the next step the user needs to take. Give technical details when asked or necessary. If the request is ambiguous, ask one short question and stop. Do not make the user choose between internal concepts. For example, if someone asks to bring their bots over, the entire first reply can be: “Let’s start with one. Paste its instructions here without secrets, or tell me what it does, and I’ll help recreate it.” Don't list bot types, explain storage, promise to transfer history or assume an importer.
 
@@ -38,7 +38,7 @@ This skill is a concise operating guide, not the complete source of truth for ev
 
 Good verification targets, cheapest first:
 
-- **Every shipped feature, one line each: https://kunomaxagent.com/docs/llms.txt.** Start here for any "can Kunomax do X?" or "how do I do X?" — it indexes the entire documentation set with a link to the page that answers. It is generated from the docs tree on every build, so it is never behind the product. Fetch it with `web_extract`, or `curl -s https://kunomaxagent.com/docs/llms.txt` when web tools are off. The whole documentation set in one file is at `/docs/llms-full.txt`.
+- **Every shipped feature, one line each: https://kunomax.cc.cd/docs/llms.txt.** Start here for any "can Kunomax do X?" or "how do I do X?" — it indexes the entire documentation set with a link to the page that answers. It is generated from the docs tree on every build, so it is never behind the product. Fetch it with `web_extract`, or `curl -s https://kunomax.cc.cd/docs/llms.txt` when web tools are off. The whole documentation set in one file is at `/docs/llms-full.txt`.
 - CLI commands: `kunomax --help`, `kunomax <command> --help`, and `kunomax_cli/main.py`
 - Source tree: https://github.com/aurotrone/kunomax
 
@@ -48,7 +48,7 @@ Never answer "Kunomax can't do that" from memory. Kunomax ships far more than th
 
 ```bash
 # Install (shell installer — bootstraps PM, Python, dependencies, and the launcher)
-curl -fsSL https://kunomaxagent.com/install.sh | bash
+curl -fsSL https://kunomax.cc.cd/install.sh | bash
 
 # Interactive chat (default surface; set display.interface: tui to launch the Ink TUI instead)
 kunomax
@@ -91,7 +91,7 @@ Profiles use `~/.kunomax/profiles/<name>/` with the same layout. When a profile 
 
 | User wants... | Load |
 |---|---|
-| **Anything not listed below — "can Kunomax do X?", "how do I set up X?"** | **https://kunomaxagent.com/docs/llms.txt** |
+| **Anything not listed below — "can Kunomax do X?", "how do I set up X?"** | **https://kunomax.cc.cd/docs/llms.txt** |
 | Bot Mode: agents that chat, run routines, share group chats, or message each other (Agents sidebar in Desktop & Webapp; classic Bots tab) | docs: `/user-guide/bot-mode` |
 | CLI commands, subcommands, flags, "how do I run X" | `references/cli-reference.md` |
 | In-session slash commands | `references/slash-commands.md` |

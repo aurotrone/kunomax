@@ -1,18 +1,18 @@
 <div dir="rtl">
 
 <p align="center">
-  <a href="https://kunomaxagent.com/"><img src="assets/banner.png" alt="Kunomax Agent" width="100%"></a>
+  <a href="https://kunomax.cc.cd/"><img src="assets/banner.png" alt="Kunomax Agent" width="100%"></a>
 </p>
 
 <h1 align="center">کنومیکس ایجنٹ ☤ (Kunomax Agent)</h1>
 
 <p align="center">
-  <strong>وقت کے ساتھ سیکھنے والا اے آئی ایجنٹ — <a href="https://kunomaxagent.com">Kunomax</a></strong>
+  <strong>وقت کے ساتھ سیکھنے والا اے آئی ایجنٹ — <a href="https://kunomax.cc.cd">Kunomax</a></strong>
 </p>
 
 <p align="center">
-  <a href="https://kunomaxagent.com/">kunomaxagent.com</a> ·
-  <a href="https://kunomaxagent.com/docs/">دستاویزات</a> ·
+  <a href="https://kunomax.cc.cd/">kunomax.cc.cd</a> ·
+  <a href="https://kunomax.cc.cd/docs/">دستاویزات</a> ·
   <a href="https://github.com/aurotrone/kunomax">GitHub</a> ·
   <a href="LICENSE">MIT</a>
 </p>
@@ -48,9 +48,9 @@
 <table dir="ltr">
 <tr>
   <td width="33%" align="center" valign="top">
-    <a href="https://kunomaxagent.com/desktop#downloads"><img src="assets/install-desktop.svg" width="32" height="32" alt=""><br><strong>Kunomax Desktop</strong></a>
+    <a href="https://kunomax.cc.cd/desktop#downloads"><img src="assets/install-desktop.svg" width="32" height="32" alt=""><br><strong>Kunomax Desktop</strong></a>
     <p dir="auto">macOS، Windows یا Linux پر ایپ چلائیں۔</p>
-    <a href="https://kunomaxagent.com/desktop#downloads"><strong>ڈیسک ٹاپ ایپ لیں →</strong></a>
+    <a href="https://kunomax.cc.cd/desktop#downloads"><strong>ڈیسک ٹاپ ایپ لیں →</strong></a>
   </td>
   <td width="33%" align="center" valign="top">
     <a href="#kunomax-cli"><img src="assets/install-cli.svg" width="32" height="32" alt=""><br><strong>Kunomax CLI</strong></a>
@@ -58,9 +58,9 @@
     <a href="#kunomax-cli"><strong>CLI انسٹال کریں →</strong></a>
   </td>
   <td width="33%" align="center" valign="top">
-    <a href="https://kunomaxagent.com/mobile#download"><img src="assets/install-mobile.svg" width="32" height="32" alt=""><br><strong>Kunomax Mobile</strong></a>
+    <a href="https://kunomax.cc.cd/mobile#download"><img src="assets/install-mobile.svg" width="32" height="32" alt=""><br><strong>Kunomax Mobile</strong></a>
     <p dir="auto">آئی فون یا اینڈرائیڈ پر گفتگو جاری رکھیں۔</p>
-    <a href="https://kunomaxagent.com/mobile#download"><strong>موبائل ایپ لیں →</strong></a>
+    <a href="https://kunomax.cc.cd/mobile#download"><strong>موبائل ایپ لیں →</strong></a>
   </td>
 </tr>
 </table>
@@ -72,7 +72,7 @@
 <div dir="ltr">
 
 ```bash
-curl -fsSL https://kunomaxagent.com/install.sh | bash
+curl -fsSL https://kunomax.cc.cd/install.sh | bash
 ```
 
 </div>
@@ -86,7 +86,7 @@ curl -fsSL https://kunomaxagent.com/install.sh | bash
 <div dir="ltr">
 
 ```powershell
-iex (irm https://kunomaxagent.com/install.ps1)
+iex (irm https://kunomax.cc.cd/install.ps1)
 ```
 
 </div>
@@ -96,9 +96,9 @@ iex (irm https://kunomaxagent.com/install.ps1)
 کا تصدیق شدہ آرکائیو کنومیکس کے ٹول اسٹور میں نصب کرتا ہے۔ سسٹم کا Git تبدیل نہیں
 ہوتا۔ MSIX/App Installer ایک الگ پیکیج ہے۔
 
-> **اینڈرائیڈ / ٹرمکس (Android / Termux):** aarch64 آلات کے لیے آزمائشی APT پیکیج دستیاب ہے۔ اس میں Python، Node.js اور TUI شامل ہیں۔ ڈیسک ٹاپ اور سرور کے انسٹالیشن اسکرپٹ کے بجائے [Termux گائیڈ](https://kunomaxagent.com/docs/getting-started/termux) استعمال کریں۔
+> **اینڈرائیڈ / ٹرمکس (Android / Termux):** aarch64 آلات کے لیے آزمائشی APT پیکیج دستیاب ہے۔ اس میں Python، Node.js اور TUI شامل ہیں۔ ڈیسک ٹاپ اور سرور کے انسٹالیشن اسکرپٹ کے بجائے [Termux گائیڈ](https://kunomax.cc.cd/docs/getting-started/termux) استعمال کریں۔
 >
-> **ونڈوز (Windows):** مقامی سورس انسٹال کے لیے اوپر دیا گیا PowerShell کمانڈ استعمال کریں۔ WSL2 میں لینکس کمانڈ استعمال ہوتا ہے۔ مقامی ڈیٹا `%LOCALAPPDATA%\kunomax` میں اور WSL2 کا ڈیٹا `~/.kunomax` میں ہوتا ہے۔ ڈیش بورڈ چیٹ مقامی Windows پر pywinpty/ConPTY استعمال کرتا ہے؛ پلیٹ فارم کی حدود [Windows گائیڈ](https://kunomaxagent.com/docs/user-guide/windows-native) میں درج ہیں۔
+> **ونڈوز (Windows):** مقامی سورس انسٹال کے لیے اوپر دیا گیا PowerShell کمانڈ استعمال کریں۔ WSL2 میں لینکس کمانڈ استعمال ہوتا ہے۔ مقامی ڈیٹا `%LOCALAPPDATA%\kunomax` میں اور WSL2 کا ڈیٹا `~/.kunomax` میں ہوتا ہے۔ ڈیش بورڈ چیٹ مقامی Windows پر pywinpty/ConPTY استعمال کرتا ہے؛ پلیٹ فارم کی حدود [Windows گائیڈ](https://kunomax.cc.cd/docs/user-guide/windows-native) میں درج ہیں۔
 
 انسٹالیشن کے بعد:
 
@@ -131,7 +131,7 @@ kunomax doctor       # کسی بھی مسئلے کی تشخیص کریں
 
 </div>
 
-📖 **[مکمل دستاویزات →](https://kunomaxagent.com/docs/)**
+📖 **[مکمل دستاویزات →](https://kunomax.cc.cd/docs/)**
 
 ---
 
@@ -152,7 +152,7 @@ kunomax setup --portal
 
 </div>
 
-یہ آپ کو OAuth کے ذریعے لاگ ان کرواتا ہے، Nous کو آپ کا پرووائیڈر مقرر کرتا ہے، اور ٹول گیٹ وے کو آن کر دیتا ہے۔ `kunomax portal info` کمانڈ استعمال کر کے آپ کسی بھی وقت چیک کر سکتے ہیں کہ کون کون سی سروسز منسلک ہیں۔ مکمل تفصیلات [Tool Gateway دستاویزات کے صفحے](https://kunomaxagent.com/docs/user-guide/features/tool-gateway) پر موجود ہیں۔
+یہ آپ کو OAuth کے ذریعے لاگ ان کرواتا ہے، Nous کو آپ کا پرووائیڈر مقرر کرتا ہے، اور ٹول گیٹ وے کو آن کر دیتا ہے۔ `kunomax portal info` کمانڈ استعمال کر کے آپ کسی بھی وقت چیک کر سکتے ہیں کہ کون کون سی سروسز منسلک ہیں۔ مکمل تفصیلات [Tool Gateway دستاویزات کے صفحے](https://kunomax.cc.cd/docs/user-guide/features/tool-gateway) پر موجود ہیں۔
 
 آپ اب بھی کسی بھی ٹول کے لیے اپنی مرضی کی API کیز استعمال کر سکتے ہیں — گیٹ وے ہر سروس کے لیے الگ الگ کام کرتا ہے، ایسا نہیں کہ یا تو سب کچھ استعمال کریں یا کچھ بھی نہیں۔
 
@@ -178,33 +178,33 @@ kunomax setup --portal
 
 </div>
 
-مکمل کمانڈ لسٹ کے لیے، [CLI گائیڈ](https://kunomaxagent.com/docs/user-guide/cli) اور [میسجنگ گیٹ وے گائیڈ](https://kunomaxagent.com/docs/user-guide/messaging) دیکھیں۔
+مکمل کمانڈ لسٹ کے لیے، [CLI گائیڈ](https://kunomax.cc.cd/docs/user-guide/cli) اور [میسجنگ گیٹ وے گائیڈ](https://kunomax.cc.cd/docs/user-guide/messaging) دیکھیں۔
 
 ---
 
 ## دستاویزات (Documentation)
 
-تمام دستاویزات **[kunomaxagent.com/docs](https://kunomaxagent.com/docs/)** پر موجود ہیں:
+تمام دستاویزات **[kunomax.cc.cd/docs](https://kunomax.cc.cd/docs/)** پر موجود ہیں:
 
 <div dir="ltr">
 
 | سیکشن (Section)                                                                                     | تفصیل (What's Covered)                                     |
 | --------------------------------------------------------------------------------------------------- | ---------------------------------------------------------- |
-| [فوری آغاز (Quickstart)](https://kunomaxagent.com/docs/getting-started/quickstart)     | انسٹالیشن → سیٹ اپ → 2 منٹ میں پہلی بات چیت شروع کریں       |
-| [CLI کا استعمال](https://kunomaxagent.com/docs/user-guide/cli)                         | کمانڈز، کی بائنڈنگز (keybindings)، پرسنلٹیز (personalities)، سیشنز |
-| [کنفیگریشن (Configuration)](https://kunomaxagent.com/docs/user-guide/configuration)    | کنفگ فائل، پرووائیڈرز، ماڈلز، اور تمام آپشنز               |
-| [میسجنگ گیٹ وے](https://kunomaxagent.com/docs/user-guide/messaging)                    | ٹیلی گرام، ڈسکارڈ، سلیک، واٹس ایپ، سگنل، ہوم اسسٹنٹ         |
-| [سیکیورٹی (Security)](https://kunomaxagent.com/docs/user-guide/security)              | کمانڈ کی منظوری، DM پیئرنگ (pairing)، کنٹینر آئسولیشن       |
-| [ٹولز اور ٹول سیٹس](https://kunomaxagent.com/docs/user-guide/features/tools)          | 40 سے زائد ٹولز، ٹول سیٹ سسٹم، ٹرمینل بیک اینڈز             |
-| [مہارتوں کا سسٹم (Skills System)](https://kunomaxagent.com/docs/user-guide/features/skills)| پروسیجرل (Procedural) میموری، سکلز ہب، نئی مہارتیں بنانا    |
-| [میموری (Memory)](https://kunomaxagent.com/docs/user-guide/features/memory)            | مستقل میموری، یوزر پروفائلز، بہترین طریقہ کار              |
-| [MCP انضمام (Integration)](https://kunomaxagent.com/docs/user-guide/features/mcp)      | صلاحیتوں کو بڑھانے کے لیے کسی بھی MCP سرور کو جوڑیں        |
-| [کرون (Cron) شیڈیولنگ](https://kunomaxagent.com/docs/user-guide/features/cron)         | پلیٹ فارم ڈیلیوری کے ساتھ شیڈول کیے گئے کام                 |
-| [کانٹیکسٹ (Context) فائلز](https://kunomaxagent.com/docs/user-guide/features/context-files)| پروجیکٹ کا سیاق و سباق (context) جو ہر بات چیت پر اثر انداز ہوتا ہے |
-| [آرکیٹیکچر (Architecture)](https://kunomaxagent.com/docs/developer-guide/architecture) | پروجیکٹ کا ڈھانچہ، ایجنٹ لوپ، اہم کلاسز                    |
-| [تعاون (Contributing)](https://kunomaxagent.com/docs/developer-guide/contributing)     | ڈیویلپمنٹ سیٹ اپ، PR کا طریقہ کار، کوڈنگ کا انداز          |
-| [CLI حوالہ جات (Reference)](https://kunomaxagent.com/docs/reference/cli-commands)      | تمام کمانڈز اور فلیگز (flags)                              |
-| [انوائرمنٹ ویری ایبلز](https://kunomaxagent.com/docs/reference/environment-variables)  | مکمل انوائرمنٹ ویری ایبل حوالہ جات                         |
+| [فوری آغاز (Quickstart)](https://kunomax.cc.cd/docs/getting-started/quickstart)     | انسٹالیشن → سیٹ اپ → 2 منٹ میں پہلی بات چیت شروع کریں       |
+| [CLI کا استعمال](https://kunomax.cc.cd/docs/user-guide/cli)                         | کمانڈز، کی بائنڈنگز (keybindings)، پرسنلٹیز (personalities)، سیشنز |
+| [کنفیگریشن (Configuration)](https://kunomax.cc.cd/docs/user-guide/configuration)    | کنفگ فائل، پرووائیڈرز، ماڈلز، اور تمام آپشنز               |
+| [میسجنگ گیٹ وے](https://kunomax.cc.cd/docs/user-guide/messaging)                    | ٹیلی گرام، ڈسکارڈ، سلیک، واٹس ایپ، سگنل، ہوم اسسٹنٹ         |
+| [سیکیورٹی (Security)](https://kunomax.cc.cd/docs/user-guide/security)              | کمانڈ کی منظوری، DM پیئرنگ (pairing)، کنٹینر آئسولیشن       |
+| [ٹولز اور ٹول سیٹس](https://kunomax.cc.cd/docs/user-guide/features/tools)          | 40 سے زائد ٹولز، ٹول سیٹ سسٹم، ٹرمینل بیک اینڈز             |
+| [مہارتوں کا سسٹم (Skills System)](https://kunomax.cc.cd/docs/user-guide/features/skills)| پروسیجرل (Procedural) میموری، سکلز ہب، نئی مہارتیں بنانا    |
+| [میموری (Memory)](https://kunomax.cc.cd/docs/user-guide/features/memory)            | مستقل میموری، یوزر پروفائلز، بہترین طریقہ کار              |
+| [MCP انضمام (Integration)](https://kunomax.cc.cd/docs/user-guide/features/mcp)      | صلاحیتوں کو بڑھانے کے لیے کسی بھی MCP سرور کو جوڑیں        |
+| [کرون (Cron) شیڈیولنگ](https://kunomax.cc.cd/docs/user-guide/features/cron)         | پلیٹ فارم ڈیلیوری کے ساتھ شیڈول کیے گئے کام                 |
+| [کانٹیکسٹ (Context) فائلز](https://kunomax.cc.cd/docs/user-guide/features/context-files)| پروجیکٹ کا سیاق و سباق (context) جو ہر بات چیت پر اثر انداز ہوتا ہے |
+| [آرکیٹیکچر (Architecture)](https://kunomax.cc.cd/docs/developer-guide/architecture) | پروجیکٹ کا ڈھانچہ، ایجنٹ لوپ، اہم کلاسز                    |
+| [تعاون (Contributing)](https://kunomax.cc.cd/docs/developer-guide/contributing)     | ڈیویلپمنٹ سیٹ اپ، PR کا طریقہ کار، کوڈنگ کا انداز          |
+| [CLI حوالہ جات (Reference)](https://kunomax.cc.cd/docs/reference/cli-commands)      | تمام کمانڈز اور فلیگز (flags)                              |
+| [انوائرمنٹ ویری ایبلز](https://kunomax.cc.cd/docs/reference/environment-variables)  | مکمل انوائرمنٹ ویری ایبل حوالہ جات                         |
 
 </div>
 
@@ -247,7 +247,7 @@ kunomax claw migrate --overwrite  # موجودہ متصادم فائلوں کو 
 
 ## تعاون کریں (Contributing)
 
-ہم آپ کے تعاون کا خیرمقدم کرتے ہیں! ڈیویلپمنٹ سیٹ اپ، کوڈ کے انداز اور PR کے طریقہ کار کے لیے براہ کرم ہماری [Contributing گائیڈ](https://kunomaxagent.com/docs/developer-guide/contributing) دیکھیں۔
+ہم آپ کے تعاون کا خیرمقدم کرتے ہیں! ڈیویلپمنٹ سیٹ اپ، کوڈ کے انداز اور PR کے طریقہ کار کے لیے براہ کرم ہماری [Contributing گائیڈ](https://kunomax.cc.cd/docs/developer-guide/contributing) دیکھیں۔
 
 PM اور Python 3.14 کے ٹیسٹ ماحول اور تصدیقی کمانڈز کے لیے
 [Development Setup](CONTRIBUTING.md#development-setup) دیکھیں۔
@@ -267,6 +267,6 @@ PM اور Python 3.14 کے ٹیسٹ ماحول اور تصدیقی کمانڈز 
 
 MIT — تفصیلات کے لیے [LICENSE](LICENSE) دیکھیں۔
 
-[نوس ریسرچ (Kunomax)](https://kunomaxagent.com) کی جانب سے تیار کردہ۔
+[نوس ریسرچ (Kunomax)](https://kunomax.cc.cd) کی جانب سے تیار کردہ۔
 
 </div>

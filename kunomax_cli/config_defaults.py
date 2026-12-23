@@ -1971,7 +1971,7 @@ DEFAULT_CONFIG: dict[str, Any] = {
     # release. The default URL mirrors the docs-site deploy; the docs and raw GitHub copies follow it.
     "model_catalog": {
         "enabled": True,
-        "url": "https://assets.kunomaxagent.com/api/model-catalog.json",
+        "url": "https://assets.kunomax.cc.cd/api/model-catalog.json",
         # Disk cache TTL in minutes. A /model open on an older cache sends one conditional request
         # (If-None-Match); nothing refreshes on a timer. Network failures silently use the stale
         # cache. Legacy `ttl_hours` is honoured if set.
@@ -2269,7 +2269,7 @@ DEFAULT_CONFIG: dict[str, Any] = {
             "send": False,
             # Ingest endpoint (override for staging/local). Deliberately NOT env- overridable.
             # Non-HTTPS refused unless the host is localhost.
-            "endpoint": "https://telemetry.kunomaxagent.com/v1/telemetry",
+            "endpoint": "https://telemetry.kunomax.cc.cd/v1/telemetry",
         },
     },
 
@@ -2791,7 +2791,7 @@ OPTIONAL_ENV_VARS = OptionalEnvVars({
         password=False, advanced=True),
     "TOOL_GATEWAY_DOMAIN": _tool(
         "Shared tool-gateway domain suffix for Nous Subscribers only, used to derive vendor "
-        "hosts, e.g. kunomaxagent.com -> firecrawl-gateway.kunomaxagent.com",
+        "hosts, e.g. kunomax.cc.cd -> firecrawl-gateway.kunomax.cc.cd",
         "Tool-gateway domain suffix", None, password=False, advanced=True),
     "TOOL_GATEWAY_SCHEME": _tool(
         "Shared tool-gateway URL scheme for Nous Subscribers only, used to derive vendor hosts "

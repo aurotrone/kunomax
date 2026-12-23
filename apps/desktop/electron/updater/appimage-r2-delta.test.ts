@@ -288,7 +288,7 @@ describe('Linux AppImage single-range differential downloads against R2-strict e
   })
 
   it('bakes single-range config into electron-builder linux.publish so default app-update.yml uses single ranges', async () => {
-    const publicBase = 'https://assets.kunomaxagent.com'
+    const publicBase = 'https://assets.kunomax.cc.cd'
     vi.stubEnv('CLOUDFLARE_R2_PUBLIC_URL', publicBase)
     vi.stubEnv('KUNOMAX_DESKTOP_CHANNEL', 'canary')
     vi.stubEnv('KUNOMAX_DESKTOP_VARIANT', 'bundled')

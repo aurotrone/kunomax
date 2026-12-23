@@ -2,7 +2,7 @@
 
 Set via `kunomax model` (picker) or `kunomax setup`. 35+ provider profiles ship as
 plugins under `plugins/model-providers/`; user plugins of the same name override.
-Full docs: https://kunomaxagent.com/docs/integrations/providers
+Full docs: https://kunomax.cc.cd/docs/integrations/providers
 
 ### Providers
 

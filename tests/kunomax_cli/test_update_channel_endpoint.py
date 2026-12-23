@@ -122,7 +122,7 @@ def checkout_env(tmp_path, monkeypatch):
 
     def local_open(request, *args, **kwargs):
         url = urlsplit(request.full_url)
-        assert url.hostname in {"api.github.com", "assets.kunomaxagent.com", "raw.githubusercontent.com"}
+        assert url.hostname in {"api.github.com", "assets.kunomax.cc.cd", "raw.githubusercontent.com"}
         rewritten = urllib.request.Request(
             f"http://127.0.0.1:{server.server_port}{url.path}" + (f"?{url.query}" if url.query else ""),
             headers=dict(request.header_items()),
@@ -154,7 +154,7 @@ def checkout_env(tmp_path, monkeypatch):
                 "version": "0.24.0+canary.20261210T022429Z",
                 "identity": {},
                 "bundleEnv": {},
-                "publicBase": "https://assets.kunomaxagent.com",
+                "publicBase": "https://assets.kunomax.cc.cd",
             },
             "packages": [],
         },

@@ -1,16 +1,16 @@
 <p align="center">
-  <a href="https://kunomaxagent.com/"><img src="assets/banner.png" alt="Kunomax Agent" width="100%"></a>
+  <a href="https://kunomax.cc.cd/"><img src="assets/banner.png" alt="Kunomax Agent" width="100%"></a>
 </p>
 
 <h1 align="center">Kunomax Agent ☤</h1>
 
 <p align="center">
-  <strong>The self-improving AI agent from <a href="https://kunomaxagent.com">Kunomax</a></strong>
+  <strong>The self-improving AI agent from <a href="https://kunomax.cc.cd">Kunomax</a></strong>
 </p>
 
 <p align="center">
-  <a href="https://kunomaxagent.com/">kunomaxagent.com</a> ·
-  <a href="https://kunomaxagent.com/docs/">Docs</a> ·
+  <a href="https://kunomax.cc.cd/">kunomax.cc.cd</a> ·
+  <a href="https://kunomax.cc.cd/docs/">Docs</a> ·
   <a href="https://github.com/aurotrone/kunomax">GitHub</a> ·
   <a href="LICENSE">MIT</a>
 </p>
@@ -27,7 +27,7 @@ Kunomax remembers your preferences, searches past conversations, and turns compl
 <details>
 <summary><strong>What can Kunomax do?</strong></summary>
 
-Use any model you want — [Nous Portal](https://portal.nousresearch.com), OpenRouter, OpenAI, your own endpoint, and [many others](https://kunomaxagent.com/docs/integrations/providers). Switch with `kunomax model` — no code changes, no lock-in.
+Use any model you want — [Nous Portal](https://portal.nousresearch.com), OpenRouter, OpenAI, your own endpoint, and [many others](https://kunomax.cc.cd/docs/integrations/providers). Switch with `kunomax model` — no code changes, no lock-in.
 
 <table>
 <tr><td><b>A real terminal interface</b></td><td>Full TUI with multiline editing, slash-command autocomplete, conversation history, interrupt-and-redirect, and streaming tool output.</td></tr>
@@ -46,9 +46,9 @@ Use any model you want — [Nous Portal](https://portal.nousresearch.com), OpenR
 <table dir="ltr">
 <tr>
   <td width="33%" align="center" valign="top">
-    <a href="https://kunomaxagent.com/desktop#downloads"><img src="assets/install-desktop.svg" width="32" height="32" alt=""><br><strong>Kunomax Desktop</strong></a>
+    <a href="https://kunomax.cc.cd/desktop#downloads"><img src="assets/install-desktop.svg" width="32" height="32" alt=""><br><strong>Kunomax Desktop</strong></a>
     <p dir="auto">Use the app on macOS, Windows, or Linux.</p>
-    <a href="https://kunomaxagent.com/desktop#downloads"><strong>Download Desktop →</strong></a>
+    <a href="https://kunomax.cc.cd/desktop#downloads"><strong>Download Desktop →</strong></a>
   </td>
   <td width="33%" align="center" valign="top">
     <a href="#kunomax-cli"><img src="assets/install-cli.svg" width="32" height="32" alt=""><br><strong>Kunomax CLI</strong></a>
@@ -56,9 +56,9 @@ Use any model you want — [Nous Portal](https://portal.nousresearch.com), OpenR
     <a href="#kunomax-cli"><strong>Install the CLI →</strong></a>
   </td>
   <td width="33%" align="center" valign="top">
-    <a href="https://kunomaxagent.com/mobile#download"><img src="assets/install-mobile.svg" width="32" height="32" alt=""><br><strong>Kunomax Mobile</strong></a>
+    <a href="https://kunomax.cc.cd/mobile#download"><img src="assets/install-mobile.svg" width="32" height="32" alt=""><br><strong>Kunomax Mobile</strong></a>
     <p dir="auto">Continue a conversation on iPhone or Android.</p>
-    <a href="https://kunomaxagent.com/mobile#download"><strong>Get the app →</strong></a>
+    <a href="https://kunomax.cc.cd/mobile#download"><strong>Get the app →</strong></a>
   </td>
 </tr>
 </table>
@@ -68,7 +68,7 @@ Use any model you want — [Nous Portal](https://portal.nousresearch.com), OpenR
 #### Linux, macOS, WSL2
 
 ```bash
-curl -fsSL https://kunomaxagent.com/install.sh | bash
+curl -fsSL https://kunomax.cc.cd/install.sh | bash
 ```
 
 #### Windows (native, PowerShell)
@@ -78,16 +78,16 @@ curl -fsSL https://kunomaxagent.com/install.sh | bash
 Run this in PowerShell:
 
 ```powershell
-iex (irm https://kunomaxagent.com/install.ps1)
+iex (irm https://kunomax.cc.cd/install.ps1)
 ```
 
 The source installer delegates Python 3.14, Node.js, npm, pnpm, ripgrep, FFmpeg,
 and Python dependencies to PM. If Git is absent, it stages the verified Git
 for Windows archive in Kunomax' tool store. It does not replace your system Git.
-See [installation methods](https://kunomaxagent.com/docs/getting-started/installation)
+See [installation methods](https://kunomax.cc.cd/docs/getting-started/installation)
 for the separate MSIX/App Installer package and its update ownership.
 
-> **Android / Termux:** A signed APT repository is available for aarch64 devices, with a `stable` channel (tagged releases) and a prerelease `canary` channel. The package includes Python, Node.js, and the TUI. Use the [Termux guide](https://kunomaxagent.com/docs/getting-started/termux), not the desktop/server installer script.
+> **Android / Termux:** A signed APT repository is available for aarch64 devices, with a `stable` channel (tagged releases) and a prerelease `canary` channel. The package includes Python, Node.js, and the TUI. Use the [Termux guide](https://kunomax.cc.cd/docs/getting-started/termux), not the desktop/server installer script.
 >
 > **Windows:** Native Windows is fully supported — the PowerShell one-liner above installs everything. If you'd rather use WSL2, the Linux command works there too. Native Windows install lives under `%LOCALAPPDATA%\kunomax`; WSL2 installs under `~/.kunomax` as on Linux.
 
@@ -149,7 +149,7 @@ kunomax update       # Update to the latest version
 kunomax doctor       # Diagnose any issues
 ```
 
-📖 **[Full documentation →](https://kunomaxagent.com/docs/)**
+📖 **[Full documentation →](https://kunomax.cc.cd/docs/)**
 
 ---
 
@@ -166,7 +166,7 @@ One command from a fresh install:
 kunomax setup --portal
 ```
 
-That logs you in via OAuth, sets Nous as your provider, and turns on the Tool Gateway. Check what's wired up any time with `kunomax portal info`. Full details on the [Tool Gateway docs page](https://kunomaxagent.com/docs/user-guide/features/tool-gateway).
+That logs you in via OAuth, sets Nous as your provider, and turns on the Tool Gateway. Check what's wired up any time with `kunomax portal info`. Full details on the [Tool Gateway docs page](https://kunomax.cc.cd/docs/user-guide/features/tool-gateway).
 
 You can still bring your own keys per-tool whenever you want — the gateway is per-backend, not all-or-nothing.
 
@@ -188,31 +188,31 @@ Kunomax has two entry points: start the terminal UI with `kunomax`, or run the g
 | Interrupt current work         | `Ctrl+C` or send a new message                | `/stop` or send a new message                                                    |
 | Platform-specific status       | `/platforms`                                  | `/status`, `/sethome`                                                            |
 
-For the full command lists, see the [CLI guide](https://kunomaxagent.com/docs/user-guide/cli) and the [Messaging Gateway guide](https://kunomaxagent.com/docs/user-guide/messaging).
+For the full command lists, see the [CLI guide](https://kunomax.cc.cd/docs/user-guide/cli) and the [Messaging Gateway guide](https://kunomax.cc.cd/docs/user-guide/messaging).
 
 ---
 
 ## Documentation
 
-All documentation lives at **[kunomaxagent.com/docs](https://kunomaxagent.com/docs/)**:
+All documentation lives at **[kunomax.cc.cd/docs](https://kunomax.cc.cd/docs/)**:
 
 | Section                                                                                             | What's Covered                                             |
 | --------------------------------------------------------------------------------------------------- | ---------------------------------------------------------- |
-| [Quickstart](https://kunomaxagent.com/docs/getting-started/quickstart)                 | Install → setup → first conversation in 2 minutes          |
-| [CLI Usage](https://kunomaxagent.com/docs/user-guide/cli)                              | Commands, keybindings, personalities, sessions             |
-| [Configuration](https://kunomaxagent.com/docs/user-guide/configuration)                | Config file, providers, models, all options                |
-| [Messaging Gateway](https://kunomaxagent.com/docs/user-guide/messaging)                | Telegram, Discord, Slack, WhatsApp, Signal, Home Assistant |
-| [Security](https://kunomaxagent.com/docs/user-guide/security)                          | Command approval, DM pairing, container isolation          |
-| [Tools & Toolsets](https://kunomaxagent.com/docs/user-guide/features/tools)            | 40+ tools, toolset system, terminal backends               |
-| [Skills System](https://kunomaxagent.com/docs/user-guide/features/skills)              | Procedural memory, Skills Hub, creating skills             |
-| [Memory](https://kunomaxagent.com/docs/user-guide/features/memory)                     | Persistent memory, user profiles, best practices           |
-| [MCP Integration](https://kunomaxagent.com/docs/user-guide/features/mcp)               | Connect any MCP server for extended capabilities           |
-| [Cron Scheduling](https://kunomaxagent.com/docs/user-guide/features/cron)              | Scheduled tasks with platform delivery                     |
-| [Context Files](https://kunomaxagent.com/docs/user-guide/features/context-files)       | Project context that shapes every conversation             |
-| [Architecture](https://kunomaxagent.com/docs/developer-guide/architecture)             | Project structure, agent loop, key classes                 |
-| [Contributing](https://kunomaxagent.com/docs/developer-guide/contributing)             | Development setup, PR process, code style                  |
-| [CLI Reference](https://kunomaxagent.com/docs/reference/cli-commands)                  | All commands and flags                                     |
-| [Environment Variables](https://kunomaxagent.com/docs/reference/environment-variables) | Complete env var reference                                 |
+| [Quickstart](https://kunomax.cc.cd/docs/getting-started/quickstart)                 | Install → setup → first conversation in 2 minutes          |
+| [CLI Usage](https://kunomax.cc.cd/docs/user-guide/cli)                              | Commands, keybindings, personalities, sessions             |
+| [Configuration](https://kunomax.cc.cd/docs/user-guide/configuration)                | Config file, providers, models, all options                |
+| [Messaging Gateway](https://kunomax.cc.cd/docs/user-guide/messaging)                | Telegram, Discord, Slack, WhatsApp, Signal, Home Assistant |
+| [Security](https://kunomax.cc.cd/docs/user-guide/security)                          | Command approval, DM pairing, container isolation          |
+| [Tools & Toolsets](https://kunomax.cc.cd/docs/user-guide/features/tools)            | 40+ tools, toolset system, terminal backends               |
+| [Skills System](https://kunomax.cc.cd/docs/user-guide/features/skills)              | Procedural memory, Skills Hub, creating skills             |
+| [Memory](https://kunomax.cc.cd/docs/user-guide/features/memory)                     | Persistent memory, user profiles, best practices           |
+| [MCP Integration](https://kunomax.cc.cd/docs/user-guide/features/mcp)               | Connect any MCP server for extended capabilities           |
+| [Cron Scheduling](https://kunomax.cc.cd/docs/user-guide/features/cron)              | Scheduled tasks with platform delivery                     |
+| [Context Files](https://kunomax.cc.cd/docs/user-guide/features/context-files)       | Project context that shapes every conversation             |
+| [Architecture](https://kunomax.cc.cd/docs/developer-guide/architecture)             | Project structure, agent loop, key classes                 |
+| [Contributing](https://kunomax.cc.cd/docs/developer-guide/contributing)             | Development setup, PR process, code style                  |
+| [CLI Reference](https://kunomax.cc.cd/docs/reference/cli-commands)                  | All commands and flags                                     |
+| [Environment Variables](https://kunomax.cc.cd/docs/reference/environment-variables) | Complete env var reference                                 |
 
 ---
 
@@ -243,13 +243,13 @@ What gets imported from OpenClaw:
 - **TTS assets** — workspace audio files
 - **Workspace instructions** — AGENTS.md (with `--workspace-target`)
 
-`kunomax claw migrate` still works as the older spelling. See the [OpenClaw migration guide](https://kunomaxagent.com/docs/guides/migrate-from-openclaw) and [Import from Other Agents](https://kunomaxagent.com/docs/user-guide/import-from-other-agents).
+`kunomax claw migrate` still works as the older spelling. See the [OpenClaw migration guide](https://kunomax.cc.cd/docs/guides/migrate-from-openclaw) and [Import from Other Agents](https://kunomax.cc.cd/docs/user-guide/import-from-other-agents).
 
 ---
 
 ## Contributing
 
-We welcome contributions! See the [Contributing Guide](https://kunomaxagent.com/docs/developer-guide/contributing) for development setup, code style, and PR process.
+We welcome contributions! See the [Contributing Guide](https://kunomax.cc.cd/docs/developer-guide/contributing) for development setup, code style, and PR process.
 
 Start with the [PM developer workflow](apps/docs/content/en/reference/package-management.md#developer-workflow)
 for activation, daily use, dependency changes, and leaving the environment.
@@ -272,4 +272,4 @@ MIT — see [LICENSE](LICENSE).
 
 **Forks & third-party credentials:** Open-source forks and redistributions of Kunomax Agent need their own Google Cloud OAuth client and must not reuse Kunomax's Client ID. A fork's own client will not get Connect with Gemini access unless Google approves it.
 
-Built by [Kunomax](https://kunomaxagent.com).
+Built by [Kunomax](https://kunomax.cc.cd).

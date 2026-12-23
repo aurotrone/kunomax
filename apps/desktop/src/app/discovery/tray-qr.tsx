@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 
 /** Store-aware mobile download endpoint: redirects iOS/Android cameras straight to the store and
  *  falls back to the Kunomax Mobile landing page on desktop browsers. */
-export const MOBILE_APP_DOWNLOAD_URL = 'https://kunomaxagent.com/mobile/download'
+export const MOBILE_APP_DOWNLOAD_URL = 'https://kunomax.cc.cd/mobile/download'
 
 /** Reusable QR payload any notification tray card can render via `TrayCardData['qr']`. */
 export interface TrayCardQr {

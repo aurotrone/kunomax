@@ -151,7 +151,7 @@ kunomax config set cron.output_retention 100
 | `monitoring.gateway_health_export.logs_export_interval_seconds` | `5` | 日志导出的间隔（秒）。 |
 | `monitoring.gateway_health_export.resource_attributes.deployment.environment.name` | `"production"` | 部署环境标签。`resource_attributes` 下使用字面键 `deployment.environment.name`。 |
 | `monitoring.gateway_health_export.resource_attributes.service.name` | `"kunomax-gateway"` | 服务标签。`resource_attributes` 下使用字面键 `service.name`。 |
-| `telemetry.shared_metrics.endpoint` | `"https://telemetry.kunomaxagent.com/v1/telemetry"` | 启用共享指标后使用的目标地址。设置地址不代表同意共享指标。 |
+| `telemetry.shared_metrics.endpoint` | `"https://telemetry.kunomax.cc.cd/v1/telemetry"` | 启用共享指标后使用的目标地址。设置地址不代表同意共享指标。 |
 
 ## 指令文件与凭据库
 

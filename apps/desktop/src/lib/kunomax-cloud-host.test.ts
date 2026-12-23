@@ -22,7 +22,7 @@ afterEach(() => {
 
 describe('servedByKunomaxCloud', () => {
   it('is true for a Webapp served by a production or staging Kunomax Cloud agent', () => {
-    at('https://my-bot.agents.kunomaxagent.com')
+    at('https://my-bot.agents.kunomax.cc.cd')
     expect(servedByKunomaxCloud()).toBe(true)
     at('https://my-bot.agents.staging-nousresearch.com')
     expect(servedByKunomaxCloud()).toBe(true)
@@ -36,7 +36,7 @@ describe('servedByKunomaxCloud', () => {
   })
 
   it('is false in native Desktop', () => {
-    at('https://my-bot.agents.kunomaxagent.com', false)
+    at('https://my-bot.agents.kunomax.cc.cd', false)
     expect(servedByKunomaxCloud()).toBe(false)
   })
 })

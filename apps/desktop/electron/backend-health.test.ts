@@ -425,14 +425,14 @@ test('isServerSideHttpError detects 502/503/504', () => {
 
 test('isNousCloudAgentUrl detects cloud agent hosts', () => {
   // Positive cases
-  assert.equal(isNousCloudAgentUrl('https://ares-3009.agents.kunomaxagent.com'), true)
-  assert.equal(isNousCloudAgentUrl('https://ares-3009.agents.kunomaxagent.com/api/health'), true)
-  assert.equal(isNousCloudAgentUrl('http://test.agents.kunomaxagent.com'), true)
+  assert.equal(isNousCloudAgentUrl('https://ares-3009.agents.kunomax.cc.cd'), true)
+  assert.equal(isNousCloudAgentUrl('https://ares-3009.agents.kunomax.cc.cd/api/health'), true)
+  assert.equal(isNousCloudAgentUrl('http://test.agents.kunomax.cc.cd'), true)
 
   // Negative cases
   assert.equal(isNousCloudAgentUrl('http://127.0.0.1:9000'), false)
   assert.equal(isNousCloudAgentUrl('https://gateway.example.com'), false)
-  assert.equal(isNousCloudAgentUrl('https://kunomaxagent.com'), false)
+  assert.equal(isNousCloudAgentUrl('https://kunomax.cc.cd'), false)
   assert.equal(isNousCloudAgentUrl('not-a-url'), false)
 })
 
@@ -441,7 +441,7 @@ test('waitForKunomaxReady classifies a persistent cloud agent 503 as cloud-backe
   const currentTime = { value: 0 }
 
   try {
-    await waitForKunomaxReady('https://ares-3009.agents.kunomaxagent.com', {
+    await waitForKunomaxReady('https://ares-3009.agents.kunomax.cc.cd', {
       fetchPublicJson: async () => {
         attempts++
         // Always return 503
@@ -535,7 +535,7 @@ test('isServerSideHttpError structured path excludes 500/401/403/404/429 even wh
 test('makeNousCloudBackendDownError produces the Cloud shape and preserves cause', () => {
   const err = new Error('upstream unavailable') as any
   err.statusCode = 503
-  const result = makeNousCloudBackendDownError('https://ares-3009.agents.kunomaxagent.com', err)
+  const result = makeNousCloudBackendDownError('https://ares-3009.agents.kunomax.cc.cd', err)
   assert.ok(result)
   assert.equal((result as any).isCloudBackendDown, true)
   assert.equal((result as any).statusCode, 503)
@@ -545,5 +545,5 @@ test('makeNousCloudBackendDownError produces the Cloud shape and preserves cause
 test('makeNousCloudBackendDownError returns null for a Cloud 401 (routes to reauth)', () => {
   const err = new Error('Unauthorized') as any
   err.statusCode = 401
-  assert.equal(makeNousCloudBackendDownError('https://ares-3009.agents.kunomaxagent.com', err), null)
+  assert.equal(makeNousCloudBackendDownError('https://ares-3009.agents.kunomax.cc.cd', err), null)
 })

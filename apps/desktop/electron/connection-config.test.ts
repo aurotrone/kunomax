@@ -187,12 +187,12 @@ test('profileRemoteOverride treats a cloud entry as a remote override', () => {
   // entry would (Q6) — the override must be returned, not dropped.
   const config = {
     profiles: {
-      coder: { mode: 'cloud', url: 'https://agent-1.agents.kunomaxagent.com', authMode: 'oauth' }
+      coder: { mode: 'cloud', url: 'https://agent-1.agents.kunomax.cc.cd', authMode: 'oauth' }
     }
   }
 
   assert.deepEqual(profileRemoteOverride(config, 'coder'), {
-    url: 'https://agent-1.agents.kunomaxagent.com',
+    url: 'https://agent-1.agents.kunomax.cc.cd',
     authMode: 'oauth',
     token: undefined
   })

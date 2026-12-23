@@ -15,7 +15,7 @@ from datetime import UTC
 # Attribution headers (same values as OpenRouter / Vercel / Fireworks); via
 # default_headers so they survive model switches and credential rotation.
 _ATTRIBUTION_HEADERS = {
-    "HTTP-Referer": "https://kunomaxagent.com",
+    "HTTP-Referer": "https://kunomax.cc.cd",
     "X-Title": "Kunomax Agent",
     "User-Agent": lambda: kunomax_user_agent("KunomaxAgent"),
 }

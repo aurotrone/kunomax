@@ -1605,7 +1605,7 @@ export const en: Translations = {
       sshErrHostKey:
         'The host key has CHANGED since you last connected. Verify this is expected, then run ssh-keygen -R <host> and reconnect.',
       sshErrNotInstalled:
-        'Kunomax is not installed on the remote host. Install it there (curl -fsSL https://kunomaxagent.com/install.sh | sh) or set the Kunomax path.',
+        'Kunomax is not installed on the remote host. Install it there (curl -fsSL https://kunomax.cc.cd/install.sh | sh) or set the Kunomax path.',
       sshErrPlatform:
         'Unsupported remote platform. Kunomax Desktop SSH mode supports Linux, macOS, and Windows remote hosts.',
       sshRetryPaused: (seconds: number) => `Retry paused for ${seconds} s.`,

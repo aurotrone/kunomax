@@ -2,12 +2,12 @@
 
 <p align="center">
   <a href="https://github.com/aurotrone/kunomax/releases"><img src="https://img.shields.io/badge/Download-macOS%20%C2%B7%20Windows%20%C2%B7%20Linux-FFD700?style=for-the-badge" alt="Download"></a>
-  <a href="https://kunomaxagent.com/docs/"><img src="https://img.shields.io/badge/Docs-kunomax--agent.nousresearch.com-FFD700?style=for-the-badge" alt="Documentation"></a>
+  <a href="https://kunomax.cc.cd/docs/"><img src="https://img.shields.io/badge/Docs-kunomax--agent.nousresearch.com-FFD700?style=for-the-badge" alt="Documentation"></a>
   <a href="https://github.com/aurotrone/kunomax"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
   <a href="https://github.com/aurotrone/kunomax/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="License: MIT"></a>
 </p>
 
-**The native desktop app for [Kunomax Agent](../../README.md) — the self-improving AI agent from [Kunomax](https://kunomaxagent.com).** Same agent, same skills, same memory as the CLI and gateway, in a polished native window — chat with streaming tool output, side-by-side previews, a file browser, voice, and settings, no terminal required. Available for **macOS, Windows, and Linux**.
+**The native desktop app for [Kunomax Agent](../../README.md) — the self-improving AI agent from [Kunomax](https://kunomax.cc.cd).** Same agent, same skills, same memory as the CLI and gateway, in a polished native window — chat with streaming tool output, side-by-side previews, a file browser, voice, and settings, no terminal required. Available for **macOS, Windows, and Linux**.
 
 > **Intel Macs:** the `Kunomax-Setup.dmg` bootstrap installer is built for
 > Apple Silicon (arm64) only, so on an Intel Mac it reports "not supported on
@@ -40,7 +40,7 @@ It builds and launches the GUI against your existing install — same config, ke
 
 ### Prebuilt installers
 
-Prebuilt installers are built and distributed via [the Kunomax Desktop website.](https://kunomaxagent.com/).
+Prebuilt installers are built and distributed via [the Kunomax Desktop website.](https://kunomax.cc.cd/).
 
 ---
 
@@ -263,7 +263,7 @@ Remove-Item -Recurse -Force "$env:LOCALAPPDATA\kunomax\kunomax-agent\venv"
 ## Community
 
 - 💬 [GitHub](https://github.com/aurotrone/kunomax)
-- 📖 [Documentation](https://kunomaxagent.com/docs/)
+- 📖 [Documentation](https://kunomax.cc.cd/docs/)
 - 🐛 [Issues](https://github.com/aurotrone/kunomax/issues)
 
 ---
@@ -272,4 +272,4 @@ Remove-Item -Recurse -Force "$env:LOCALAPPDATA\kunomax\kunomax-agent\venv"
 
 MIT — see [LICENSE](../../LICENSE).
 
-Built by [Kunomax](https://kunomaxagent.com).
+Built by [Kunomax](https://kunomax.cc.cd).

@@ -44,7 +44,7 @@ ROOT = Path(__file__).resolve().parents[2]
 INDEX = ROOT / "scripts" / "ci" / "catalog_core_imports"
 CATALOG = ROOT / "plugin-catalog"
 ARTIFACT = "catalog-core-imports"
-MARKETPLACE = "https://kunomaxagent.com/marketplace"
+MARKETPLACE = "https://kunomax.cc.cd/marketplace"
 CATALOG_BLOB = "https://github.com/aurotrone/kunomax/blob/main/plugin-catalog"
 # The live CI comment is one GitHub comment (65,536 characters for every section together).
 COMMENT_DETAIL_CHARS = 30_000

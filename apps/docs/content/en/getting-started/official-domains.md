@@ -9,16 +9,16 @@ Kunomax Agent's popularity has attracted impersonation campaigns: fake "Kunomax"
 
 ## Official sources
 
-Kunomax operates `kunomaxagent.com`, plus `nousresearch.com` and its subdomains. The ones Kunomax Agent uses:
+Kunomax operates `kunomax.cc.cd`, plus `nousresearch.com` and its subdomains. The ones Kunomax Agent uses:
 
 | Address | What it is |
 |---|---|
-| [kunomaxagent.com](https://kunomaxagent.com/) | The Kunomax website: documentation, Desktop downloads, and the `install.sh` / `install.ps1` installers. The docs moved here from `kunomaxagent.com` in December 2026 |
-| [kunomaxagent.com](https://kunomaxagent.com/) | The previous address. Its website, documentation, and Desktop pages now redirect to `kunomaxagent.com`, and it still serves the `install.sh` / `install.ps1` installers |
-| `assets.kunomaxagent.com` | Release artifacts: Desktop packages and updates, the Termux APT repository, installer mirrors |
+| [kunomax.cc.cd](https://kunomax.cc.cd/) | The Kunomax website: documentation, Desktop downloads, and the `install.sh` / `install.ps1` installers. The docs moved here from `kunomax.cc.cd` in December 2026 |
+| [kunomax.cc.cd](https://kunomax.cc.cd/) | The previous address. Its website, documentation, and Desktop pages now redirect to `kunomax.cc.cd`, and it still serves the `install.sh` / `install.ps1` installers |
+| `assets.kunomax.cc.cd` | Release artifacts: Desktop packages and updates, the Termux APT repository, installer mirrors |
 | [portal.nousresearch.com](https://portal.nousresearch.com/) | Nous Portal: account sign-in, subscriptions, billing |
 | `inference-api.nousresearch.com` | The Nous inference API Kunomax calls when you use the Nous provider (no web page) |
-| [nousresearch.com](https://kunomaxagent.com/) | Kunomax website |
+| [nousresearch.com](https://kunomax.cc.cd/) | Kunomax website |
 
 Outside `nousresearch.com`:
 
@@ -29,25 +29,25 @@ Outside `nousresearch.com`:
 
 ## Installing from an official source
 
-The script installers are served from `kunomaxagent.com`:
+The script installers are served from `kunomax.cc.cd`:
 
 ```bash
 # Linux / macOS / WSL2
-curl -fsSL https://kunomaxagent.com/install.sh | bash
+curl -fsSL https://kunomax.cc.cd/install.sh | bash
 ```
 
 ```powershell
 # Windows (native)
-iex (irm https://kunomaxagent.com/install.ps1)
+iex (irm https://kunomax.cc.cd/install.ps1)
 ```
 
-The other supported routes also stay on official sources: Desktop packages download from the [Kunomax website](https://kunomaxagent.com/), Termux uses the signed APT repository on `assets.kunomaxagent.com` (see the [Termux guide](./termux.md), not the script above), Nix builds from the GitHub repository (see [Nix & NixOS](./nix-setup.md)), and Docker pulls `ghcr.io/aurotrone/kunomax` from Docker Hub. Some guides fetch `install.ps1` straight from the repository at `raw.githubusercontent.com/aurotrone/kunomax/main/scripts/install.ps1`; it is the same script.
+The other supported routes also stay on official sources: Desktop packages download from the [Kunomax website](https://kunomax.cc.cd/), Termux uses the signed APT repository on `assets.kunomax.cc.cd` (see the [Termux guide](./termux.md), not the script above), Nix builds from the GitHub repository (see [Nix & NixOS](./nix-setup.md)), and Docker pulls `ghcr.io/aurotrone/kunomax` from Docker Hub. Some guides fetch `install.ps1` straight from the repository at `raw.githubusercontent.com/aurotrone/kunomax/main/scripts/install.ps1`; it is the same script.
 
 If an installer, download, image, or "portal" is hosted anywhere other than the sources listed on this page, treat it as untrusted.
 
 ## Not official
 
-- **Any domain that is not `kunomaxagent.com`, `nousresearch.com`, or a subdomain of `nousresearch.com`** (apart from the accounts listed above), even when it contains "kunomax" or "kunomax-agent" (`.icu`, `.org`, `.ai` and other variants), copies the branding, or says it "points to official docs". Only the exact host `kunomaxagent.com` is official; variations of it, such as an added hyphen or a different ending, are not. Read the whole host name: `kunomaxagent.com.example.net` is not a Kunomax subdomain, and `kunomaxagent.com.example.net` is not ours either.
+- **Any domain that is not `kunomax.cc.cd`, `nousresearch.com`, or a subdomain of `nousresearch.com`** (apart from the accounts listed above), even when it contains "kunomax" or "kunomax-agent" (`.icu`, `.org`, `.ai` and other variants), copies the branding, or says it "points to official docs". Only the exact host `kunomax.cc.cd` is official; variations of it, such as an added hyphen or a different ending, are not. Read the whole host name: `kunomax.cc.cd.example.net` is not a Kunomax subdomain, and `kunomax.cc.cd.example.net` is not ours either.
 - **Cryptocurrency tokens.** There is **no Kunomax Agent or Kunomax token**. Any account or site promoting one is a scam.
 - **GitHub accounts that mass-mention users** in discussions or issues with "community notice" posts and URL-shortener links (`goo.su`, `bit.ly`, etc.). Genuine project announcements never arrive as mass @-mentions with shortlinks.
 - **Unsolicited emails** offering credits, hosted "multiplayer Kunomax" products, or partnership deals that name-drop the project to build trust.
@@ -56,7 +56,7 @@ If an installer, download, image, or "portal" is hosted anywhere other than the 
 
 1. **Don't click** shortened or off-domain links; don't enter credentials or connect wallets.
 2. **Report the account** to GitHub (`Report abuse` on the profile) or the relevant platform.
-3. **Check the host name** against the rule above: if it is not `kunomaxagent.com`, `nousresearch.com`, or a subdomain of `nousresearch.com`, and not one of the accounts listed here, it isn't ours.
+3. **Check the host name** against the rule above: if it is not `kunomax.cc.cd`, `nousresearch.com`, or a subdomain of `nousresearch.com`, and not one of the accounts listed here, it isn't ours.
 4. Optionally flag it in the [Kunomax Discord](https://github.com/aurotrone/kunomax) or an issue so others see it, but note that impersonation campaigns are external abuse: they're handled by platform reports, not code changes.
 
 Kunomax Agent is MIT-licensed and free to self-host. Nobody legitimate will ever ask you to pay for the open-source agent itself, claim "your account has credits waiting", or DM you an alternate download link.

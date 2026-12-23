@@ -200,7 +200,7 @@ KUNOMAX_AGENT_HELP_GUIDANCE = (
     # persona (no Kunomax identity line) still learns from "Kunomax Agent itself" + "your own features" what it runs on.
     "For help with Kunomax Agent itself — configuring, setting up, using, extending, or troubleshooting it — "
     "or to understand your own features, tools, or capabilities, the documentation at "
-    "https://kunomaxagent.com/docs is your "
+    "https://kunomax.cc.cd/docs is your "
     "authoritative reference and always holds the latest, most up-to-date information. The `kunomax-agent` "
     "skill has the actual commands and proven workflows — load it with skill_view(name='kunomax-agent') "
     "before configuring, modifying, or troubleshooting Kunomax so you don't guess or invent workarounds."
@@ -210,7 +210,7 @@ KUNOMAX_AGENT_HELP_GUIDANCE = (
 KUNOMAX_AGENT_HELP_GUIDANCE_NO_SKILLS = (
     "For help with Kunomax Agent itself — configuring, setting up, using, extending, or troubleshooting it — "
     "or to understand your own features, tools, or capabilities, the documentation at "
-    "https://kunomaxagent.com/docs is the "
+    "https://kunomax.cc.cd/docs is the "
     "authoritative reference and always holds the latest, most up-to-date information. Point the user there "
     "(or read it yourself if you have a way to fetch web content)."
 )

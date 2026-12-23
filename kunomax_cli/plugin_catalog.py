@@ -45,8 +45,8 @@ DEFAULT_TIERS = frozenset({"official", "verified"})
 CATALOG_CATEGORIES = ("desktop", "memory", "platform", "web", "tools", "voice", "automation", "models", "general")
 # Tried in order. deploy-site.yml mirrors the docs feed to kunomax-assets after every Pages deploy.
 LIVE_CATALOG_URLS = (
-    "https://assets.kunomaxagent.com/api/plugin-catalog.json",
-    "https://kunomaxagent.com/docs/api/plugin-catalog.json",
+    "https://assets.kunomax.cc.cd/api/plugin-catalog.json",
+    "https://kunomax.cc.cd/docs/api/plugin-catalog.json",
 )
 LIVE_CATALOG_TTL_SECONDS = 6 * 60 * 60
 # Offline pins expire, but cached removals remain a permanent kill list.
@@ -64,7 +64,7 @@ _MAX_LIVE_BYTES = 16 * 1024 * 1024
 # refused: the document names the repo + sha every catalog install clones, so its integrity rests on
 # HTTPS to hosts Kunomax publishes to, and an open redirect must not extend that trust to a third host.
 _LIVE_CATALOG_HOSTS = frozenset({
-    "assets.kunomaxagent.com", "kunomaxagent.com"})
+    "assets.kunomax.cc.cd", "kunomax.cc.cd"})
 _MAX_LIVE_REDIRECTS = 5
 
 _SHA_RE = re.compile(r"^[0-9a-f]{40}$")

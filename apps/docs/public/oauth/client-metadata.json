@@ -1,7 +1,7 @@
 {
   "client_id": "https://nousresearch.github.io/kunomax-agent/docs/oauth/client-metadata.json",
   "client_name": "Kunomax Agent",
-  "client_uri": "https://kunomaxagent.com",
+  "client_uri": "https://kunomax.cc.cd",
   "logo_uri": "https://nousresearch.github.io/kunomax-agent/docs/img/logo.png",
   "application_type": "native",
   "grant_types": ["authorization_code", "refresh_token"],

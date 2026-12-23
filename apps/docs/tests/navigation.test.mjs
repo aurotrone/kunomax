@@ -15,10 +15,10 @@ function tree(pages) {
 }
 
 test('both placements use the localized sidebar label and URL, even in a virtual folder', () => {
-  const { children } = tree(['(group)', '[Catalog](/catalog)', 'external:[Browse the Marketplace](https://kunomaxagent.com/marketplace)']);
+  const { children } = tree(['(group)', '[Catalog](/catalog)', 'external:[Browse the Marketplace](https://kunomax.cc.cd/marketplace)']);
   assert.equal(children[0].name, '功能');
   assert.deepEqual(flattenTree(children).map(({ name, url }) => [name, url]), [
-    ['技能', '/zh-Hans/catalog'], ['技能', '/zh-Hans/catalog'], ['浏览应用市场', 'https://kunomaxagent.com/marketplace'],
+    ['技能', '/zh-Hans/catalog'], ['技能', '/zh-Hans/catalog'], ['浏览应用市场', 'https://kunomax.cc.cd/marketplace'],
   ]);
   assert.equal(children[2].external, true);
 });

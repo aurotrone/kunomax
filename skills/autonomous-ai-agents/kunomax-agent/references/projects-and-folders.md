@@ -144,6 +144,6 @@ kunomax kanban create "Wire the webhook" --project payments
 - `references/background-systems.md` — kanban overview.
 - `references/project-context-files.md` — a different feature: `AGENTS.md` / `.kunomax.md` /
   `CLAUDE.md` instruction files that load into a session.
-- https://kunomaxagent.com/docs/user-guide/features/kanban#managing-boards-from-the-dashboard
+- https://kunomax.cc.cd/docs/user-guide/features/kanban#managing-boards-from-the-dashboard
   (board ↔ project binding) and
-  https://kunomaxagent.com/docs/reference/cli-commands#kunomax-project
+  https://kunomax.cc.cd/docs/reference/cli-commands#kunomax-project

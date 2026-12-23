@@ -4,7 +4,7 @@
  * (bundled installs with a damaged payload) and any future doc links point
  * at the same place.
  */
-export const DESKTOP_DOCS_URL = 'https://kunomaxagent.com/docs/user-guide/desktop'
+export const DESKTOP_DOCS_URL = 'https://kunomax.cc.cd/docs/user-guide/desktop'
 
 /** The docs home, for a general "Documentation" link. */
-export const DOCS_URL = 'https://kunomaxagent.com/docs/'
+export const DOCS_URL = 'https://kunomax.cc.cd/docs/'

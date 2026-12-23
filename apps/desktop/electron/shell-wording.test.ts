@@ -35,7 +35,7 @@ const KEEPS: Record<string, string> = {
 function cloudDownMessage(): string {
   const error = Object.assign(new Error('upstream unavailable'), { statusCode: 503 })
 
-  return makeNousCloudBackendDownError('https://ares-3009.agents.kunomaxagent.com', error)!.message
+  return makeNousCloudBackendDownError('https://ares-3009.agents.kunomax.cc.cd', error)!.message
 }
 
 function plainTextRefusal(): string {

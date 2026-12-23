@@ -99,7 +99,7 @@ def test_status_withholds_host_detail_in_gated_mode(gated_client):
 
 # ``webapp_url`` drives the SPA's "your dashboard is moving" modal: only a hosted (Kunomax Cloud)
 # agent's signed-in standalone dashboard gets it, never a local one and never the Webapp itself.
-_WEBAPP_URL = "https://otter--app.agents.kunomaxagent.com"
+_WEBAPP_URL = "https://otter--app.agents.kunomax.cc.cd"
 
 
 def _login(client) -> None:

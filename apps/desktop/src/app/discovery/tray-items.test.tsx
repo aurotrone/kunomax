@@ -261,7 +261,7 @@ describe('the Kunomax Mobile item in the notifications tray', () => {
     expect(await within(row()).findByRole('button', { name: copy.mobileApp.cloudAction })).toBeTruthy()
     expect(within(row()).getByText(copy.mobileApp.cloudDescription)).toBeTruthy()
     fireEvent.click(within(row()).getByRole('button', { name: new RegExp(copy.mobileApp.action) }))
-    expect(openExternal).toHaveBeenCalledWith('https://kunomaxagent.com/mobile')
+    expect(openExternal).toHaveBeenCalledWith('https://kunomax.cc.cd/mobile')
 
     fireEvent.click(bell())
     fireEvent.click(within(row()).getByRole('button', { name: copy.mobileApp.cloudAction }))

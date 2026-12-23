@@ -9,7 +9,7 @@ from providers.base import OMIT_TEMPERATURE, LazyHeaders, ProviderProfile
 KIMI_CODE_BASE_URL = "https://api.kimi.com/coding"
 
 _HEADERS = {
-    "HTTP-Referer": "https://kunomaxagent.com",
+    "HTTP-Referer": "https://kunomax.cc.cd",
     "X-Title": "Kunomax Agent",
     "User-Agent": lambda: kunomax_user_agent("KunomaxAgent"),
     # Exclude brotli: httpx's brotlicffi backend has a streaming decode bug on

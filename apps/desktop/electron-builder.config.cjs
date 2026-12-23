@@ -327,7 +327,7 @@ module.exports = {
   },
   linux: {
     category: 'Development',
-    maintainer: 'Kunomax <support@kunomaxagent.com>',
+    maintainer: 'Kunomax <support@kunomax.cc.cd>',
     synopsis: light
       ? 'Remote-only desktop client for Kunomax Agent.'
       : 'Native desktop shell for Kunomax Agent.',

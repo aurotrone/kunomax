@@ -18,7 +18,7 @@ platform-gated features are supported), see **[Platform Support](./platform-supp
 ### Desktop packages on macOS, Windows, and Linux
 
 Download the macOS or Windows package from the
-[Kunomax website](https://kunomaxagent.com/). Linux AppImages are
+[Kunomax website](https://kunomax.cc.cd/). Linux AppImages are
 built on canary and opt-in `--with linux` stable releases, but no download page
 lists them yet. Until one does, install Kunomax on Linux with
 [`install.sh`](#linux--macos--wsl2), or build an AppImage yourself with
@@ -77,14 +77,14 @@ For a command-line only install without Kunomax Desktop, run:
 
 #### Linux / macOS / WSL2
 ```bash
-curl -fsSL https://kunomaxagent.com/install.sh | bash
+curl -fsSL https://kunomax.cc.cd/install.sh | bash
 ```
 
 #### Windows (native)
 
 Run in powershell:
 ```powershell
-iex (irm https://kunomaxagent.com/install.ps1) 
+iex (irm https://kunomax.cc.cd/install.ps1) 
 ```
 
 If you want to install & run Kunomax Desktop after a command-line only install, simply run
@@ -254,7 +254,7 @@ configuration, and launcher must belong to that user.
 2. As the service user, run the regular installer:
 
    ```bash
-   curl -fsSL https://kunomaxagent.com/install.sh | bash
+   curl -fsSL https://kunomax.cc.cd/install.sh | bash
    ```
 
 3. Add the actual launcher directory to the service user's shell environment:

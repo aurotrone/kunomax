@@ -1,5 +1,5 @@
-export const SITE_URL = 'https://kunomaxagent.com';
-export const LEGACY_SITE_URL = 'https://kunomaxagent.com';
+export const SITE_URL = 'https://kunomax.cc.cd';
+export const LEGACY_SITE_URL = 'https://kunomax.cc.cd';
 export const DOCS_BASE_PATH = '/docs';
 export const LOCALES = ['en', 'zh-Hans'] as const;
 

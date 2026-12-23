@@ -1329,8 +1329,8 @@ def _perform_uninstall(
 
 
 _REINSTALL_HINT = {
-    True: "  iex (irm https://kunomaxagent.com/install.ps1)",
-    False: "  curl -fsSL https://kunomaxagent.com/install.sh | bash"}
+    True: "  iex (irm https://kunomax.cc.cd/install.ps1)",
+    False: "  curl -fsSL https://kunomax.cc.cd/install.sh | bash"}
 # windows -> [(line, color or None)]
 _RELOAD_HINT = {
     True: [("Open a new terminal (PowerShell / Windows Terminal) to pick up", Colors.YELLOW),

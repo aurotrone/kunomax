@@ -424,7 +424,7 @@ def render_skill_page(
         compare_line = (
             f"Want the full side-by-side? Read "
             f"[Kunomax Agent vs {compare_target}]"
-            f"(https://kunomaxagent.com/compare/{meta['slug']}).\n\n"
+            f"(https://kunomax.cc.cd/compare/{meta['slug']}).\n\n"
         )
 
     # Frontmatter for Docusaurus

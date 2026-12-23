@@ -1399,7 +1399,7 @@ export const ruOverrides = {
       sshErrHostKey:
         'Ключ хоста ИЗМЕНИЛСЯ с последнего подключения. Убедитесь, что это ожидаемо, затем выполните ssh-keygen -R <host> и переподключитесь.',
       sshErrNotInstalled:
-        'Kunomax не установлен на удалённой машине. Установите его там (curl -fsSL https://kunomaxagent.com/install.sh | sh) или задайте путь к Kunomax.',
+        'Kunomax не установлен на удалённой машине. Установите его там (curl -fsSL https://kunomax.cc.cd/install.sh | sh) или задайте путь к Kunomax.',
       sshErrPlatform:
         'Неподдерживаемая удалённая платформа. SSH-режим Kunomax Desktop поддерживает удалённые хосты Linux, macOS и Windows.',
       sshRetryPaused: (seconds: number) => `Повторная попытка приостановлена на ${seconds} с.`,

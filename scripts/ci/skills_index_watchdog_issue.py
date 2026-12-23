@@ -38,7 +38,7 @@ WATCHDOGS = {
 **Status:** `{status}`
 **Detail:** {detail}
 
-The Kunomax Marketplace and the CLI read `assets.kunomaxagent.com/api/skills-index.json`
+The Kunomax Marketplace and the CLI read `assets.kunomax.cc.cd/api/skills-index.json`
 (mirrored from `/docs/api/skills-index.json` by Deploy Site's `publish-catalog-feeds` job).
 The unified index is rebuilt by `.github/workflows/skills-index.yml` (cron 6/18 UTC)
 and redeployed by `.github/workflows/deploy-site.yml` (on every push affecting apps/docs/skills).

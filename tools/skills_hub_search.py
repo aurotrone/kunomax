@@ -31,8 +31,8 @@ logger = logging.getLogger("tools.skills_hub")
 # Tried in order. deploy-site.yml mirrors the docs feed to kunomax-assets after each push or
 # dispatch deploy on main (the scheduled skills-index refresh is a dispatch).
 KUNOMAX_INDEX_URLS = (
-    "https://assets.kunomaxagent.com/api/skills-index.json",
-    "https://kunomaxagent.com/docs/api/skills-index.json",
+    "https://assets.kunomax.cc.cd/api/skills-index.json",
+    "https://kunomax.cc.cd/docs/api/skills-index.json",
 )
 KUNOMAX_INDEX_TTL = 6 * 3600  # 6 hours
 

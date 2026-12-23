@@ -1719,7 +1719,7 @@ def cmd_gui(args: argparse.Namespace):
             print(
                 "  This Kunomax came from Homebrew, which does not ship the desktop app's\n"
                 "  source tree, so it cannot be built from this install.\n"
-                "  Install the desktop app from https://kunomaxagent.com,\n"
+                "  Install the desktop app from https://kunomax.cc.cd,\n"
                 "  or run `kunomax desktop` from a source checkout."
             )
         sys.exit(1)

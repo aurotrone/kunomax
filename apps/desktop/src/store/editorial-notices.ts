@@ -85,13 +85,13 @@ const EDITORIAL_HOSTS: ReadonlySet<string> = new Set([
   'discord.com',
   'discord.gg',
   'github.com',
-  'kunomaxagent.com',
+  'kunomax.cc.cd',
   'nousresearch.com',
   'twitter.com',
   'x.com'
 ])
 
-const EDITORIAL_SUBDOMAINS: ReadonlySet<string> = new Set(['kunomaxagent.com', 'nousresearch.com'])
+const EDITORIAL_SUBDOMAINS: ReadonlySet<string> = new Set(['kunomax.cc.cd', 'nousresearch.com'])
 
 /**
  * A safe destination for a CMS-authored card, or null to drop the link. Unlike

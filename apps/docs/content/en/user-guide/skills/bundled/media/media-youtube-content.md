@@ -43,7 +43,7 @@ Use `terminal` with the Python from a PM-prepared Kunomax source checkout. The
 Kunomax with raw pip or project-discovering `uv run`.
 
 From that checkout, first follow the isolated development-home setup in
-[Package Management](https://kunomaxagent.com/docs/reference/package-management#developer-workflow),
+[Package Management](https://kunomax.cc.cd/docs/reference/package-management#developer-workflow),
 then prepare the extra and reactivate before running the helper:
 
 ```bash

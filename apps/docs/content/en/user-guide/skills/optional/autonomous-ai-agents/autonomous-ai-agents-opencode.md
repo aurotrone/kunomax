@@ -10,7 +10,7 @@ description: "Delegate coding to OpenCode CLI (features, PR review)"
 
 Delegate coding to OpenCode CLI (features, PR review).
 
-Want the full side-by-side? Read [Kunomax Agent vs OpenCode](https://kunomaxagent.com/compare/opencode).
+Want the full side-by-side? Read [Kunomax Agent vs OpenCode](https://kunomax.cc.cd/compare/opencode).
 
 ## Skill metadata
 

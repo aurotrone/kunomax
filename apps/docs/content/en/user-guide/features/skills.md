@@ -22,7 +22,7 @@ See also:
 
 ## Desktop install links [#install-from-the-website]
 
-Skill cards on the [Kunomax Marketplace](https://kunomaxagent.com/marketplace) have an **Install in Kunomax**
+Skill cards on the [Kunomax Marketplace](https://kunomax.cc.cd/marketplace) have an **Install in Kunomax**
 button that opens one of these links. Kunomax Desktop accepts install links with a URL-encoded, source-qualified skill
 target: `official/...` for optional skills, `clawhub/...` for ClawHub, and an
 explicit repository path for bundled skills rather than an ambiguous bare name.
@@ -831,7 +831,7 @@ kunomax skills tap add myorg/skills-repo
 [skills.sh schema](https://skills.sh/schemas/skills.sh.schema.json). Its
 `groupings` (each with a `title` and a list of skill names) are read at index
 time and become the category labels shown in the
-[Kunomax Marketplace](https://kunomaxagent.com/marketplace) — instead of a
+[Kunomax Marketplace](https://kunomax.cc.cd/marketplace) — instead of a
 tag-derived guess. This is generic: any tap that ships the file gets real
 categorization, no Kunomax-side changes required.
 

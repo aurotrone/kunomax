@@ -24,16 +24,16 @@ Nemotron 3 Ultra was free on [Nous Portal](https://portal.nousresearch.com) for 
 On macOS/Linux/WSL2/Android, run
 
 ```bash
-curl -fsSL https://kunomaxagent.com/install.sh | bash
+curl -fsSL https://kunomax.cc.cd/install.sh | bash
 ```
 
 On Windows, run
 
 ```powershell
-iex (irm https://kunomaxagent.com/install.ps1)
+iex (irm https://kunomax.cc.cd/install.ps1)
 ```
 
-Prefer to review first? Download [`install.sh`](https://kunomaxagent.com/install.sh), inspect it, then run it. You can also use the [Desktop App](../user-guide/desktop.md) and pick OpenRouter during its setup.
+Prefer to review first? Download [`install.sh`](https://kunomax.cc.cd/install.sh), inspect it, then run it. You can also use the [Desktop App](../user-guide/desktop.md) and pick OpenRouter during its setup.
 
 ### 2. Add your OpenRouter key
 

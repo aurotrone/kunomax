@@ -34,10 +34,10 @@ const notice = (overrides: Record<string, unknown> = {}) => ({
 
 describe('editorial links', () => {
   it.each([
-    'https://kunomaxagent.com/blog',
+    'https://kunomax.cc.cd/blog',
     'https://www.nousresearch.com/blog',
-    'https://kunomaxagent.com/blog/guide',
-    'https://docs.kunomaxagent.com/guide',
+    'https://kunomax.cc.cd/blog/guide',
+    'https://docs.kunomax.cc.cd/guide',
     'https://x.com/nousresearch',
     'https://twitter.com/nousresearch',
     'https://github.com/NousResearch',
@@ -51,21 +51,21 @@ describe('editorial links', () => {
     'javascript:alert(1)',
     'data:text/html,<script>alert(1)</script>',
     'http://nousresearch.com/blog',
-    'https://user:pass@kunomaxagent.com/blog',
-    'https://kunomaxagent.com.evil.example/blog',
+    'https://user:pass@kunomax.cc.cd/blog',
+    'https://kunomax.cc.cd.evil.example/blog',
     'https://github.com.evil.example/NousResearch',
     'https://evil.example/kunomax',
     'https://constructor/x',
     'https://__proto__/x',
-    'https://kunomaxagent.com:8443/',
-    '//kunomaxagent.com/blog',
+    'https://kunomax.cc.cd:8443/',
+    '//kunomax.cc.cd/blog',
     'not a url'
   ])('refuses %s', url => {
     expect(sanitizeEditorialNoticeUrl(url)).toBeNull()
   })
 
   it('keeps sanitizePortalNoticeUrl strictly Portal-only for the #167739 notices', () => {
-    expect(sanitizePortalNoticeUrl('https://kunomaxagent.com/blog/guide')).toBeNull()
+    expect(sanitizePortalNoticeUrl('https://kunomax.cc.cd/blog/guide')).toBeNull()
   })
 })
 
@@ -113,7 +113,7 @@ describe('sanitizing a delivery', () => {
     })
     expect(
       sanitizeEditorialNotice(
-        notice({ cta: { destination: 'https://kunomaxagent.com/blog/guide', external: true, label: 'Read' } })
+        notice({ cta: { destination: 'https://kunomax.cc.cd/blog/guide', external: true, label: 'Read' } })
       )?.cta
     ).toMatchObject({ external: true })
   })

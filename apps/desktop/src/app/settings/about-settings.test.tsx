@@ -152,7 +152,7 @@ describe('AboutSettings', (): void => {
   })
 
   it('hides the Kunomax Cloud backend update card and never checks it', (): void => {
-    $connection.set({ ...connection('remote'), baseUrl: 'https://lab.agents.kunomaxagent.com', remoteKind: 'cloud' })
+    $connection.set({ ...connection('remote'), baseUrl: 'https://lab.agents.kunomax.cc.cd', remoteKind: 'cloud' })
     render(<AboutSettings />)
 
     expect(screen.getByText(en.updates.latestBody)).toBeTruthy()
@@ -241,7 +241,7 @@ describe('AboutSettings', (): void => {
     expect(screen.queryByRole('button', { name: about.stable })).toBeNull()
     expect(screen.queryByRole('button', { name: about.main })).toBeNull()
     expect(screen.getByRole('link', { name: about.downloadCanary }).getAttribute('href')).toBe(
-      'https://assets.kunomaxagent.com/releases/canary/index.html'
+      'https://assets.kunomax.cc.cd/releases/canary/index.html'
     )
   })
 
@@ -264,9 +264,9 @@ describe('AboutSettings', (): void => {
       expect(screen.getByText(en.updates.channels.stable)).toBeTruthy()
       expect(screen.getByText(about.packagedStableDescription)).toBeTruthy()
       const canaryLink = screen.getByRole('link', { name: about.downloadCanary })
-      expect(canaryLink.getAttribute('href')).toBe('https://assets.kunomaxagent.com/releases/canary/index.html')
+      expect(canaryLink.getAttribute('href')).toBe('https://assets.kunomax.cc.cd/releases/canary/index.html')
       fireEvent.click(canaryLink)
-      expect(openExternal).toHaveBeenCalledWith('https://assets.kunomaxagent.com/releases/canary/index.html')
+      expect(openExternal).toHaveBeenCalledWith('https://assets.kunomax.cc.cd/releases/canary/index.html')
 
       $desktopVersion.set({
         ...$desktopVersion.get()!,
@@ -282,11 +282,11 @@ describe('AboutSettings', (): void => {
       expect(screen.queryByRole('link', { name: about.downloadCanary })).toBeNull()
       const storeCanaryLink = screen.getByRole('link', { name: about.aboutCanary })
       expect(storeCanaryLink.getAttribute('href')).toBe(
-        'https://kunomaxagent.com/docs/getting-started/updating#canary-nightly-builds'
+        'https://kunomax.cc.cd/docs/getting-started/updating#canary-nightly-builds'
       )
       fireEvent.click(storeCanaryLink)
       expect(openExternal).toHaveBeenCalledWith(
-        'https://kunomaxagent.com/docs/getting-started/updating#canary-nightly-builds'
+        'https://kunomax.cc.cd/docs/getting-started/updating#canary-nightly-builds'
       )
 
       $desktopVersion.set({
@@ -301,9 +301,9 @@ describe('AboutSettings', (): void => {
       expect(screen.getByText(en.updates.channels.canary)).toBeTruthy()
       expect(screen.getByText(about.packagedCanaryDescription)).toBeTruthy()
       const stableLink = screen.getByRole('link', { name: about.downloadStable })
-      expect(stableLink.getAttribute('href')).toBe('https://kunomaxagent.com/')
+      expect(stableLink.getAttribute('href')).toBe('https://kunomax.cc.cd/')
       fireEvent.click(stableLink)
-      expect(openExternal).toHaveBeenCalledWith('https://kunomaxagent.com/')
+      expect(openExternal).toHaveBeenCalledWith('https://kunomax.cc.cd/')
 
       $desktopVersion.set({
         ...$desktopVersion.get()!,
@@ -317,9 +317,9 @@ describe('AboutSettings', (): void => {
       expect(screen.getByText('beta')).toBeTruthy()
       expect(screen.getByText(about.packagedChannelDescription('beta'))).toBeTruthy()
       const customStableLink = screen.getByRole('link', { name: about.downloadStable })
-      expect(customStableLink.getAttribute('href')).toBe('https://kunomaxagent.com/')
+      expect(customStableLink.getAttribute('href')).toBe('https://kunomax.cc.cd/')
       fireEvent.click(customStableLink)
-      expect(openExternal).toHaveBeenLastCalledWith('https://kunomaxagent.com/')
+      expect(openExternal).toHaveBeenLastCalledWith('https://kunomax.cc.cd/')
       expect(setUpdateChannel).not.toHaveBeenCalled()
     } finally {
       vi.unstubAllGlobals()
@@ -398,7 +398,7 @@ describe('AboutSettings', (): void => {
     const FLEET = [
       { id: 'studio', kind: 'remote', label: 'Studio box', tokenPreview: null, tokenSet: true, url: 'http://studio:9119' },
       { id: 'local', kind: 'local', label: 'This device', tokenPreview: null, tokenSet: false },
-      { id: 'lab', kind: 'cloud', label: 'Cloud box', tokenPreview: null, tokenSet: true, url: 'https://lab.agents.kunomaxagent.com' }
+      { id: 'lab', kind: 'cloud', label: 'Cloud box', tokenPreview: null, tokenSet: true, url: 'https://lab.agents.kunomax.cc.cd' }
     ]
 
     const rowTitles = (container: HTMLElement) =>
@@ -428,7 +428,7 @@ describe('AboutSettings', (): void => {
       // The window moves to another machine: the list keeps its order, only the tag moves.
       $connection.set({
         ...connection('remote'),
-        baseUrl: 'https://lab.agents.kunomaxagent.com',
+        baseUrl: 'https://lab.agents.kunomax.cc.cd',
         connectionId: 'lab',
         remoteKind: 'cloud'
       })

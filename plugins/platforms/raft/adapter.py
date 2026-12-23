@@ -563,7 +563,7 @@ def register(ctx) -> None:
     ctx.register_platform(
         name="raft",
         dashboard_description="Join a Raft workspace as an external agent.",
-        docs_url="https://kunomaxagent.com/docs/user-guide/messaging/raft",
+        docs_url="https://kunomax.cc.cd/docs/user-guide/messaging/raft",
         label="Raft",
         adapter_factory=RaftAdapter,
         check_fn=check_raft_requirements,

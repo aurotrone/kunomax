@@ -259,7 +259,7 @@
           "id": "kunomax-1",
           "kind": "cloud",
           "label": "Kunomax 1",
-          "url": "https://a1.agents.kunomaxagent.com",
+          "url": "https://a1.agents.kunomax.cc.cd",
           "authMode": "oauth",
           "org": "team-a",
           "cloudAccountId": "user-1:org-a",
@@ -270,7 +270,7 @@
           "id": "by-hand",
           "kind": "cloud",
           "label": "By hand",
-          "url": "https://a2.agents.kunomaxagent.com",
+          "url": "https://a2.agents.kunomax.cc.cd",
           "authMode": "oauth",
           "cloudAccountId": "user-1:org-a",
           "cloudMachineId": "agt_2",
@@ -280,7 +280,7 @@
           "id": "half",
           "kind": "cloud",
           "label": "Half link",
-          "url": "https://a3.agents.kunomaxagent.com",
+          "url": "https://a3.agents.kunomax.cc.cd",
           "authMode": "oauth",
           "cloudAccountId": "user-1:org-a",
           "autoDiscovered": true
@@ -810,7 +810,7 @@
           "id": "kunomax-1",
           "kind": "cloud",
           "label": "Kunomax 1",
-          "url": "https://a1.agents.kunomaxagent.com",
+          "url": "https://a1.agents.kunomax.cc.cd",
           "authMode": "oauth",
           "org": "team-a",
           "cloudAccountId": "user-1:org-a",
@@ -821,7 +821,7 @@
           "id": "by-hand",
           "kind": "cloud",
           "label": "By hand",
-          "url": "https://a2.agents.kunomaxagent.com",
+          "url": "https://a2.agents.kunomax.cc.cd",
           "authMode": "oauth",
           "cloudAccountId": "user-1:org-a",
           "cloudMachineId": "agt_2"
@@ -830,7 +830,7 @@
           "id": "half",
           "kind": "cloud",
           "label": "Half link",
-          "url": "https://a3.agents.kunomaxagent.com",
+          "url": "https://a3.agents.kunomax.cc.cd",
           "authMode": "oauth"
         }
       ]

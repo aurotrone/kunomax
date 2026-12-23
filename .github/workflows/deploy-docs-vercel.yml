@@ -1,7 +1,7 @@
 name: Deploy Docs (Vercel)
 
 # Uploads apps/docs as the production deployment of the kunomax-docs Vercel project, which
-# kunomaxagent.com serves at /docs, and lets Vercel build it. Vercel hands its own builds the
+# kunomax.cc.cd serves at /docs, and lets Vercel build it. Vercel hands its own builds the
 # microfrontends routing from kunomax-portal; a CI token cannot read that routing through the API.
 # The upload has no Git history, so pages show no "last updated" date.
 
@@ -69,7 +69,7 @@ jobs:
       - name: Check production serves the deployment
         env:
           DEPLOYMENT_ID: ${{ steps.deploy.outputs.id }}
-          PAGE_URL: https://kunomaxagent.com/docs/getting-started/installation
+          PAGE_URL: https://kunomax.cc.cd/docs/getting-started/installation
           PAGE_MARKER: '<title>Install Kunomax Agent'
         run: |
           current=$(curl -fsS -H "Authorization: Bearer $VERCEL_TOKEN" \

@@ -205,7 +205,7 @@ jobs:
                 # Use the mirror only as a freshness floor, never as input to Pages.
                 mirror="$tmpdir/mirror.json"
                 if curl -fsSL --compressed --max-time 45 \
-                  "https://assets.kunomaxagent.com/api/skills-index.json" -o "$mirror" && \
+                  "https://assets.kunomax.cc.cd/api/skills-index.json" -o "$mirror" && \
                   INDEX_PATH="$mirror" validate_index; then
                   min_generated_at="$(jq -r .generated_at "$mirror")"
                 fi
@@ -220,7 +220,7 @@ jobs:
 
           echo "Downloading currently live skills index"
           if curl -fsSL --retry 3 --retry-delay 5 \
-            "https://kunomaxagent.com/docs/api/skills-index.json" \
+            "https://kunomax.cc.cd/docs/api/skills-index.json" \
             -o "$INDEX_PATH" && validate_index; then
             exit 0
           fi
@@ -268,7 +268,7 @@ jobs:
           mkdir -p _site/docs
           cp -r apps/docs/out/* _site/docs/
           # llms.txt / llms-full.txt are also published at the site root
-          # (https://kunomaxagent.com/llms.txt) because some
+          # (https://kunomax.cc.cd/llms.txt) because some
           # agents and IDE plugins probe the classic root-level path rather
           # than /docs/llms.txt. Same file, two URLs, one source of truth.
           if [ -f apps/docs/out/llms.txt ]; then

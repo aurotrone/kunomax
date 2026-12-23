@@ -82,8 +82,8 @@ class TestPackagedChannelRefusalHints:
         assert "Kunomax Agent Canary" in message
         assert "kunomax-canary" in message
         assert "nightly preview builds" in message
-        assert "https://assets.kunomaxagent.com/releases/canary/index.html" in message
-        assert "kunomaxagent.com/docs/getting-started/updating#canary-nightly-builds" not in message
+        assert "https://assets.kunomax.cc.cd/releases/canary/index.html" in message
+        assert "kunomax.cc.cd/docs/getting-started/updating#canary-nightly-builds" not in message
         assert cfg.read_bytes() == before
 
     @pytest.mark.parametrize(
@@ -123,8 +123,8 @@ class TestPackagedChannelRefusalHints:
         assert message.startswith(f"channels don't apply here; updates are owned by {expected_owner}\n")
         assert "Microsoft Store" in message
         assert "side by side" in message
-        assert "https://kunomaxagent.com/docs/getting-started/updating#canary-nightly-builds" in message
-        assert "assets.kunomaxagent.com" not in message
+        assert "https://kunomax.cc.cd/docs/getting-started/updating#canary-nightly-builds" in message
+        assert "assets.kunomax.cc.cd" not in message
         assert cfg.read_bytes() == before
 
     @pytest.mark.parametrize("mechanism", ["electron-updater", "app-installer", "external"])
@@ -158,8 +158,8 @@ class TestPackagedChannelRefusalHints:
         assert "kunomax-canary" in message
         assert "macOS/Windows" in message
         assert "Linux" in message
-        assert "https://kunomaxagent.com/" in message
-        assert "assets.kunomaxagent.com" not in message
+        assert "https://kunomax.cc.cd/" in message
+        assert "assets.kunomax.cc.cd" not in message
         assert cfg.read_bytes() == before
 
     def test_packaged_custom_channel_bundle_refuses_with_stable_hint(self, tmp_path, monkeypatch):
@@ -199,8 +199,8 @@ class TestPackagedChannelRefusalHints:
         assert message.startswith("channels don't apply here; updates are owned by desktop-app\n")
         assert "r2-preview" in message
         assert "side by side" in message
-        assert "https://kunomaxagent.com/" in message
-        assert "assets.kunomaxagent.com" not in message
+        assert "https://kunomax.cc.cd/" in message
+        assert "assets.kunomax.cc.cd" not in message
         assert cfg.read_bytes() == before
 
     def test_packaged_stable_branded_custom_channel_does_not_promise_side_by_side_stable(
@@ -244,8 +244,8 @@ class TestPackagedChannelRefusalHints:
         assert "shares the Stable" in message
         assert "side-by-side" not in message
         assert "side by side" not in message
-        assert "https://kunomaxagent.com/" in message
-        assert "assets.kunomaxagent.com" not in message
+        assert "https://kunomax.cc.cd/" in message
+        assert "assets.kunomax.cc.cd" not in message
         assert cfg.read_bytes() == before
 
     def test_packaged_custom_channel_without_identity_avoids_side_by_side_claim(
@@ -276,7 +276,7 @@ class TestPackagedChannelRefusalHints:
         assert "r2-minimal" in message
         assert "side-by-side" not in message
         assert "side by side" not in message
-        assert "https://kunomaxagent.com/" in message
+        assert "https://kunomax.cc.cd/" in message
         assert cfg.read_bytes() == before
 
     def test_malformed_channel_build_bundle_falls_back_to_plain_refusal(self, tmp_path, monkeypatch):
@@ -610,8 +610,8 @@ class TestPackagedChannelRefusalCLI:
                     "tag": "v1.0.0",
                 },
                 "canary",
-                "https://assets.kunomaxagent.com/releases/canary/index.html",
-                "kunomaxagent.com/docs/getting-started/updating#canary-nightly-builds",
+                "https://assets.kunomax.cc.cd/releases/canary/index.html",
+                "kunomax.cc.cd/docs/getting-started/updating#canary-nightly-builds",
             ),
             (
                 {
@@ -622,8 +622,8 @@ class TestPackagedChannelRefusalCLI:
                     "tag": "v1.0.0",
                 },
                 "canary",
-                "https://kunomaxagent.com/docs/getting-started/updating#canary-nightly-builds",
-                "assets.kunomaxagent.com",
+                "https://kunomax.cc.cd/docs/getting-started/updating#canary-nightly-builds",
+                "assets.kunomax.cc.cd",
             ),
             (
                 {
@@ -634,8 +634,8 @@ class TestPackagedChannelRefusalCLI:
                     "tag": "canary.20261208T064730Z-v1.0.0",
                 },
                 "stable",
-                "https://kunomaxagent.com/",
-                "assets.kunomaxagent.com",
+                "https://kunomax.cc.cd/",
+                "assets.kunomax.cc.cd",
             ),
             (
                 {

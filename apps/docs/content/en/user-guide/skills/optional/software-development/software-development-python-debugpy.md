@@ -161,7 +161,7 @@ For long-lived processes: Kunomax gateway, tui_gateway, a daemon, a process that
 
 For Kunomax, use a separate development checkout and data home, not a live
 production generation. Follow the
-[PM developer workflow](https://kunomaxagent.com/docs/reference/package-management#developer-workflow)
+[PM developer workflow](https://kunomax.cc.cd/docs/reference/package-management#developer-workflow)
 and activate that checkout — PowerShell: `. .\activate.ps1`. The declared `dev`
 extra includes debugpy, which PM activation does not sync (`all` excludes it).
 Through `terminal`, build a fresh, caller-owned debug/test environment with the

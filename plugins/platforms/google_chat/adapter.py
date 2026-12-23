@@ -1929,7 +1929,7 @@ def register(ctx) -> None:
     ctx.register_platform(
         name="google_chat",
         dashboard_description="Connect Kunomax to Google Chat via Cloud Pub/Sub.",
-        docs_url="https://kunomaxagent.com/docs/user-guide/messaging/google_chat",
+        docs_url="https://kunomax.cc.cd/docs/user-guide/messaging/google_chat",
         label="Google Chat",
         adapter_factory=lambda cfg: GoogleChatAdapter(cfg),
         check_fn=_check_for_registry,

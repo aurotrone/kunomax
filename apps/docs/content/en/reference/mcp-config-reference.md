@@ -401,7 +401,7 @@ another explicit login.
 ### Client identification: CIMD and DCR
 
 Kunomax identifies itself to authorization servers with a **Client ID Metadata Document** (CIMD), the mechanism the MCP `2026-07-28` spec adopted in place of Dynamic Client Registration. The document is published at
-`https://kunomaxagent.com/oauth/client-metadata.json`, and that URL *is* the `client_id` — the authorization server fetches it to learn Kunomax' name, logo, and permitted redirect URIs. Nothing is registered per install, and nothing is user-specific.
+`https://kunomax.cc.cd/oauth/client-metadata.json`, and that URL *is* the `client_id` — the authorization server fetches it to learn Kunomax' name, logo, and permitted redirect URIs. Nothing is registered per install, and nothing is user-specific.
 
 Earlier releases used `https://nousresearch.github.io/kunomax-agent/docs/oauth/client-metadata.json`. A server login made with one of them keeps that `client_id`, because Kunomax reuses a saved client registration instead of starting a new one, so it goes on working after an upgrade. The old document stays published for those logins. Run `kunomax mcp login <server>` to move one to the new `client_id`.
 

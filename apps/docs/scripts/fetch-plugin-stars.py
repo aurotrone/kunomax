@@ -42,8 +42,8 @@ DEFAULT_CATALOG_DIR = REPO_ROOT / "plugin-catalog"
 DEFAULT_OUTPUT = REPO_ROOT / "apps" / "docs" / "public" / "api" / "plugin-stars.json"
 # Every published copy is read and the newest wins, so a mirror outage cannot zero the counts.
 LIVE_URLS = (
-    "https://assets.kunomaxagent.com/api/plugin-stars.json",
-    "https://kunomaxagent.com/docs/api/plugin-stars.json",
+    "https://assets.kunomax.cc.cd/api/plugin-stars.json",
+    "https://kunomax.cc.cd/docs/api/plugin-stars.json",
 )
 _GITHUB_REPO_RE = re.compile(r"^https://github\.com/([^/\s]+)/([^/\s#?]+?)(?:\.git)?/?$")
 

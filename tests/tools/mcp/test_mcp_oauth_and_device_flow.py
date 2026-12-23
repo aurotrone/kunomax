@@ -299,7 +299,7 @@ def test_oauth_vendor_helpers_and_cimd_url_validation() -> None:
     assert google_offline_access_params(
         SimpleNamespace(oauth_metadata=SimpleNamespace(issuer="https://other.example"))
     ) == {}
-    assert _is_valid_cimd_url("https://kunomaxagent.com/oauth/client.json") is True
+    assert _is_valid_cimd_url("https://kunomax.cc.cd/oauth/client.json") is True
     assert _is_valid_cimd_url("http://insecure.example/client.json") is False
     assert metadata_issued_by_origin(
         SimpleNamespace(issuer="https://as.example"),

@@ -49,7 +49,7 @@ PHASE="all"
 UPDATE_METHOD=""
 INSTALL_REF=""
 UPDATE_REF=""
-DMG_URL="https://assets.kunomaxagent.com/Kunomax-Setup.dmg"
+DMG_URL="https://assets.kunomax.cc.cd/Kunomax-Setup.dmg"
 while [ "$#" -gt 0 ]; do
   case "$1" in
     --phase)

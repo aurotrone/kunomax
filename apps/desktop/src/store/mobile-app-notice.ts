@@ -28,7 +28,7 @@ import { $freeTierSignIn } from '@/store/free-tier-sign-in'
 import { $activeGatewayRoute, $gateway, activeGatewayRoute } from '@/store/gateway'
 import { $connection } from '@/store/session'
 
-export const KUNOMAX_MOBILE_URL = 'https://kunomaxagent.com/mobile'
+export const KUNOMAX_MOBILE_URL = 'https://kunomax.cc.cd/mobile'
 
 type PlanVerdict = 'free' | 'paid' | 'unknown'
 

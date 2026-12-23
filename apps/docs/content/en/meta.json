@@ -2,7 +2,7 @@
   "title": "Kunomax Agent",
   "pages": [
     "user-stories",
-    "external:[Browse the Marketplace](https://kunomaxagent.com/marketplace)",
+    "external:[Browse the Marketplace](https://kunomax.cc.cd/marketplace)",
     "getting-started",
     "user-guide",
     "user-guide/features",
@@ -11,6 +11,6 @@
     "guides",
     "developer-guide",
     "reference",
-    "external:[Compare Kunomax Agent](https://kunomaxagent.com/compare)"
+    "external:[Compare Kunomax Agent](https://kunomax.cc.cd/compare)"
   ]
 }

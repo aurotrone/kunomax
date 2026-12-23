@@ -2327,7 +2327,7 @@ display:
 #   shared_metrics:
 #     enabled: false
 #     send: false
-#     # endpoint: https://telemetry.kunomaxagent.com/v1/telemetry
+#     # endpoint: https://telemetry.kunomax.cc.cd/v1/telemetry
 
 
 # =============================================================================
@@ -2472,7 +2472,7 @@ updates:
 #     are skipped with a startup warning (never a silent clobber)
 #   - a source's override_existing lets it beat .env/shell values, but
 #     never another secret source's claim
-# Docs: https://kunomaxagent.com/docs/user-guide/secrets/
+# Docs: https://kunomax.cc.cd/docs/user-guide/secrets/
 #
 # secrets:
 #   # Optional explicit ordering of enabled sources.
