@@ -1,4 +1,4 @@
-"""Registry entries stay readable across the authority-lease marker (HERMES 37.12).
+"""Registry entries stay readable across the authority-lease marker (KUNOMAX 37.12).
 
 A tracked claim with no stored session id writes nothing: one empty-id entry made every strict
 reader raise (guards, claims, its own owner's release) until removed by hand. The authority marker
