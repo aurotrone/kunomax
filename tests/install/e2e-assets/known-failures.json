@@ -41,11 +41,11 @@
     "errors": ["^Native update did not automatically relaunch the new package$"],
     "log": "waiter",
     "signatures": [
-      "\\[kunomax-relaunch-[A-Za-z0-9]+\\] pid=[0-9]+ start: parent={{oldPid}} identity=NousResearch\\.KunomaxBundled timeout=[0-9]+s staged=NousResearch\\.KunomaxBundled_[0-9.]+_(?:x64|arm64)__e60prshbsznhj",
-      "\\[kunomax-relaunch-[A-Za-z0-9]+\\] pid=[0-9]+ ready: from=2026\\.8299\\.1770\\.0 family=NousResearch\\.KunomaxBundled_e60prshbsznhj app=KunomaxBundled",
-      "\\[kunomax-relaunch-[A-Za-z0-9]+\\] pid=[0-9]+ register attempt=1 options=None fullName=NousResearch\\.KunomaxBundled_[0-9.]+_(?:x64|arm64)__e60prshbsznhj hr=0x80073D02 ",
-      "\\[kunomax-relaunch-[A-Za-z0-9]+\\] pid=[0-9]+ error 0x80073D02: Unable to install because the following apps need to be closed NousResearch\\.KunomaxBundled_2026\\.8299\\.1770\\.0_(?:x64|arm64)__e60prshbsznhj\\.",
-      {"log": "appx", "pattern": " 419 Error error 0x80073D02: Unable to install because the following apps need to be closed NousResearch\\.KunomaxBundled_2026\\.8299\\.1770\\.0_(?:x64|arm64)__e60prshbsznhj\\."}
+      "\\[kunomax-relaunch-[A-Za-z0-9]+\\] pid=[0-9]+ start: parent={{oldPid}} identity=KunomaxAgent\\.KunomaxBundled timeout=[0-9]+s staged=KunomaxAgent\\.KunomaxBundled_[0-9.]+_(?:x64|arm64)__e60prshbsznhj",
+      "\\[kunomax-relaunch-[A-Za-z0-9]+\\] pid=[0-9]+ ready: from=2026\\.8299\\.1770\\.0 family=KunomaxAgent\\.KunomaxBundled_e60prshbsznhj app=KunomaxBundled",
+      "\\[kunomax-relaunch-[A-Za-z0-9]+\\] pid=[0-9]+ register attempt=1 options=None fullName=KunomaxAgent\\.KunomaxBundled_[0-9.]+_(?:x64|arm64)__e60prshbsznhj hr=0x80073D02 ",
+      "\\[kunomax-relaunch-[A-Za-z0-9]+\\] pid=[0-9]+ error 0x80073D02: Unable to install because the following apps need to be closed KunomaxAgent\\.KunomaxBundled_2026\\.8299\\.1770\\.0_(?:x64|arm64)__e60prshbsznhj\\.",
+      {"log": "appx", "pattern": " 419 Error error 0x80073D02: Unable to install because the following apps need to be closed KunomaxAgent\\.KunomaxBundled_2026\\.8299\\.1770\\.0_(?:x64|arm64)__e60prshbsznhj\\."}
     ],
     "absent": [
       "register attempt=[2-9]",

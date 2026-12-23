@@ -1,4 +1,4 @@
-"""Which registry holders fence a Bot Chat DM, and what the refusal says (HERMES 37.12).
+"""Which registry holders fence a Bot Chat DM, and what the refusal says (KUNOMAX 37.12).
 
 An idle, attached authority-era Desktop pane holds its lease on a still-legacy Bot Chat for as long
 as the window stays open; it re-checks the canonical ledger every turn and serializes on the durable
