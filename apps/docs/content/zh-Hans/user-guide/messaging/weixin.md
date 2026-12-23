@@ -8,7 +8,7 @@ description: "Weixin（个人微信）已移出 Kunomax 核心，改为默认安
 
 Kunomax 通过腾讯的 **iLink Bot API** 连接[微信](https://weixin.qq.com/)个人账号。这与企业微信（WeCom）不同；企业微信请参阅 [WeCom 适配器](./wecom.md)。
 
-Weixin 网关平台已不再属于 Kunomax 核心，而是作为 [NousResearch/kunomax-official-plugins](https://github.com/NousResearch/kunomax-official-plugins/tree/main/weixin) 中的官方 `weixin` 插件发布，由 Kunomax 维护。访问策略、媒体、context token 和故障排查等完整指南见插件仓库。
+Weixin 网关平台已不再属于 Kunomax 核心，而是作为 [NousResearch/kunomax-official-plugins](https://github.com/aurotrone/kunomax-official-plugins/tree/main/weixin) 中的官方 `weixin` 插件发布，由 Kunomax 维护。访问策略、媒体、context token 和故障排查等完整指南见插件仓库。
 
 ## 安装
 

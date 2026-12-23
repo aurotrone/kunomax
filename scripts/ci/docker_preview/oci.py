@@ -27,9 +27,9 @@ VARIANTS = ("slim", "desktop")
 LABEL_REVISION = "org.opencontainers.image.revision"
 LABEL_SOURCE = "org.opencontainers.image.source"
 LABEL_VERSION = "org.opencontainers.image.version"
-LABEL_PR = "com.nousresearch.kunomax-agent.preview.pr"
-LABEL_VARIANT = "com.nousresearch.kunomax-agent.preview.variant"
-LABEL_BASE = "com.nousresearch.kunomax-agent.preview.base"
+LABEL_PR = "com.kunomaxagent.kunomax-agent.preview.pr"
+LABEL_VARIANT = "com.kunomaxagent.kunomax-agent.preview.variant"
+LABEL_BASE = "com.kunomaxagent.kunomax-agent.preview.base"
 
 OCI_INDEX = "application/vnd.oci.image.index.v1+json"
 OCI_MANIFEST = "application/vnd.oci.image.manifest.v1+json"

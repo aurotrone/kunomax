@@ -95,7 +95,7 @@ class TestLoadKunomaxIndex:
         def fake_get(url, *args, **kwargs):
             asked.append(httpx.URL(url).host)
             resp = MagicMock()
-            if url.startswith("https://kunomax-assets.nousresearch.com/"):
+            if url.startswith("https://assets.kunomaxagent.com/"):
                 resp.status_code = mirror_answer if isinstance(mirror_answer, int) else 200
                 if isinstance(mirror_answer, Exception):
                     resp.json.side_effect = mirror_answer
@@ -109,7 +109,7 @@ class TestLoadKunomaxIndex:
         monkeypatch.setattr("tools.skills_hub._ssrf_safe_http_get", fake_get)
 
         assert _load_kunomax_index() == {"skills": [{"name": "from-docs"}]}
-        assert asked == ["kunomax-assets.nousresearch.com", "kunomax-agent.nousresearch.com"]
+        assert asked == ["assets.kunomaxagent.com", "kunomaxagent.com"]
 
     def test_stalled_hosts_share_one_fetch_allowance(self, monkeypatch, tmp_path):
         """Both hosts stalling must not outlast the single-URL 15s wait: search runs in a 30s fan-out."""

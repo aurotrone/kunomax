@@ -55,4 +55,4 @@ def test_an_unreadable_launcher_name_falls_back_to_the_stable_alias(store, monke
 
     monkeypatch.setattr(environments, "cli_command_name", broken_manifest)
     monkeypatch.setattr(gateway_windows_store, "_alias_name", _READ_ALIAS_NAME)
-    assert gateway_windows_store.own_alias(PYTHON) == rf"{ALIASES}\NousResearchInc.KunomaxAgent_sznbd6dv1j3v4\kunomax.exe"
+    assert gateway_windows_store.own_alias(PYTHON) == rf"{ALIASES}\KunomaxAgentInc.KunomaxAgent_sznbd6dv1j3v4\kunomax.exe"

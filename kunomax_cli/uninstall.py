@@ -299,12 +299,12 @@ def _remove_systemd_gateway() -> bool:
 
 
 # Both gateway LaunchAgent naming schemes: the current ``ai.kunomax.gateway*``
-# label and the ``io.nousresearch.kunomax-agent.gateway*`` label older builds
+# label and the ``io.kunomaxagent.gateway*`` label older builds
 # installed. An uninstall must sweep BOTH — a stale agent keeps respawning the
 # gateway after the code tree is gone (#62209).
 _LAUNCHD_GATEWAY_PLIST_PATTERNS = (
     "ai.kunomax.gateway*.plist",
-    "io.nousresearch.kunomax-agent.gateway*.plist",
+    "io.kunomaxagent.gateway*.plist",
 )
 
 
@@ -1110,9 +1110,9 @@ def _macos_cache_leftover_dirs() -> list[Path]:
     caches = Path.home() / "Library" / "Caches"
     return [
         caches / "Kunomax",
-        caches / "com.nousresearch.kunomax",
+        caches / "com.kunomaxagent.kunomax",
         caches / "kunomax-setup",
-        caches / "com.nousresearch.kunomax.setup",
+        caches / "com.kunomaxagent.kunomax.setup",
     ]
 
 
@@ -1329,8 +1329,8 @@ def _perform_uninstall(
 
 
 _REINSTALL_HINT = {
-    True: "  iex (irm https://kunomax-agent.nousresearch.com/install.ps1)",
-    False: "  curl -fsSL https://kunomax-agent.nousresearch.com/install.sh | bash"}
+    True: "  iex (irm https://kunomaxagent.com/install.ps1)",
+    False: "  curl -fsSL https://kunomaxagent.com/install.sh | bash"}
 # windows -> [(line, color or None)]
 _RELOAD_HINT = {
     True: [("Open a new terminal (PowerShell / Windows Terminal) to pick up", Colors.YELLOW),

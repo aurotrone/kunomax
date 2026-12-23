@@ -34,7 +34,7 @@ const notice = (overrides: Record<string, unknown> = {}) => ({
 
 describe('editorial links', () => {
   it.each([
-    'https://nousresearch.com/blog',
+    'https://kunomaxagent.com/blog',
     'https://www.nousresearch.com/blog',
     'https://kunomaxagent.com/blog/guide',
     'https://docs.kunomaxagent.com/guide',
@@ -52,12 +52,12 @@ describe('editorial links', () => {
     'data:text/html,<script>alert(1)</script>',
     'http://nousresearch.com/blog',
     'https://user:pass@kunomaxagent.com/blog',
-    'https://nousresearch.com.evil.example/blog',
+    'https://kunomaxagent.com.evil.example/blog',
     'https://github.com.evil.example/NousResearch',
     'https://evil.example/kunomax',
     'https://constructor/x',
     'https://__proto__/x',
-    'https://nousresearch.com:8443/',
+    'https://kunomaxagent.com:8443/',
     '//kunomaxagent.com/blog',
     'not a url'
   ])('refuses %s', url => {

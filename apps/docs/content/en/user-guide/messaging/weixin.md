@@ -8,7 +8,7 @@ description: "Weixin (personal WeChat) moved out of Kunomax core into the offici
 
 Kunomax connects to [WeChat](https://weixin.qq.com/) (微信) personal accounts through Tencent's **iLink Bot API**. This is not WeCom (Enterprise WeChat); for that, see the [WeCom adapter](./wecom.md).
 
-The Weixin gateway platform is no longer part of Kunomax core. It ships as the official `weixin` plugin in [NousResearch/kunomax-official-plugins](https://github.com/NousResearch/kunomax-official-plugins/tree/main/weixin), maintained by Kunomax. The plugin repository has the full guide: access policies, media, context tokens and troubleshooting.
+The Weixin gateway platform is no longer part of Kunomax core. It ships as the official `weixin` plugin in [NousResearch/kunomax-official-plugins](https://github.com/aurotrone/kunomax-official-plugins/tree/main/weixin), maintained by Kunomax. The plugin repository has the full guide: access policies, media, context tokens and troubleshooting.
 
 ## Install
 

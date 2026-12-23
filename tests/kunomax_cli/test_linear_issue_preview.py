@@ -386,8 +386,8 @@ def test_connector_workspace_mismatch_is_404(monkeypatch):
 
 def test_workspace_match_is_case_insensitive(monkeypatch):
     _with_key(monkeypatch)
-    monkeypatch.setattr(lp, "_api_fetch", _Api({"*": _data(org="NousResearch")}))
-    assert lp.get_issue_preview("nousresearch", "HADESK-455")["workspace"] == "NousResearch"
+    monkeypatch.setattr(lp, "_api_fetch", _Api({"*": _data(org="aurotrone")}))
+    assert lp.get_issue_preview("aurotrone", "HADESK-455")["workspace"] == "aurotrone"
 
 
 # Answers whose issue can't be tied to a workspace: no organization, or no usable ``urlKey``.

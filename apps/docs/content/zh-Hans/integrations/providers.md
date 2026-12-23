@@ -157,7 +157,7 @@ kunomax plugins install github-copilot
 
 使用 `kunomax auth add copilot`（设备码登录）登录，或设置 `COPILOT_GITHUB_TOKEN`、`GH_TOKEN` 或 `GITHUB_TOKEN`。插件不再读取 `gh` CLI 或 Copilot CLI 的登录信息：如果你此前依赖它们，请运行 `kunomax auth add copilot`。
 
-安装、模型和环境变量说明：[github-copilot 插件文档](https://github.com/NousResearch/kunomax-labs-plugins/tree/main/github-copilot)。
+安装、模型和环境变量说明：[github-copilot 插件文档](https://github.com/aurotrone/kunomax-labs-plugins/tree/main/github-copilot)。
 
 ### 一等 API Key 提供商
 

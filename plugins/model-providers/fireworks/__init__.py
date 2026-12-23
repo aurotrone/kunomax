@@ -34,7 +34,7 @@ fireworks = FireworksProfile(
     # Attribution headers (canonical Kunomax set); via default_headers so they
     # survive switch_model and credential rotation.
     default_headers=LazyHeaders({
-        "HTTP-Referer": "https://kunomax-agent.nousresearch.com",
+        "HTTP-Referer": "https://kunomaxagent.com",
         "X-Title": "Kunomax Agent",
         "User-Agent": lambda: kunomax_user_agent("KunomaxAgent"),
     }),

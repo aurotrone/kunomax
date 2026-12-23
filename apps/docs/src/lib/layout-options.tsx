@@ -14,7 +14,7 @@ export function layoutOptions(locale: Locale): BaseLayoutProps {
       { text: navigationLabel('Skills', locale), url: MARKETPLACE_URL.skills, external: true },
       { text: navigationLabel('Plugins', locale), url: MARKETPLACE_URL.plugins, external: true },
       { text: navigationLabel('Download', locale), url: 'https://kunomaxagent.com/', external: true },
-      { text: navigationLabel('Discord', locale), url: 'https://discord.gg/NousResearch', external: true },
+      { text: navigationLabel('Discord', locale), url: 'https://github.com/aurotrone/kunomax', external: true },
     ],
     themeSwitch: { enabled: true },
   };

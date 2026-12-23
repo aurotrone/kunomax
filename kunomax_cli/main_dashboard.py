@@ -870,7 +870,7 @@ def _maybe_setup_dashboard_auth_interactively(args) -> None:
             "    kunomax dashboard register\n"
             "  It provisions a Nous Portal OAuth client and writes "
             "KUNOMAX_DASHBOARD_OAUTH_CLIENT_ID into ~/.kunomax/.env for you.\n"
-            "  Docs: https://kunomax-agent.nousresearch.com/docs/"
+            "  Docs: https://kunomaxagent.com/docs/"
             "user-guide/features/web-dashboard#authentication-gated-mode"
         )
         sys.exit(0)

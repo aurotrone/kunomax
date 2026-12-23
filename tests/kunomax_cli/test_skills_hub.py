@@ -944,7 +944,7 @@ def _stub_search(monkeypatch, results):
 
 @pytest.mark.parametrize("identifier", [
     "computer-use", "aurotrone/kunomax/skills/productivity/pdf",
-    "skills-sh/nousresearch/kunomax-agent/himalaya", "blender-bpy-enhanced"])
+    "skills-sh/ghcr.io/aurotrone/kunomax/himalaya", "blender-bpy-enhanced"])
 def test_install_by_name_resolves_to_the_skill_it_names(monkeypatch, tmp_path, identifier):
     """`kunomax skills install <bundled skill>` failed every time: the name resolved to a stranger's
     same-named hub skill or an ambiguity table, and this repo's own copy was rescanned as community

@@ -38,7 +38,7 @@ test('retired bundled skills redirect to their replacements in both languages', 
 });
 
 test('legacy articles move hosts, machine files stay put and articles negotiate Markdown', async () => {
-  const legacy = 'kunomax-agent.nousresearch.com';
+  const legacy = 'kunomaxagent.com';
   const article = '/docs/user-guide/cli';
   const request = (path, headers = {}) => proxy(new NextRequest(`https://${headers.host ?? 'kunomaxagent.com'}${path}`, { headers }));
   const moved = await request(`${article}?q=1`, { host: legacy });

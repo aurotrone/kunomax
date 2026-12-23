@@ -31,7 +31,7 @@ COMMIT = "0123456" + "a" * 33
 COMMIT_TAG = "commit.20261026T180000Z-v0.33.0"
 # What a pre-claim tree's tagless --commit Termux build stamps (build_deb.sh).
 LEGACY_DEB_VERSION = f"0.33.0+commit{COMMIT[:12]}"
-PUBLIC_BASE = "https://kunomax-assets.nousresearch.com"
+PUBLIC_BASE = "https://assets.kunomaxagent.com"
 
 
 def _load_render_module():
@@ -171,7 +171,7 @@ def test_legacy_commit_record_and_candidate_validation_round_trip(tmp_path):
     }
     msix = tmp_path / "KunomaxBundled-0.33.0-win-x64.msix"
     _write_msix(msix, arch="x64", version="0.33.0.0",
-                identity=f"NousResearch.KunomaxBundledCommit{COMMIT[:7]}", stamp=stamp)
+                identity=f"KunomaxAgent.KunomaxBundledCommit{COMMIT[:7]}", stamp=stamp)
     (tmp_path / "version-info-x64.json").write_text(json.dumps({"productVersion": "0.33.0"}), encoding="utf-8")
     out = tmp_path / "metadata-windows-x64.json"
 
@@ -181,7 +181,7 @@ def test_legacy_commit_record_and_candidate_validation_round_trip(tmp_path):
     assert row["legacyCommitBuild"] is True
     assert row["version"] == "0.33.0.0"
     assert row["executableVersion"] == "0.33.0"
-    assert row["identity"] == f"NousResearch.KunomaxBundledCommit{COMMIT[:7]}"
+    assert row["identity"] == f"KunomaxAgent.KunomaxBundledCommit{COMMIT[:7]}"
 
     # Stable or canary tags may never use legacy_commit_build.
     with pytest.raises(ValueError, match="Legacy commit build"):
@@ -201,7 +201,7 @@ def test_legacy_commit_record_and_candidate_validation_round_trip(tmp_path):
             },
             {
                 "platform": "macos", "arch": "arm64", "tag": COMMIT_TAG, "commit": COMMIT,
-                "identity": f"com.nousresearch.kunomax.bundled.commit.{COMMIT[:7]}",
+                "identity": f"com.kunomaxagent.kunomax.bundled.commit.{COMMIT[:7]}",
                 "teamId": "ABCDE12345", "version": "0.33.0", "legacyCommitBuild": True,
                 "artifact": {
                     "url": f"{PUBLIC_BASE}/releases/tag/{COMMIT_TAG}/KunomaxBundled-0.33.0-mac-arm64.zip",

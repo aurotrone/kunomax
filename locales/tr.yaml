@@ -3901,7 +3901,7 @@ tips:
   t279: "KUNOMAX_DEV=1, yerel geliştirme için container modu algılamasını atlar."
   t280: "Her MCP sunucusu, kunomax tools ile bağımsız olarak açılıp kapatılabilen kendi araç setini (mcp-servername) alır."
   t281: "Yapılandırmadaki MCP ${ENV_VAR} yer tutucuları sunucu başlatılırken çözümlenir — ~/.kunomax/.env içindeki değişkenler dahil."
-  t282: "Güvenilir depolardan (NousResearch) gelen skill'ler 'trusted' güvenlik düzeyi alır; topluluk skill'leri ek taramadan geçer."
+  t282: "Güvenilir depolardan (aurotrone) gelen skill'ler 'trusted' güvenlik düzeyi alır; topluluk skill'leri ek taramadan geçer."
   t283: "~/.kunomax/skills/.hub/quarantine/ konumundaki skill karantinası, güvenlik incelemesi bekleyen skill'leri tutar."
   t284: "/steer <prompt>, bir sonraki araç çağrısından sonra bir not enjekte eder — görev ortasında kesmeden yön verin."
   t285: "/goal <text>, kalıcı bir Ralph döngüsü hedefi belirler — bir hakem tamamlandı deyinceye dek Kunomax tur tur otomatik devam eder."

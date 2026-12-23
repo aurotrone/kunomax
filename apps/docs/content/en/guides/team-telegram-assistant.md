@@ -375,7 +375,7 @@ On a shared team bot, use Docker as the terminal backend so agent commands run i
 ```bash
 # In ~/.kunomax/.env
 TERMINAL_ENV=docker
-TERMINAL_DOCKER_IMAGE=nousresearch/kunomax-sandbox:desktop
+TERMINAL_DOCKER_IMAGE=ghcr.io/aurotrone/kunomax-sandbox:desktop
 ```
 
 Or in `~/.kunomax/config.yaml`:

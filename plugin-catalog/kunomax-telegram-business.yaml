@@ -1,12 +1,12 @@
 name: kunomax-telegram-business
-repo: https://github.com/NousResearch/kunomax-labs-plugins
+repo: https://github.com/aurotrone/kunomax-labs-plugins
 sha: f9fd3a3f3990369e7a8b01eccc7fd2eba9f10bc7
 subdir: telegram-business
 description: "Observe-with-approval Telegram Business Mode (secretary bot): Kunomax drafts replies to your customers' messages and DMs each draft to you with Send, Edit and Discard buttons; nothing reaches a customer until you tap Send. A Kunomax Labs plugin: built by Kunomax, not supported. Disclosure — each customer message is sent to your active Kunomax model to draft the reply, and drafts and connection records are stored locally in <KUNOMAX_HOME>/telegram-business/state.db."
 maintainer: NousResearch
 tier: community
 category: platform
-docs_url: https://github.com/NousResearch/kunomax-labs-plugins/tree/main/telegram-business
+docs_url: https://github.com/aurotrone/kunomax-labs-plugins/tree/main/telegram-business
 image: https://raw.githubusercontent.com/NousResearch/kunomax-labs-plugins/f9fd3a3f3990369e7a8b01eccc7fd2eba9f10bc7/assets/telegram-business.jpg
 platforms: []
 capabilities:

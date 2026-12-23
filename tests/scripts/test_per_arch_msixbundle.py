@@ -70,7 +70,7 @@ def test_validate_windows_arch_bundle_enforces_exact_single_architecture(tmp_pat
     """A single-arch .msixbundle must match package identity/version and carry ONLY its arch."""
     from scripts.bundles.release_artifacts import validate_windows_arch_bundle
 
-    row = {"identity": "NousResearch.KunomaxBundled", "publisher": "CN=Test",
+    row = {"identity": "KunomaxAgent.KunomaxBundled", "publisher": "CN=Test",
            "version": "2026.7988.2224.0", "arch": "x64"}
     good = tmp_path / "KunomaxBundled-0.23.6-win-x64.msixbundle"
     _write_bundle(good, name=row["identity"], publisher=row["publisher"],

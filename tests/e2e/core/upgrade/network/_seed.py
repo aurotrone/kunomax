@@ -35,7 +35,7 @@ from tests.e2e.core.upgrade import _helpers as H
 from tests.e2e.core.upgrade import _install_helpers as I
 from tests.e2e.core.upgrade.network import _netedge as N
 
-ASSETS = "kunomax-assets.nousresearch.com"
+ASSETS = "assets.kunomaxagent.com"
 REPOSITORY = "aurotrone/kunomax"
 # Hosts a correctly isolated update must never reach directly; with the proxy they appear in
 # the proxy log as "refused" (the proxy has no route for them).
@@ -209,8 +209,8 @@ def seed_install(root: Path, release: str | None = None) -> Installed:
     # From here on the checkout talks to the official URL, which only the proxy can serve.
     (sb.home / ".gitconfig").write_text("", encoding="utf-8")
     gitroot = root / "gitroot"
-    (gitroot / "NousResearch").mkdir(parents=True, exist_ok=True)
-    (gitroot / "NousResearch" / "kunomax-agent.git").symlink_to(origin)
+    (gitroot / "aurotrone").mkdir(parents=True, exist_ok=True)
+    (gitroot / "aurotrone" / "kunomax-agent.git").symlink_to(origin)
     ca = N.TestCA(root / "corporate-ca")
     inst = Installed(root, sb, origin, gitroot, ca, ca.os_trust_store(root / "corporate-ca" / "etc-ssl-certs"))
     assert_isolated(inst)
@@ -222,7 +222,7 @@ def assert_isolated(inst: Installed) -> None:
     probe = (
         "import socket,sys\n"
         "bad=[]\n"
-        "for host in ('github.com','pypi.org','kunomax-assets.nousresearch.com'):\n"
+        "for host in ('github.com','pypi.org','assets.kunomaxagent.com'):\n"
         "    try: socket.getaddrinfo(host,443); bad.append('dns:'+host)\n"
         "    except OSError: pass\n"
         "for ip in ('140.82.112.3','1.1.1.1'):\n"
@@ -240,7 +240,7 @@ def assert_isolated(inst: Installed) -> None:
 
 
 # ---------------------------------------------------------------------------
-# Release-channel records (the R2 objects under https://kunomax-assets.nousresearch.com/).
+# Release-channel records (the R2 objects under https://assets.kunomaxagent.com/).
 # ---------------------------------------------------------------------------
 
 def canonical(value: object) -> bytes:
@@ -252,7 +252,7 @@ def _identity(name: str, token: str) -> dict:
     pascal = f"KunomaxChannel{token}"
     return {"token": token, "displayName": f"Kunomax {name}", "appId": f"ai.kunomax.channel.h{token}",
             "appNamePascal": pascal, "artifactNamePascal": pascal, "cliName": f"kunomax-{name}",
-            "windowsExecutableName": pascal, "msixAppIdWithOrg": f"NousResearch.{pascal}"}
+            "windowsExecutableName": pascal, "msixAppIdWithOrg": f"KunomaxAgent.{pascal}"}
 
 
 GITHUB_API = "api.github.com"

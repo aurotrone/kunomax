@@ -3901,7 +3901,7 @@ tips:
   t279: "KUNOMAX_DEV=1 ignora a detecção de modo contêiner para desenvolvimento local."
   t280: "Cada servidor MCP recebe seu próprio conjunto de ferramentas (mcp-servername), que pode ser alternado de forma independente via kunomax tools."
   t281: "Placeholders ${ENV_VAR} de MCP na configuração são resolvidos ao iniciar o servidor — incluindo variáveis de ~/.kunomax/.env."
-  t282: "Skills de repositórios confiáveis (NousResearch) recebem o nível de segurança 'trusted'; skills da comunidade passam por varredura extra."
+  t282: "Skills de repositórios confiáveis (aurotrone) recebem o nível de segurança 'trusted'; skills da comunidade passam por varredura extra."
   t283: "A quarentena de skills em ~/.kunomax/skills/.hub/quarantine/ guarda skills aguardando revisão de segurança."
   t284: "/steer <prompt> injeta uma nota após a próxima chamada de ferramenta — ajuste a direção no meio da tarefa sem interromper."
   t285: "/goal <text> define um objetivo permanente em loop Ralph — o Kunomax continua turno após turno até um juiz declarar concluído."

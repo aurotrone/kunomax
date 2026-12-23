@@ -705,7 +705,7 @@ What changes on disk: the plugin appears in `~/.kunomax/plugins/supermemory/` an
 
 :::caution[Kunomax Labs plugins: not supported]
 ByteRover and RetainDB used to ship inside Kunomax. They now install from the plugin catalog as
-[Kunomax Labs](https://github.com/NousResearch/kunomax-labs-plugins) plugins: built by Kunomax,
+[Kunomax Labs](https://github.com/aurotrone/kunomax-labs-plugins) plugins: built by Kunomax,
 **not supported**, and likely not maintained going forward. Fixes from the community are welcome.
 An agent that already had `memory.provider: byterover` or `retaindb` gets the plugin installed
 automatically (same migration as the other providers below) with a one-time notice saying so.
@@ -817,7 +817,7 @@ in Desktop, or with the first reply on a messaging platform. If the install cann
 `kunomax plugins install <name>` command.
 
 ByteRover and RetainDB found no maintainer, so they moved to the
-[Kunomax Labs](https://github.com/NousResearch/kunomax-labs-plugins) repository instead (built by
+[Kunomax Labs](https://github.com/aurotrone/kunomax-labs-plugins) repository instead (built by
 Kunomax, not supported). They migrate the same way: `kunomax update` or the next agent start
 installs the catalog plugin for an agent that names one, and that install line adds once that it
 is now an unsupported Kunomax Labs plugin. Your config, data directory and keys stay as they are.

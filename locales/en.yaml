@@ -4011,7 +4011,7 @@ tips:
   t279: "KUNOMAX_DEV=1 bypasses container mode detection for local development."
   t280: "Each MCP server gets its own toolset (mcp-servername) that can be toggled independently via kunomax tools."
   t281: "MCP ${ENV_VAR} placeholders in config are resolved at server spawn — including vars from ~/.kunomax/.env."
-  t282: "Skills from trusted repos (NousResearch) get a 'trusted' security level; community skills get extra scanning."
+  t282: "Skills from trusted repos (aurotrone) get a 'trusted' security level; community skills get extra scanning."
   t283: "The skills quarantine at ~/.kunomax/skills/.hub/quarantine/ holds skills pending security review."
   t284: "/steer <prompt> injects a note after the next tool call — nudge direction mid-task without interrupting."
   t285: "/goal <text> sets a standing Ralph-loop objective — Kunomax auto-continues turn after turn until a judge says done."

@@ -37,8 +37,8 @@ _PRE_UPDATE_SNAPSHOT_MAX_FILE_SIZE = 1 << 30  # 1 GiB
 #: Reinstalling through the official installer swaps in a Python whose SQLite is safe; the
 #: one-liner differs per OS (mirrors ``uninstall._REINSTALL_HINT``). windows -> command
 _REINSTALL_ONE_LINER = {
-    True: "iex (irm https://kunomax-agent.nousresearch.com/install.ps1)",
-    False: "curl -fsSL https://kunomax-agent.nousresearch.com/install.sh | bash",
+    True: "iex (irm https://kunomaxagent.com/install.ps1)",
+    False: "curl -fsSL https://kunomaxagent.com/install.sh | bash",
 }
 
 
@@ -103,7 +103,7 @@ def _print_curator_first_run_notice() -> None:
     )
     print("  Preview now:  kunomax curator run --dry-run")
     print("  Pause it:     kunomax curator pause")
-    print("  Docs:         https://kunomax-agent.nousresearch.com/docs/user-guide/features/curator")
+    print("  Docs:         https://kunomaxagent.com/docs/user-guide/features/curator")
 
 
 def _print_fts_optimize_available_notice() -> None:
@@ -1242,7 +1242,7 @@ def _run_post_update_maintenance(
         print(
             "  ℹ macOS: if Kunomax re-prompts for permissions you already "
             "granted (toggle shows ON), the stored grant is stale — run "
-            "`tccutil reset ScreenCapture com.nousresearch.kunomax` (repeat "
+            "`tccutil reset ScreenCapture com.kunomaxagent.kunomax` (repeat "
             "per affected service), toggle it ON in System Settings, then "
             "fully quit & relaunch once."
         )

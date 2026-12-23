@@ -3918,7 +3918,7 @@ tips:
   t279: "A KUNOMAX_DEV=1 kikapcsolja a konténermód-felismerést helyi fejlesztéshez."
   t280: "Minden MCP-szerver saját eszközkészletet kap (mcp-szervernév), amely a kunomax tools paranccsal külön ki-be kapcsolható."
   t281: "Az MCP ${ENV_VAR} helyőrzők a konfigban a szerver indításakor oldódnak fel — a ~/.kunomax/.env változóival együtt."
-  t282: "A megbízható tárolókból (NousResearch) származó skillek 'trusted' biztonsági szintet kapnak; a közösségi skilleket extra vizsgálat várja."
+  t282: "A megbízható tárolókból (aurotrone) származó skillek 'trusted' biztonsági szintet kapnak; a közösségi skilleket extra vizsgálat várja."
   t283: "A ~/.kunomax/skills/.hub/quarantine/ alatti skill-karantén a biztonsági felülvizsgálatra váró skilleket tárolja."
   t284: "A /steer <prompt> a következő eszközhívás után beszúr egy megjegyzést — így menet közben terelheted az irányt megszakítás nélkül."
   t285: "A /goal <text> állandó Ralph-loop célt állít be — a Kunomax körről körre automatikusan folytatja, amíg egy bíráló késznek nem ítéli."

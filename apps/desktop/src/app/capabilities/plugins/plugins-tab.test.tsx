@@ -322,7 +322,7 @@ describe('PluginsTab', () => {
         kind: 'disk',
         status: 'loaded',
         packageName: 'kunomax-media-studio',
-        packageOrigin: { repo: 'https://github.com/NousResearch/kunomax-media-studio.git', sha: 'abc' }
+        packageOrigin: { repo: 'https://github.com/aurotrone/kunomax-media-studio.git', sha: 'abc' }
       }
     })
 
@@ -335,7 +335,7 @@ describe('PluginsTab', () => {
       expect($pluginInstallRequest.get()).toMatchObject({
         legacyHint: 'agent',
         profile: 'workbot',
-        repo: 'https://github.com/NousResearch/kunomax-media-studio.git',
+        repo: 'https://github.com/aurotrone/kunomax-media-studio.git',
         sha: 'abc'
       })
     })
@@ -352,7 +352,7 @@ describe('PluginsTab', () => {
         packageName: 'kunomax-media-studio',
         packageOrigin: {
           catalogName: 'kunomax-media-studio',
-          repo: 'https://github.com/NousResearch/kunomax-media-studio.git',
+          repo: 'https://github.com/aurotrone/kunomax-media-studio.git',
           sha: 'abc'
         }
       }

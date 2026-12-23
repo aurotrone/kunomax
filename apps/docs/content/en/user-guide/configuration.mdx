@@ -307,8 +307,8 @@ terminal:
   env_passthrough: []  # Env var names to forward to sandboxed execution (terminal + execute_code)
   client_env_passthrough: []  # Extra non-secret toolchain names (e.g. GEM_HOME) a local CLI/TUI session's tools take from its launching shell
   sync_back_max_bytes: 2147483648  # Remote backends: refuse to extract a state archive larger than this (bytes)
-  modal_image: "nousresearch/kunomax-sandbox:desktop"                 # Container image for Modal backend
-  daytona_image: "nousresearch/kunomax-sandbox:desktop"               # Container image for Daytona backend
+  modal_image: "ghcr.io/aurotrone/kunomax-sandbox:desktop"                 # Container image for Modal backend
+  daytona_image: "ghcr.io/aurotrone/kunomax-sandbox:desktop"               # Container image for Daytona backend
 ```
 
 `terminal.temp_dir` controls where Kunomax puts session temp artifacts on the
@@ -510,7 +510,7 @@ terminal:
   # Any other image works for shell work; the screen then needs bot_desktop.placement: gateway.
   # Writing this key is a decision: a persisted container on another image is recreated on the next
   # terminal call. Left unset, an existing container is kept and the CLI / Screen pane ask first.
-  docker_image: "nousresearch/kunomax-sandbox:desktop"
+  docker_image: "ghcr.io/aurotrone/kunomax-sandbox:desktop"
   docker_mount_cwd_to_workspace: false  # Mount launch dir into /workspace
   docker_run_as_host_user: false   # See "Running container as host user" below
   docker_snap_compat: false        # See "Snap-packaged Docker (AppArmor)" below
@@ -741,7 +741,7 @@ OIDC tokens are short-lived and should not be used as the documented deployment 
 
 ### Singularity/Apptainer Backend
 
-Runs commands in a [Singularity/Apptainer](https://apptainer.org) container. Designed for HPC clusters and shared machines where Docker isn't available. It is the official [`singularity` plugin](https://github.com/NousResearch/kunomax-official-plugins/tree/main/singularity) (formerly built into core; `kunomax update` installs it for agents that already use it):
+Runs commands in a [Singularity/Apptainer](https://apptainer.org) container. Designed for HPC clusters and shared machines where Docker isn't available. It is the official [`singularity` plugin](https://github.com/aurotrone/kunomax-official-plugins/tree/main/singularity) (formerly built into core; `kunomax update` installs it for agents that already use it):
 
 ```bash
 kunomax plugins install singularity
@@ -750,7 +750,7 @@ kunomax plugins install singularity
 ```yaml
 terminal:
   backend: singularity
-  singularity_image: "docker://nousresearch/kunomax-sandbox:desktop"
+  singularity_image: "docker://ghcr.io/aurotrone/kunomax-sandbox:desktop"
   container_cpu: 1                 # CPU cores
   container_memory: 5120           # MB
   container_persistent: true       # Writable overlay persists across sessions
@@ -766,7 +766,7 @@ terminal:
 
 ### Sprites Backend
 
-Runs commands in a [Sprite](https://fly.io/sprites), a stateful cloud sandbox on Fly.io with checkpoint and restore. It is the [`sprites` plugin](https://github.com/NousResearch/kunomax-plugin-sprites); install it, then select it:
+Runs commands in a [Sprite](https://fly.io/sprites), a stateful cloud sandbox on Fly.io with checkpoint and restore. It is the [`sprites` plugin](https://github.com/aurotrone/kunomax-plugin-sprites); install it, then select it:
 
 ```bash
 kunomax plugins install NousResearch/kunomax-plugin-sprites --enable
@@ -787,7 +787,7 @@ terminal:
 
 **Sharing:** Gateway and WebUI sessions each get their own Sprite, `delegate_task` subagents share their parent's, and flows without a session (CLI, cron) share the agent's default Sprite.
 
-**Optional settings** live under `plugins.entries.sprites.settings` (also editable in the Plugins hub): `name_prefix` (replace `kunomax-` in every Sprite name), `scope` (`session` or `instance`, one Sprite per agent), and `image`, `max_cpus`, `max_ram_gb`, `max_disk_gb` for newly created Sprites. An invalid value stops the backend from starting, and `kunomax doctor` names it. See the [plugin README](https://github.com/NousResearch/kunomax-plugin-sprites#settings).
+**Optional settings** live under `plugins.entries.sprites.settings` (also editable in the Plugins hub): `name_prefix` (replace `kunomax-` in every Sprite name), `scope` (`session` or `instance`, one Sprite per agent), and `image`, `max_cpus`, `max_ram_gb`, `max_disk_gb` for newly created Sprites. An invalid value stops the backend from starting, and `kunomax doctor` names it. See the [plugin README](https://github.com/aurotrone/kunomax-plugin-sprites#settings).
 
 ### Common Terminal Backend Issues
 

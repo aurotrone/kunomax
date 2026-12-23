@@ -512,8 +512,8 @@ export interface ErrorCardActions {
 }
 
 export const ERROR_SETUP_GUIDE_URLS = {
-  tls: 'https://kunomax-agent.nousresearch.com/docs/user-guide/security#tls-certificate-trust',
-  local: 'https://kunomax-agent.nousresearch.com/docs/user-guide/local-models#using-your-own-llama-server'
+  tls: 'https://kunomaxagent.com/docs/user-guide/security#tls-certificate-trust',
+  local: 'https://kunomaxagent.com/docs/user-guide/local-models#using-your-own-llama-server'
 } as const
 
 /** Provider pages where the user fixes an account-level routing/privacy block. */

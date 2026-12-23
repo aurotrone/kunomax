@@ -131,9 +131,9 @@ def test_stable_branded_channel_reuses_the_published_stable_identity(monkeypatch
     from kunomax_cli.release_channels import ChannelError, canonical_json
     from scripts.releases import channel_releases
     product = {"token": "f204dc6857361e33", "displayName": "Kunomax Agent",
-               "appId": "com.nousresearch.kunomax-bundled", "appNamePascal": "KunomaxBundled",
+               "appId": "com.kunomaxagent.kunomax-bundled", "appNamePascal": "KunomaxBundled",
                "artifactNamePascal": "KunomaxBundled", "cliName": "kunomax",
-               "windowsExecutableName": "Kunomax Agent", "msixAppIdWithOrg": "NousResearch.KunomaxBundled"}
+               "windowsExecutableName": "Kunomax Agent", "msixAppIdWithOrg": "KunomaxAgent.KunomaxBundled"}
     monkeypatch.setattr(channel_releases, "product_identity", lambda tag: dict(product))
     with object_server() as (url, objects, _headers, _requests, _faults):
         pub = publisher(url)

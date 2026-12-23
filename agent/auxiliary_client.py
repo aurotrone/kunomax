@@ -873,7 +873,7 @@ _PROVIDERS_WITHOUT_VISION: frozenset = frozenset({"kimi-coding-cn"})
 
 # OpenRouter app attribution (always sent). `X-Title` is what the dashboard reads.
 _OR_HEADERS_BASE = {
-    "HTTP-Referer": "https://kunomax-agent.nousresearch.com",
+    "HTTP-Referer": "https://kunomaxagent.com",
     "X-Title": "Kunomax Agent",
     "X-OpenRouter-Categories": "productivity,cli-agent",
 }
@@ -937,7 +937,7 @@ from kunomax_cli.version_info import kunomax_user_agent
 
 
 def _ai_gateway_headers() -> dict[str, str]:
-    return {"HTTP-Referer": "https://kunomax-agent.nousresearch.com", "X-Title": "Kunomax Agent",
+    return {"HTTP-Referer": "https://kunomaxagent.com", "X-Title": "Kunomax Agent",
             "User-Agent": kunomax_user_agent("KunomaxAgent")}
 
 # Nous Portal attribution tags, built per call. They come from agent.portal_tags so the client=

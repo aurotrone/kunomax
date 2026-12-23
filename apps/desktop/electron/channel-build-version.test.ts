@@ -29,7 +29,7 @@ function request(sequence: number = 65536, token: string = 'ab12cd34ef56ab78'): 
     identity: {
       token,
       displayName: 'Kunomax no-registry-needed',
-      appId: `com.nousresearch.kunomax-channel-${token}`,
+      appId: `com.kunomaxagent.kunomax-channel-${token}`,
       appNamePascal: `KunomaxChannel${token}`,
       artifactNamePascal: `KunomaxChannel${token}`,
       cliName: 'kunomax-no-registry-needed',

@@ -1,5 +1,5 @@
 name: bubblewrap
-repo: https://github.com/NousResearch/kunomax-official-plugins
+repo: https://github.com/aurotrone/kunomax-official-plugins
 sha: 29d4315d151fed9cd4c8c4e196f3dc5007ad4167
 subdir: bubblewrap
 description: 'Bubblewrap terminal backend for Linux: every terminal and execute_code command runs in its own bwrap
@@ -17,7 +17,7 @@ category: tools
 requires_kunomax: ">=0.22.6"
 version: "1.5.6"
 image: https://raw.githubusercontent.com/NousResearch/kunomax-official-plugins/29d4315d151fed9cd4c8c4e196f3dc5007ad4167/assets/bubblewrap.jpg
-docs_url: https://github.com/NousResearch/kunomax-official-plugins/tree/main/bubblewrap
+docs_url: https://github.com/aurotrone/kunomax-official-plugins/tree/main/bubblewrap
 platforms:
   - linux
 capabilities:

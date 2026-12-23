@@ -104,7 +104,7 @@ def test_validate_rejects_non_ascii_digits_with_400(number):
 
 
 def test_validate_accepts_real_refs():
-    assert g.validate_pr_ref("NousResearch", "kunomax-agent", "164443") == ("NousResearch", "kunomax-agent", 164443)
+    assert g.validate_pr_ref("aurotrone", "kunomax-agent", "164443") == ("aurotrone", "kunomax-agent", 164443)
     assert g.validate_pr_ref("a-b", "x.y_z", 1) == ("a-b", "x.y_z", 1)
 
 
@@ -130,7 +130,7 @@ def test_state_normalization(over, state):
 
 def test_payload_shape_and_excerpt():
     payload = g.normalize_pr("nousresearch", "kunomax-agent", 7, _raw())
-    assert payload["owner"] == "NousResearch"  # canonical casing from GitHub
+    assert payload["owner"] == "aurotrone"  # canonical casing from GitHub
     assert payload["headRef"] == "fix/branch" and payload["baseRef"] == "main"
     assert payload["author"] == "octocat"
     assert payload["bodyExcerpt"] == "When Run now is clicked, see the docs."

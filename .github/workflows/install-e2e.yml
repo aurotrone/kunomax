@@ -474,7 +474,7 @@ jobs:
           for name in $ASSETS; do
             case "$name" in
               AutoHotkey_*) url="https://github.com/AutoHotkey/AutoHotkey/releases/download/v2.0.19/$name" ;;
-              *) url="https://kunomax-assets.nousresearch.com/$name" ;;
+              *) url="https://assets.kunomaxagent.com/$name" ;;
             esac
             curl -fsSL --retry 5 --retry-all-errors --retry-delay 5 --connect-timeout 20 --max-time 300 \
               -o "$RUNNER_TEMP/e2e-inputs/$name" "$url"

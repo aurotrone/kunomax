@@ -289,7 +289,7 @@ def stage(
                 "Package": fields["Package"],
                 "Version": fields["Version"],
                 "Architecture": arch,
-                "Maintainer": fields.get("Maintainer", "Kunomax Agent <noreply@nousresearch.com>"),
+                "Maintainer": fields.get("Maintainer", "Kunomax Agent <noreply@kunomaxagent.com>"),
                 "Installed-Size": fields.get("Installed-Size", "0"),
                 "Description": fields.get("Description", "Kunomax Agent"),
                 "Filename": filename,
@@ -539,7 +539,7 @@ def main(argv: list | None = None) -> int:
     ap.add_argument("--pool", required=True, type=Path)
     ap.add_argument("--out", required=True, type=Path)
     # kunomax-nightly is the suite actually published today
-    # (https://kunomax-assets.nousresearch.com/releases/termux/nightly/,
+    # (https://assets.kunomaxagent.com/releases/termux/nightly/,
     # verified 2026-09-06); kunomax-stable/kunomax-canary are what CI stages
     # for the stable/canary channels.
     ap.add_argument(

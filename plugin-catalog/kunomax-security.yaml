@@ -1,5 +1,5 @@
 name: kunomax-security
-repo: https://github.com/NousResearch/kunomax-official-plugins
+repo: https://github.com/aurotrone/kunomax-official-plugins
 sha: 7828002508f90f974b9381c6c0dcc5a72e044526
 subdir: kunomax-security
 title: Security
@@ -26,7 +26,7 @@ category: tools
 requires_kunomax: ">=0.21.5"
 version: "0.1.8"
 image: https://raw.githubusercontent.com/NousResearch/kunomax-official-plugins/7828002508f90f974b9381c6c0dcc5a72e044526/assets/kunomax-security.jpg
-docs_url: https://github.com/NousResearch/kunomax-official-plugins/tree/main/kunomax-security
+docs_url: https://github.com/aurotrone/kunomax-official-plugins/tree/main/kunomax-security
 platforms: []
 capabilities:
   provides_tools:

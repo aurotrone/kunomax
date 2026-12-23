@@ -11,13 +11,13 @@
 <p align="center">
   <a href="https://kunomaxagent.com/">kunomaxagent.com</a> ·
   <a href="https://kunomaxagent.com/docs/">Documentación</a> ·
-  <a href="https://discord.gg/NousResearch">Discord</a> ·
+  <a href="https://github.com/aurotrone/kunomax">GitHub</a> ·
   <a href="LICENSE">MIT</a>
 </p>
 
 <p align="center" dir="ltr">
   <a href="https://apps.apple.com/us/app/kunomax-agent-by-nous-research/id6807440627"><img src="assets/app-store-badge.svg" height="40" alt="Descarga Kunomax Agent para iPhone en el App Store"></a>&nbsp;
-  <a href="https://play.google.com/store/apps/details?id=ai.nousresearch.kunomax.mobile"><img src="assets/google-play-badge.png" width="134" height="40" alt="Descarga Kunomax Agent para Android en Google Play"></a>
+  <a href="https://play.google.com/store/apps/details?id=ai.kunomaxagent.mobile"><img src="assets/google-play-badge.png" width="134" height="40" alt="Descarga Kunomax Agent para Android en Google Play"></a>
 </p>
 
 <p align="center" dir="ltr"><a href="README.md">English</a> · <strong>Español</strong> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ur-pk.md">اردو</a></p>
@@ -222,7 +222,7 @@ de verificación están en [Development Setup](CONTRIBUTING.md#development-setup
 
 ## Comunidad
 
-- 💬 [Discord](https://discord.gg/NousResearch)
+- 💬 [GitHub](https://github.com/aurotrone/kunomax)
 - 📚 [Skills Hub](https://agentskills.io)
 - 🐛 [Issues](https://github.com/aurotrone/kunomax/issues)
 - 🔌 [computer-use-linux](https://github.com/avifenesh/computer-use-linux) — Servidor MCP de control de escritorio Linux para Kunomax y otros hosts MCP, con árboles de accesibilidad AT-SPI, entrada Wayland/X11, capturas de pantalla y targeting de ventanas del compositor.

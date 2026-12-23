@@ -554,7 +554,7 @@ def test_build_termux_deb_action_never_saves_caches_or_pushes_ghcr_in_commit_mod
                 "PATH": f"{tools}{os.pathsep}{os.environ['PATH']}"}
     out = workflow_steps.outputs(
         {**local_step, "env": {**local_step.get("env", {}), **base_env}},
-        {"github": {"repository_owner": "NousResearch"}},
+        {"github": {"repository_owner": "aurotrone"}},
         cwd=repo,
     )
     assert out["image"] == expected_base, out

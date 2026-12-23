@@ -1,5 +1,5 @@
 name: openshell
-repo: https://github.com/NousResearch/kunomax-nvidia
+repo: https://github.com/aurotrone/kunomax-nvidia
 sha: 4deb6313c86bdffb53c8e4334a0a21ffb311713d
 subdir: openshell
 description: "Run a Kunomax profile in an NVIDIA OpenShell sandbox. You get OS-enforced control over the files and
@@ -17,7 +17,7 @@ maintainer: NousResearch
 tier: verified
 category: tools
 requires_kunomax: ">=0.23.6"
-docs_url: https://github.com/NousResearch/kunomax-nvidia/tree/main/openshell
+docs_url: https://github.com/aurotrone/kunomax-nvidia/tree/main/openshell
 version: "0.1.2"
 platforms: [windows, linux]
 known_issues:

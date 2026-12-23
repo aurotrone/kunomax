@@ -137,7 +137,7 @@ chmod 600 ~/.kunomax/.env
 
 ## Step 6: Verify the Token Flow
 
-The Graph auth smoke-test ships with the official [`teams-pipeline`](https://github.com/NousResearch/kunomax-official-plugins/tree/main/teams-pipeline) catalog plugin. Install it, then force a token acquisition:
+The Graph auth smoke-test ships with the official [`teams-pipeline`](https://github.com/aurotrone/kunomax-official-plugins/tree/main/teams-pipeline) catalog plugin. Install it, then force a token acquisition:
 
 ```bash
 kunomax plugins install teams-pipeline --enable

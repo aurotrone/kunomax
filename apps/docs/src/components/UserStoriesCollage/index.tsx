@@ -304,7 +304,7 @@ export default function UserStoriesCollage(): React.JSX.Element {
           Add your story to this page
         </a>{' '}
         by editing <code>userStories.json</code>, or post it in the{' '}
-        <a href="https://discord.gg/NousResearch" target="_blank" rel="noopener noreferrer">
+        <a href="https://github.com/aurotrone/kunomax" target="_blank" rel="noopener noreferrer">
           Kunomax Discord
         </a>{' '}
         and we&apos;ll pick it up.

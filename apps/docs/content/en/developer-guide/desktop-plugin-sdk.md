@@ -83,7 +83,7 @@ differences. Radio ships as a bundled SDK-only plugin, off by default. Enable it
 in **Capabilities → Plugins** for free live streams, station search, and status-bar
 playback controls with an audio-reactive waveform. It uses the existing plugin
 toggle and contributes nothing while disabled. Reference demos live in the companion
-[`kunomax-example-plugins`](https://github.com/NousResearch/kunomax-example-plugins)
+[`kunomax-example-plugins`](https://github.com/aurotrone/kunomax-example-plugins)
 repo.
 
 ## Two shells — classic and the redesign [#two-shells]
@@ -487,7 +487,7 @@ host.onEvent('gateway.ready', () => {
 Both doors persist per agent, so a plugin-driven switch sticks exactly like a
 manual pick. To tint the *active* theme rather than replace it, use
 `setAccentOverride(hex)` and clear it in `ctx.onDispose` — the official
-[Accent Picker](https://github.com/NousResearch/kunomax-official-plugins/tree/main/accent-picker)
+[Accent Picker](https://github.com/aurotrone/kunomax-official-plugins/tree/main/accent-picker)
 plugin is the worked example (it is also a complete, installable disk plugin).
 
 #### Styling the chat switch — `data-session-switching`
@@ -2764,7 +2764,7 @@ enable/disable contract as a disk plugin. The two differences:
 
 No desktop plugins ship in the core tree today; the shipped app stays uncluttered
 and demos live in the
-[`kunomax-example-plugins`](https://github.com/NousResearch/kunomax-example-plugins)
+[`kunomax-example-plugins`](https://github.com/aurotrone/kunomax-example-plugins)
 companion repo.
 
 ## Security model

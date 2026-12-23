@@ -98,7 +98,7 @@ def preview_identity(name: str, token: str) -> dict:
     return {"token": token, "displayName": f"Kunomax {name}",
             "appId": f"ai.kunomax.channel.h{token}", "appNamePascal": pascal,
             "artifactNamePascal": pascal, "cliName": f"kunomax-{name}",
-            "windowsExecutableName": pascal, "msixAppIdWithOrg": f"NousResearch.{pascal}"}
+            "windowsExecutableName": pascal, "msixAppIdWithOrg": f"KunomaxAgent.{pascal}"}
 
 
 class ChannelPublisher:

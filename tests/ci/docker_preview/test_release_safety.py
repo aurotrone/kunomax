@@ -1,4 +1,4 @@
-"""Preview tags share Docker Hub's ``nousresearch/kunomax-agent`` with releases. No tag the
+"""Preview tags share Docker Hub's ``ghcr.io/aurotrone/kunomax`` with releases. No tag the
 repository held on 2026-12-09 parses as a preview, and no preview passes a release check.
 """
 
@@ -14,7 +14,7 @@ from scripts.ci.docker_preview import tags
 from scripts.releases.docker import is_canary_image_tag
 
 ROOT = Path(__file__).resolve().parents[3]
-# Every tag name of docker.io/nousresearch/kunomax-agent, read anonymously from Docker Hub.
+# Every tag name of docker.io/ghcr.io/aurotrone/kunomax, read anonymously from Docker Hub.
 REAL_TAGS_PATH = ROOT / "tests/fixtures/docker_hub_tags.2026-12-09.json"
 REAL_TAGS = json.loads(REAL_TAGS_PATH.read_text(encoding="utf-8"))["names"]
 CONTRACT_PATH = ROOT / "tests/fixtures/preview_image_tags.contract.json"

@@ -23,10 +23,10 @@ from kunomax_cli.plugin_catalog import entry_from_mapping
 def _entry_dict(name: str, *, tier: str = "official", sha: str = "a" * 40, default: bool = True) -> dict:
     return {
         "name": name,
-        "repo": "https://github.com/NousResearch/kunomax-official-plugins",
+        "repo": "https://github.com/aurotrone/kunomax-official-plugins",
         "sha": sha,
         "description": f"{name} desc",
-        "maintainer": "NousResearch",
+        "maintainer": "aurotrone",
         "tier": tier,
         "default": default,
     }

@@ -192,7 +192,7 @@ def find_backend_home_reads(root: Path, *, read_text=None, parse_ast=None) -> tu
 
 _REPO = Path(__file__).resolve().parents[2]
 _STATE_ALLOWLIST = "scripts/ci/state_db_access_allowlist.tsv"
-_STORAGE_DOC = "https://kunomax-agent.nousresearch.com/docs/developer-guide/session-storage#making-storage-changes"
+_STORAGE_DOC = "https://kunomaxagent.com/docs/developer-guide/session-storage#making-storage-changes"
 # Eval and rig harnesses inspect a store from outside on purpose: they are not moved onto the contracts.
 _HARNESS_DIRS = ("evals/", "scripts/desktop_rig/")
 # Tables whose CREATE statement builds the name at run time, which the literal scan cannot read, and SQLite's own

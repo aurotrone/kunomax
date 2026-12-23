@@ -170,7 +170,7 @@ For other sign-in providers (such as self-hosted OIDC or deployment session toke
 Install the app published by **Kunomax**:
 
 - **iOS / iPadOS (Kunomax Agent by Kunomax):** [App Store](https://apps.apple.com/us/app/kunomax-agent-by-nous-research/id6807440627)
-- **Android (Kunomax Agent by Kunomax):** [Google Play](https://play.google.com/store/apps/details?id=ai.nousresearch.kunomax.mobile)
+- **Android (Kunomax Agent by Kunomax):** [Google Play](https://play.google.com/store/apps/details?id=ai.kunomaxagent.mobile)
 - **Overview page:** [kunomaxagent.com/mobile](https://kunomaxagent.com/mobile)
 
 Only sign in or enter API keys in apps published by **Kunomax**. If you entered credentials in an unofficial app, revoke those keys at [portal.nousresearch.com](https://portal.nousresearch.com) and update any reused passwords.
@@ -212,15 +212,15 @@ No. Previews are end-to-end encrypted on your agent and decrypted only on your p
 
 ### What are the policies on refunds, account sharing, privacy, and age?
 
-- **Refunds:** Under our [Terms of Service](https://portal.nousresearch.com/terms), fees are non-refundable for unused or partial billing periods. For Apple App Store or Google Play purchases, submit refund requests directly through [Apple](https://reportaproblem.apple.com/) or [Google Play](https://support.google.com/googleplay/workflow/9813244). For suspected web billing errors, email `support@nousresearch.com`.
+- **Refunds:** Under our [Terms of Service](https://portal.nousresearch.com/terms), fees are non-refundable for unused or partial billing periods. For Apple App Store or Google Play purchases, submit refund requests directly through [Apple](https://reportaproblem.apple.com/) or [Google Play](https://support.google.com/googleplay/workflow/9813244). For suspected web billing errors, email `support@kunomaxagent.com`.
 - **Sharing:** Under our [Terms of Service](https://portal.nousresearch.com/terms), personal accounts are for one person. Teams should assign each member their own seat on a team account.
-- **Privacy & Privacy Mode:** See our [Privacy Policy](https://portal.nousresearch.com/privacy). Enable **Privacy Mode** in Portal Account Settings to opt out of inference payload storage and training. Email `privacy@nousresearch.com` for data exports or privacy requests.
+- **Privacy & Privacy Mode:** See our [Privacy Policy](https://portal.nousresearch.com/privacy). Enable **Privacy Mode** in Portal Account Settings to opt out of inference payload storage and training. Email `privacy@kunomaxagent.com` for data exports or privacy requests.
 - **Minimum age:** Users must be at least 13 years old (or the higher local age of digital consent); ages 13 to 17 require parent or guardian permission, supervision, and payment details.
 - **Delete account:** In Kunomax Mobile, open **Settings → Nous Portal** (Account page), tap the `...` menu, and select **Delete Account** (takes effect 7 days after confirmation). Cancel any Apple App Store or Google Play subscription in the store first so billing stops.
 
 ### Need help?
 
-- **Community support:** Join the [Kunomax Discord](https://discord.gg/NousResearch) for setup questions and general troubleshooting (do not share account or billing details in public channels).
-- **Account or billing support:** Email `support@nousresearch.com` from the email on your Nous account (or include the email shown in the bottom-left of [portal.nousresearch.com](https://portal.nousresearch.com)).
-- **Privacy requests:** Email `privacy@nousresearch.com`.
+- **Community support:** Join the [Kunomax Discord](https://github.com/aurotrone/kunomax) for setup questions and general troubleshooting (do not share account or billing details in public channels).
+- **Account or billing support:** Email `support@kunomaxagent.com` from the email on your Nous account (or include the email shown in the bottom-left of [portal.nousresearch.com](https://portal.nousresearch.com)).
+- **Privacy requests:** Email `privacy@kunomaxagent.com`.
 

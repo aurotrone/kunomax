@@ -1,5 +1,5 @@
 name: camofox
-repo: https://github.com/NousResearch/kunomax-official-plugins
+repo: https://github.com/aurotrone/kunomax-official-plugins
 sha: 29d4315d151fed9cd4c8c4e196f3dc5007ad4167
 subdir: camofox
 description: 'Camofox browser backend: browse with a self-hosted anti-detection Firefox (Camoufox, C++
@@ -23,7 +23,7 @@ tier: official
 category: web
 version: "1.2.3"
 image: https://raw.githubusercontent.com/NousResearch/kunomax-official-plugins/29d4315d151fed9cd4c8c4e196f3dc5007ad4167/assets/camofox.jpg
-docs_url: https://github.com/NousResearch/kunomax-official-plugins/tree/main/camofox
+docs_url: https://github.com/aurotrone/kunomax-official-plugins/tree/main/camofox
 capabilities:
   provides_tools:
   - browser_navigate

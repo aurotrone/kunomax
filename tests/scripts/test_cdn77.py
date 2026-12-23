@@ -7,7 +7,7 @@ import pytest
 
 from scripts.releases import cdn77
 
-BASE = "https://kunomax-assets.nousresearch.com"
+BASE = "https://assets.kunomaxagent.com"
 FEED = "releases/darwin/stable/latest-mac.yml"
 HEAD = "releases/stable/index.html"
 CANARY_DMG = "releases/darwin/canary/KunomaxBundled-mac-arm64.dmg"

@@ -47,7 +47,7 @@ def test_only_current_deletions_have_a_fresh_app_pr(tmp_path, has_deletions, ope
         cwd=tmp_path,
         check=False,
         env={
-            "GITHUB_REPOSITORY_OWNER": "NousResearch",
+            "GITHUB_REPOSITORY_OWNER": "aurotrone",
             "APP_CLIENT_ID": "" if open_pr is None else "configured",
             "DIFF": str(int(has_deletions)),
             "OPEN_PR": "42" if open_pr is None else open_pr,

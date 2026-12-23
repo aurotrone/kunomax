@@ -257,8 +257,8 @@ class TestFallbackChain:
     web redirect cannot repair a GitHub raw path.
     """
 
-    PRIMARY = "https://kunomax-assets.nousresearch.com/api/model-catalog.json"
-    DOCS = "https://kunomax-agent.nousresearch.com/docs/api/model-catalog.json"
+    PRIMARY = "https://assets.kunomaxagent.com/api/model-catalog.json"
+    DOCS = "https://kunomaxagent.com/docs/api/model-catalog.json"
     NEW_RAW = (
         "https://raw.githubusercontent.com/aurotrone/kunomax"
         "/main/apps/docs/public/api/model-catalog.json"

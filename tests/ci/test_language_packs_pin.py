@@ -7,7 +7,7 @@ from scripts.ci import language_packs_pin as pin
 
 OLD = "a" * 40
 NEW = "b" * 40
-ENTRY = f"name: kunomax-language-packs\nsha: {OLD}\nrepo: https://github.com/NousResearch/kunomax-language-packs\nversion: \"0.1.0\"\ndefault: false\n"
+ENTRY = f"name: kunomax-language-packs\nsha: {OLD}\nrepo: https://github.com/aurotrone/kunomax-language-packs\nversion: \"0.1.0\"\ndefault: false\n"
 ENTRY += 'requires_kunomax: ">=0.23.6"\nprovides_locales:\n  - de\n  - ja\n'
 MANIFEST = ENTRY.replace("0.1.0", "0.1.1")
 

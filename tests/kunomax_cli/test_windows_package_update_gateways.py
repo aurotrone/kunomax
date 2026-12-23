@@ -13,7 +13,7 @@ import kunomax_cli.gateway
 from kunomax_cli import windows_package_update_gateways as release
 
 APPS = r"C:\Program Files\WindowsApps"
-OLD = "NousResearch.KunomaxBundled_1.0.2.0_arm64__e60prshbsznhj"
+OLD = "KunomaxAgent.KunomaxBundled_1.0.2.0_arm64__e60prshbsznhj"
 PAYLOAD_PYTHON = rf"{APPS}\{OLD}\app\resources\agent-payload\tools\python\python.exe"
 
 

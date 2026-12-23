@@ -147,7 +147,7 @@ def located(path: tuple) -> tuple:
 def github(**overrides: Any) -> dict:
     """The ``github`` context of an ``issue_comment`` run on PR #1234 of the upstream repository."""
     base = {
-        "event_name": "issue_comment", "repository": REPOSITORY, "repository_owner": "NousResearch",
+        "event_name": "issue_comment", "repository": REPOSITORY, "repository_owner": "aurotrone",
         "run_id": 77, "run_attempt": "1", "workflow_sha": WORKFLOW_SHA, "token": "***",
         "event": {"action": "created", "comment": {"body": f"/preview {HEAD_SHA}", "user": {"login": "octocat"}},
                   "issue": {"number": PR, "pull_request": {"url": "https://api.github.com/x"}},
@@ -255,7 +255,7 @@ def test_the_members_token_is_a_members_read_app_token_with_no_fallback():
     assert token.get("with") == {
         "client-id": "${{ vars.APP_CLIENT_ID }}",
         "private-key": "${{ secrets.APP_PRIVATE_KEY }}",
-        "owner": "NousResearch",
+        "owner": "aurotrone",
         "permission-members": "read",
     }
 
@@ -501,7 +501,7 @@ def test_auth_runs_for_a_preview_comment_on_an_upstream_pull_request():
     pytest.param({"repository": "someone/kunomax-agent", "repository_owner": "someone",
                   "event": event(repository={"full_name": "someone/kunomax-agent", "name": "kunomax-agent"})},
                  id="fork repository"),
-    pytest.param({"repository": "NousResearch/other", "repository_owner": "NousResearch",
+    pytest.param({"repository": "NousResearch/other", "repository_owner": "aurotrone",
                   "event": event(repository={"full_name": "NousResearch/other", "name": "other"})},
                  id="other upstream repository"),
     pytest.param({"event": event(comment={"body": "looks good", "user": {"login": "octocat"}})}, id="other comment"),
@@ -655,9 +655,9 @@ def test_the_image_is_built_offline_into_an_oci_archive_with_the_trusted_labels(
         "org.opencontainers.image.revision": HEAD_SHA,
         "org.opencontainers.image.source": "https://github.com/" + REPOSITORY,
         "org.opencontainers.image.version": "0.23.3+2.g1a2b3c4",
-        "com.nousresearch.kunomax-agent.preview.pr": str(PR),
-        "com.nousresearch.kunomax-agent.preview.variant": variant,
-        "com.nousresearch.kunomax-agent.preview.base": "0.23.3",
+        "com.kunomaxagent.kunomax-agent.preview.pr": str(PR),
+        "com.kunomaxagent.kunomax-agent.preview.variant": variant,
+        "com.kunomaxagent.kunomax-agent.preview.base": "0.23.3",
     }
     # Exactly this argv: no --allow, --network, --secret, --ssh, --build-context, cache, --push, --load.
     assert build_argv(variant, tmp_path) == [
@@ -754,7 +754,7 @@ RETIRED_IN_PREVIEW = re.compile(
     r"|azurecr|kunomaxagentpreviews|\bACR_|PREVIEW_AUTH_|(?<![\w-])preview-auth(?![\w-])"
     r"|(?<![\w-])preview-publish(?![\w-])", re.IGNORECASE)
 
-DOCKER_HUB_IMAGE = re.compile(r"nousresearch/kunomax-agent")
+DOCKER_HUB_IMAGE = re.compile(r"ghcr.io/aurotrone/kunomax")
 
 
 def test_the_preview_workflow_names_no_retired_mechanism_and_the_image_only_in_comments():

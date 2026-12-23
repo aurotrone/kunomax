@@ -17,7 +17,7 @@ def _plugin_server_rows(
     if not portable or plugin_dir is None:
         return []
     package = _tools_mod("kunomax_cli.agent_plugins").load_agent_plugin(plugin_dir, plugin_dir)
-    namespace = package.manifest.get("extensions", {}).get("com.nousresearch.kunomax", {})
+    namespace = package.manifest.get("extensions", {}).get("com.kunomaxagent.kunomax", {})
     declared = namespace.get("servers", {})
     if not isinstance(declared, dict):
         return []

@@ -6,7 +6,7 @@ import path from 'node:path'
 /** The closed token set `kunomax_cli.update_receipt.record_stop_reason` records. */
 const STOP_CLASS_TOKEN = /^[a-z][a-z0-9_]{0,39}$/
 
-const UPDATES_GUIDE = 'https://kunomax-agent.nousresearch.com/docs/getting-started/updating'
+const UPDATES_GUIDE = 'https://kunomaxagent.com/docs/getting-started/updating'
 const ROLLBACK_GUIDE = `${UPDATES_GUIDE}#rolling-back-to-an-older-release`
 
 export interface UpdateStop {

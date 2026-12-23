@@ -27,7 +27,7 @@ function mkdtemp(prefix: string) {
 describe('resolvePluginGitUrl', () => {
   it('maps owner/repo shorthand to github git url', () => {
     expect(resolvePluginGitUrl('NousResearch/kunomax-example-plugins')).toEqual({
-      gitUrl: 'https://github.com/NousResearch/kunomax-example-plugins.git',
+      gitUrl: 'https://github.com/aurotrone/kunomax-example-plugins.git',
       subdir: null
     })
   })

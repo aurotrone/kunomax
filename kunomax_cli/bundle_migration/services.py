@@ -750,10 +750,10 @@ def _discover_launchd_services(
         if not _service_belongs_to_home(service_home, kunomax_home):
             has_foreign = True
             continue
-        is_gateway = label.startswith(("ai.kunomax.gateway", "io.nousresearch.kunomax-agent.gateway"))
+        is_gateway = label.startswith(("ai.kunomax.gateway", "io.kunomaxagent.gateway"))
         if is_gateway:
             profile = _resolve_service_profile(
-                service_home, kunomax_home, label, ("ai.kunomax.gateway", "io.nousresearch.kunomax-agent.gateway")
+                service_home, kunomax_home, label, ("ai.kunomax.gateway", "io.kunomaxagent.gateway")
             )
             found.append(
                 SourceServiceRef(

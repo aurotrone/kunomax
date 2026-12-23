@@ -22,7 +22,7 @@ pytestmark = pytest.mark.platforms("any")
 
 
 def _payload(root, version):
-    python = root / f"NousResearchInc.KunomaxAgent_{version}_x64__pub" / "agent-payload" / "python" / "python.exe"
+    python = root / f"KunomaxAgentInc.KunomaxAgent_{version}_x64__pub" / "agent-payload" / "python" / "python.exe"
     python.parent.mkdir(parents=True)
     python.write_bytes(b"")
     return python

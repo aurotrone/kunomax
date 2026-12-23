@@ -29,8 +29,8 @@ REPO = Path(__file__).resolve().parents[2]
 
 def _entry_dict(name: str) -> dict:
     return {
-        "name": name, "repo": "https://github.com/NousResearch/kunomax-official-plugins", "sha": "a" * 40,
-        "description": f"{name} desc", "maintainer": "NousResearch", "tier": "official", "default": True,
+        "name": name, "repo": "https://github.com/aurotrone/kunomax-official-plugins", "sha": "a" * 40,
+        "description": f"{name} desc", "maintainer": "aurotrone", "tier": "official", "default": True,
     }
 
 

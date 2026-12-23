@@ -156,7 +156,7 @@ TERMINAL_SSH_KEY=~/.ssh/id_rsa
 
 ### Singularity/Apptainer
 
-An official plugin ([`singularity`](https://github.com/NousResearch/kunomax-official-plugins/tree/main/singularity)), formerly built in; `kunomax update` installs it for agents that already use it.
+An official plugin ([`singularity`](https://github.com/aurotrone/kunomax-official-plugins/tree/main/singularity)), formerly built in; `kunomax update` installs it for agents that already use it.
 
 ```bash
 kunomax plugins install singularity
@@ -171,7 +171,7 @@ kunomax config set terminal.singularity_image ~/python.sif
 
 ### Sprites
 
-A plugin ([`sprites`](https://github.com/NousResearch/kunomax-plugin-sprites)) that runs commands in a stateful [Sprite](https://fly.io/sprites) on Fly.io. See [Sprites Backend](../configuration.mdx#sprites-backend).
+A plugin ([`sprites`](https://github.com/aurotrone/kunomax-plugin-sprites)) that runs commands in a stateful [Sprite](https://fly.io/sprites) on Fly.io. See [Sprites Backend](../configuration.mdx#sprites-backend).
 
 ```bash
 kunomax plugins install NousResearch/kunomax-plugin-sprites --enable

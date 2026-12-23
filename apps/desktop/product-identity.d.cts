@@ -5,7 +5,7 @@ interface ProductIdentity {
   store: boolean
   /** Display name. e.g. "Kunomax Light" */
   displayName: string
-  /** OS-level app identity. e.g. "com.nousresearch.kunomax-light" */
+  /** OS-level app identity. e.g. "com.kunomaxagent.kunomax-light" */
   appId: string
   /** app name in pascal case. e.g. "KunomaxLight" */
   appNamePascal: string

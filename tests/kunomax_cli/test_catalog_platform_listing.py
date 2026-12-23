@@ -14,7 +14,7 @@ from kunomax_cli.config import load_config, save_config
 from kunomax_constants import get_kunomax_home
 
 
-LABS = "https://github.com/NousResearch/kunomax-labs-plugins"
+LABS = "https://github.com/aurotrone/kunomax-labs-plugins"
 
 
 @pytest.fixture
@@ -23,7 +23,7 @@ def fixture_catalog(monkeypatch):
     from kunomax_cli import plugin_catalog
     from kunomax_cli.plugin_catalog import PluginCatalogEntry
 
-    def entry(name, tier, repo="https://github.com/NousResearch/kunomax-official-plugins", category="platform"):
+    def entry(name, tier, repo="https://github.com/aurotrone/kunomax-official-plugins", category="platform"):
         return PluginCatalogEntry(name=name, repo=repo, sha="1" * 40, description=f"{name} platform. More words.",
                                   maintainer="Kunomax", tier=tier, category=category)
 
@@ -172,7 +172,7 @@ def test_platform_plugin_installed_after_import_is_labelled_and_masked():
 
 
 def _install_late_platform(dir_name: str, platform: str, *, catalog_name: str = "",
-                           repo: str = "https://github.com/NousResearch/kunomax-official-plugins") -> None:
+                           repo: str = "https://github.com/aurotrone/kunomax-official-plugins") -> None:
     """What an installer running in another process leaves behind: the tree, its install record when
     it came from the catalog, and the enable in config.yaml."""
     import json

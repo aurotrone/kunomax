@@ -61,7 +61,7 @@ FIRST_TASKS: tuple[FirstTask, ...] = (
         "kunomax", "Explain how Kunomax works", lambda facts, picks: False, ("kunomax-agent", "claude-design", "p5js"),
         goal="build a living page that shows how Kunomax works, from the real docs and this install",
         steps=(
-            "Read https://kunomax-agent.nousresearch.com/docs/llms.txt once with web_extract. Open a page only to "
+            "Read https://kunomaxagent.com/docs/llms.txt once with web_extract. Open a page only to "
             "check a fact you show.",
             "Read this install: the model, how many skills are installed, the connected apps, and what this chat did "
             "(tools called, skills loaded, their name and picks).",

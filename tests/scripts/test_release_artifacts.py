@@ -78,7 +78,7 @@ def test_windows_executable_version_is_read_from_msix_not_clobbered_unpacked_dir
     package = root / 'KunomaxBundled-0.23.3_canary.20261120T173138Z-win-x64.msix'
     manifest = (
         '<Package xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10">'
-        '<Identity Name="NousResearch.KunomaxBundledCanary" Publisher="CN=Test" '
+        '<Identity Name="KunomaxAgent.KunomaxBundledCanary" Publisher="CN=Test" '
         'Version="26.1120.17.3138" ProcessorArchitecture="x64"/>'
         '<Applications><Application Id="KunomaxBundledCanary" '
         'Executable="app\\Kunomax Agent Canary.exe"/></Applications></Package>'
@@ -145,7 +145,7 @@ def test_commit_claim_windows_record_accepts_underscore_and_legacy_plus_filename
     package = root / filename
     manifest = (
         '<Package xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10">'
-        '<Identity Name="NousResearch.KunomaxBundledCommitbbbbbbb" Publisher="CN=Test" '
+        '<Identity Name="KunomaxAgent.KunomaxBundledCommitbbbbbbb" Publisher="CN=Test" '
         'Version="26.1120.17.3138" ProcessorArchitecture="x64"/>'
         '<Applications><Application Id="KunomaxBundledCommitbbbbbbb" '
         'Executable="app\\Kunomax Agent.exe"/></Applications></Package>'
@@ -173,7 +173,7 @@ def test_windows_executable_is_found_under_its_percent_encoded_msix_part_name(tm
     package = root / 'KunomaxBundled-0.23.3-win-x64.msix'
     manifest = (
         '<Package xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10">'
-        '<Identity Name="NousResearch.KunomaxBundled" Publisher="CN=Test" '
+        '<Identity Name="KunomaxAgent.KunomaxBundled" Publisher="CN=Test" '
         'Version="2026.7769.1898.0" ProcessorArchitecture="x64"/>'
         '<Applications><Application Id="KunomaxBundled" '
         'Executable="app\\Kunomax Agent.exe"/></Applications></Package>'

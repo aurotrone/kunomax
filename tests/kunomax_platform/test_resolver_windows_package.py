@@ -14,7 +14,7 @@ from kunomax_platform.resolver.windows_package import (
 
 pytestmark = pytest.mark.platforms("any")
 
-_FULL = "NousResearchInc.KunomaxAgent_2026.7946.591.0_x64__sznbd6dv1j3v4"
+_FULL = "KunomaxAgentInc.KunomaxAgent_2026.7946.591.0_x64__sznbd6dv1j3v4"
 _ENV = {"ProgramFiles": r"C:\Program Files", "LOCALAPPDATA": r"C:\Users\Sam\AppData\Local"}
 _PYTHON = r"\app\resources\agent-payload\tools\python-3.14\python.exe"
 
@@ -66,13 +66,13 @@ def test_every_spelling_of_one_file_is_the_same_package_member(monkeypatch):
 
 
 def test_the_family_name_is_the_first_and_last_field():
-    assert package_family_name(_FULL) == "NousResearchInc.KunomaxAgent_sznbd6dv1j3v4"
+    assert package_family_name(_FULL) == "KunomaxAgentInc.KunomaxAgent_sznbd6dv1j3v4"
 
 
 def test_the_alias_is_the_per_package_path_only():
     """The shared ``WindowsApps\\<name>.exe`` belongs to whichever package claimed the name last."""
     assert app_execution_alias("kunomax-canary", _FULL, _ENV) == (
-        r"C:\Users\Sam\AppData\Local\Microsoft\WindowsApps\NousResearchInc.KunomaxAgent_sznbd6dv1j3v4\kunomax-canary.exe")
+        r"C:\Users\Sam\AppData\Local\Microsoft\WindowsApps\KunomaxAgentInc.KunomaxAgent_sznbd6dv1j3v4\kunomax-canary.exe")
     assert app_execution_alias("kunomax", _FULL, {"LOCALAPPDATA": " "}) is None
 
 

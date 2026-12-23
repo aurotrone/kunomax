@@ -342,7 +342,7 @@ test('buildRelaunchWaiterArgs appends staged registration parameters only when p
   const base = {
     processId: 42,
     processStartTimeMs: 1_000_000,
-    identityName: 'NousResearch.KunomaxBundled',
+    identityName: 'KunomaxAgent.KunomaxBundled',
     scriptPath: 'C:\\temp\\update-relaunch-waiter.ps1'
   }
 
@@ -353,7 +353,7 @@ test('buildRelaunchWaiterArgs appends staged registration parameters only when p
   const staged = buildRelaunchWaiterArgs(
     {
       ...base,
-      stagedPackageFullName: 'NousResearch.KunomaxBundled_26.1201.2.4413_x64__e60prshbsznhj',
+      stagedPackageFullName: 'KunomaxAgent.KunomaxBundled_26.1201.2.4413_x64__e60prshbsznhj',
       fallbackInstallerFile: 'C:\\Users\\kunomax\\update.appinstaller'
     },
     'C:\\temp\\ready.txt'
@@ -361,7 +361,7 @@ test('buildRelaunchWaiterArgs appends staged registration parameters only when p
 
   assert.deepEqual(staged, {
     ...plain,
-    StagedPackageFullName: 'NousResearch.KunomaxBundled_26.1201.2.4413_x64__e60prshbsznhj',
+    StagedPackageFullName: 'KunomaxAgent.KunomaxBundled_26.1201.2.4413_x64__e60prshbsznhj',
     FallbackInstallerFile: 'C:\\Users\\kunomax\\update.appinstaller'
   })
 })

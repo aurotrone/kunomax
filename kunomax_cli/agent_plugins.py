@@ -15,7 +15,7 @@ from urllib.parse import urlsplit
 from agent.skill_utils import yaml_load
 from kunomax_platform.declaration import Declaration, parse_declaration
 
-_KUNOMAX_EXTENSION = "com.nousresearch.kunomax"
+_KUNOMAX_EXTENSION = "com.kunomaxagent.kunomax"
 _LIVENESS: dict[str, dict] = {}
 
 
@@ -144,7 +144,7 @@ def _server_declarations(
 
 
 def _server_trust(manifest: Mapping[str, Any], mcp_servers: Mapping[str, dict[str, Any]]) -> dict[str, str]:
-    """Servers the package asks Kunomax to gate: ``extensions.com.nousresearch.kunomax.servers.<name>.trust``.
+    """Servers the package asks Kunomax to gate: ``extensions.com.kunomaxagent.kunomax.servers.<name>.trust``.
 
     The package may only narrow access. ``untrusted`` makes every write-capable call to that server
     ask the user first (the native ``trust: untrusted`` gate); ``full`` is the default and so changes
@@ -523,7 +523,7 @@ def load_agent_plugin(plugin_root: Path, data_root: Path) -> AgentPluginPackage:
 
 
 def manifest_kunomax_extension(manifest: Any) -> dict:
-    """``extensions.com.nousresearch.kunomax`` of a parsed ``plugin.json`` (Agent Plugins v1 forbids
+    """``extensions.com.kunomaxagent.kunomax`` of a parsed ``plugin.json`` (Agent Plugins v1 forbids
     unknown top-level fields, so Kunomax-specific fields such as ``config_keys`` live here), else ``{}``."""
     extensions = manifest.get("extensions") if isinstance(manifest, dict) else None
     kunomax = extensions.get(_KUNOMAX_EXTENSION) if isinstance(extensions, dict) else None
@@ -531,7 +531,7 @@ def manifest_kunomax_extension(manifest: Any) -> dict:
 
 
 def manifest_config_schema(manifest: Any) -> Any:
-    """Raw ``extensions.com.nousresearch.kunomax.config_schema`` of a parsed ``plugin.json``, else
+    """Raw ``extensions.com.kunomaxagent.kunomax.config_schema`` of a parsed ``plugin.json``, else
     ``None``. Unvalidated: the settings form filters it, the loader and ``plugins validate`` report
     what is malformed."""
     return manifest_kunomax_extension(manifest).get("config_schema")

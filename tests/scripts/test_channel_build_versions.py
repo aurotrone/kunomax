@@ -21,7 +21,7 @@ def channel_request(commit: str, sequence: int = 65536) -> dict:
         "windowsVersion": f"0.{sequence // 65536}.{sequence % 65536}.0",
         "identity": {
             "token": token, "displayName": "Kunomax unregistered-preview",
-            "appId": f"com.nousresearch.kunomax-channel-{token}",
+            "appId": f"com.kunomaxagent.kunomax-channel-{token}",
             "appNamePascal": f"KunomaxChannel{token}", "artifactNamePascal": "KunomaxBundled",
             "cliName": "kunomax-unregistered-preview", "windowsExecutableName": "kunomax-unregistered-preview",
             "msixAppIdWithOrg": f"NousResearch.KunomaxChannel{token}",

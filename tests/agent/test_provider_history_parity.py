@@ -54,7 +54,7 @@ def test_nous_portal_replays_reasoning_details_on_wire():
         assert history == original
 
     assert "reasoning_details" not in transport.convert_messages(
-        deepcopy(history), base_url="https://nousresearch.com.evil.io/v1")[0]
+        deepcopy(history), base_url="https://kunomaxagent.com.evil.io/v1")[0]
 
 
 def test_profile_native_carrier_still_replayed_on_portal_route():

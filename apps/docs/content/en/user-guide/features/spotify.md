@@ -1,6 +1,6 @@
 # Spotify
 
-Kunomax can control Spotify — playback, queue, search, playlists, saved tracks/albums, and listening history — through the official **`spotify` plugin** from the [plugin catalog](./plugins.md). It uses Spotify's Web API with PKCE OAuth. The plugin is maintained by Kunomax in [NousResearch/kunomax-official-plugins](https://github.com/NousResearch/kunomax-official-plugins/tree/main/spotify) and is not part of Kunomax core. Tokens are stored in `~/.kunomax/auth.json` and refreshed automatically on 401; you only log in once per machine (refresh tokens expire after ~6 months; re-run `kunomax spotify login` when they do).
+Kunomax can control Spotify — playback, queue, search, playlists, saved tracks/albums, and listening history — through the official **`spotify` plugin** from the [plugin catalog](./plugins.md). It uses Spotify's Web API with PKCE OAuth. The plugin is maintained by Kunomax in [NousResearch/kunomax-official-plugins](https://github.com/aurotrone/kunomax-official-plugins/tree/main/spotify) and is not part of Kunomax core. Tokens are stored in `~/.kunomax/auth.json` and refreshed automatically on 401; you only log in once per machine (refresh tokens expire after ~6 months; re-run `kunomax spotify login` when they do).
 
 Unlike Kunomax' built-in OAuth integrations, Spotify requires every user to register their own lightweight developer app. Spotify does not let third parties ship a public OAuth app that anyone can use. It takes about two minutes and `kunomax spotify login` walks you through it.
 

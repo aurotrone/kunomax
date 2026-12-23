@@ -504,7 +504,7 @@ When you ask Kunomax to review a PR in a repository that has `.agents/checks/`, 
 
 ## Community
 
-- **Discord**: [discord.gg/NousResearch](https://discord.gg/NousResearch)
+- **Discord**: [github.com/aurotrone/kunomax](https://github.com/aurotrone/kunomax)
 - **GitHub Discussions**: For design proposals and architecture discussions
 - **Skills Hub**: Upload specialized skills and share with the community
 

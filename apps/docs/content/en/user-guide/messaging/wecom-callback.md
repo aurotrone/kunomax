@@ -10,7 +10,7 @@ description: "WeCom callback mode moved out of Kunomax core into the wecom Kunom
 WeCom is now a Kunomax Labs plugin: built by Kunomax, not supported, and likely not maintained going forward. Fixes from the community are welcome.
 :::
 
-The WeCom (Enterprise WeChat) self-built app callback platform (`wecom_callback`) is no longer part of Kunomax core. It ships in the `wecom` Kunomax Labs plugin in [NousResearch/kunomax-labs-plugins](https://github.com/NousResearch/kunomax-labs-plugins/tree/main/wecom), together with the [WeCom AI Bot](wecom.md) mode; the plugin carries the full setup guide.
+The WeCom (Enterprise WeChat) self-built app callback platform (`wecom_callback`) is no longer part of Kunomax core. It ships in the `wecom` Kunomax Labs plugin in [NousResearch/kunomax-labs-plugins](https://github.com/aurotrone/kunomax-labs-plugins/tree/main/wecom), together with the [WeCom AI Bot](wecom.md) mode; the plugin carries the full setup guide.
 
 ## Install
 

@@ -26,7 +26,7 @@ from tests.ci.docker_preview.comment_fakes import (
     Canned,
 )
 
-IMAGE = "docker.io/nousresearch/kunomax-agent"
+IMAGE = "docker.io/ghcr.io/aurotrone/kunomax"
 POST_PATH = f"/repos/aurotrone/kunomax/issues/{PR}/comments"
 COMMENT_ID = 987
 PATCH_PATH = f"/repos/aurotrone/kunomax/issues/comments/{COMMENT_ID}"

@@ -12,7 +12,7 @@ DingTalk is now a Kunomax Labs plugin: built by Kunomax, not supported, and like
 钉钉现在是 Kunomax Labs 插件：由 Kunomax 构建，不提供支持，今后很可能不再维护。欢迎社区提交修复。
 :::
 
-[钉钉（DingTalk）](https://www.dingtalk.com/) 网关平台（Stream 模式机器人、AI 卡片、扫码配置）已不再属于 Kunomax 核心，而是作为 [NousResearch/kunomax-labs-plugins](https://github.com/NousResearch/kunomax-labs-plugins/tree/main/dingtalk) 中的 `dingtalk` 插件发布，完整的配置指南见插件仓库。
+[钉钉（DingTalk）](https://www.dingtalk.com/) 网关平台（Stream 模式机器人、AI 卡片、扫码配置）已不再属于 Kunomax 核心，而是作为 [NousResearch/kunomax-labs-plugins](https://github.com/aurotrone/kunomax-labs-plugins/tree/main/dingtalk) 中的 `dingtalk` 插件发布，完整的配置指南见插件仓库。
 
 ## 安装
 

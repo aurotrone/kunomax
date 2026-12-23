@@ -185,9 +185,9 @@ def _write_refusal(inputs: Inputs, variant: str, tag: str, destination: str) -> 
         return "a single-arch tag"
     if parsed.desktop != (variant == "desktop"):
         return f"not the {variant} tag"
-    allowed = {"docker://docker.io/nousresearch/kunomax-agent:" + tag}
+    allowed = {"docker://docker.io/ghcr.io/aurotrone/kunomax:" + tag}
     if variant in inputs.validated:
-        allowed.add("docker://docker.io/nousresearch/kunomax-agent@" + inputs.validated[variant]["manifestDigest"])
+        allowed.add("docker://docker.io/ghcr.io/aurotrone/kunomax@" + inputs.validated[variant]["manifestDigest"])
     if destination not in allowed:
         return "not the preview repository, or not this run's build"
     return None

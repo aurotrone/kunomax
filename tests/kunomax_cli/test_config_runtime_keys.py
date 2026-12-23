@@ -173,7 +173,7 @@ def test_portable_plugin_declares_config_keys_in_its_kunomax_extension(kunomax_h
     plugin.mkdir(parents=True)
     (plugin / "plugin.json").write_text(json.dumps({
         "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json", "name": "portwidget",
-        "version": "1.0.0", "extensions": {"com.nousresearch.kunomax": {"config_keys": ["display.portwidget"]}},
+        "version": "1.0.0", "extensions": {"com.kunomaxagent.kunomax": {"config_keys": ["display.portwidget"]}},
     }))
 
     assert _set_notice("display.portwidget.size", "3", capsys)

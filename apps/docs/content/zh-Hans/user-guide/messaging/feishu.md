@@ -6,7 +6,7 @@ description: "飞书 / Lark 已从 Kunomax 核心移出，成为官方 feishu �
 
 # 飞书 / Lark
 
-[飞书 / Lark](https://open.feishu.cn/) 网关平台及其文档评论工具（`feishu_doc_read`、`feishu_drive_list_comments`、`feishu_drive_list_comment_replies`、`feishu_drive_reply_comment`、`feishu_drive_add_comment`）已不再属于 Kunomax 核心。它们作为 [NousResearch/kunomax-official-plugins](https://github.com/NousResearch/kunomax-official-plugins/tree/main/feishu) 中的官方 `feishu` 插件发布，完整的配置指南也在那里。
+[飞书 / Lark](https://open.feishu.cn/) 网关平台及其文档评论工具（`feishu_doc_read`、`feishu_drive_list_comments`、`feishu_drive_list_comment_replies`、`feishu_drive_reply_comment`、`feishu_drive_add_comment`）已不再属于 Kunomax 核心。它们作为 [NousResearch/kunomax-official-plugins](https://github.com/aurotrone/kunomax-official-plugins/tree/main/feishu) 中的官方 `feishu` 插件发布，完整的配置指南也在那里。
 
 ## 安装
 

@@ -55,7 +55,7 @@ _KEY_URL = "https://www.perplexity.ai/account/api"
 # request; the call already carries the user's own API key.
 def _headers() -> dict[str, str]:
     return {
-        "HTTP-Referer": "https://kunomax-agent.nousresearch.com",
+        "HTTP-Referer": "https://kunomaxagent.com",
         "X-Title": "Kunomax Agent",
         "User-Agent": kunomax_user_agent("KunomaxAgent"),
         "X-Pplx-Integration": "kunomax-agent",

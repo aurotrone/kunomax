@@ -488,7 +488,7 @@ def test_a_required_schema_secret_is_claimed_like_requires_env(tmp_path: Path, m
     folder.mkdir(parents=True)
     (folder / "plugin.json").write_text(json.dumps({
         "$schema": PLUGIN_SCHEMA_V1, "name": "portable-demo",
-        "extensions": {"com.nousresearch.kunomax": {"config_schema": schema}}}))
+        "extensions": {"com.kunomaxagent.kunomax": {"config_schema": schema}}}))
     _install(tmp_path, "native-demo", config_schema={"key": {"type": "secret", "required": True, "env": "NATIVE_TOKEN"}})
     claimed = {"PORTABLE_TOKEN": "portable-demo", "PORTABLE_DEMO_API_KEY": "portable-demo", "NATIVE_TOKEN": "native-demo"}
     free = ("SPARE_TOKEN", "PLAIN_NAME")

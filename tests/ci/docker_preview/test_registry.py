@@ -17,9 +17,9 @@ from scripts.ci.docker_preview import registry
 from tests.ci.docker_preview.fakes import CannedRegistry
 
 HOST = "https://registry-1.docker.io"
-TOKEN_URL = "https://auth.docker.io/token?service=registry.docker.io&scope=repository:nousresearch/kunomax-agent:pull"
+TOKEN_URL = "https://auth.docker.io/token?service=registry.docker.io&scope=repository:ghcr.io/aurotrone/kunomax:pull"
 TAG = "v0.23.3-pr1234-1a2b3c4"
-MANIFEST_URL = f"{HOST}/v2/nousresearch/kunomax-agent/manifests/{TAG}"
+MANIFEST_URL = f"{HOST}/v2/ghcr.io/aurotrone/kunomax/manifests/{TAG}"
 ACCEPT = ("application/vnd.oci.image.manifest.v1+json, application/vnd.oci.image.index.v1+json, "
           "application/vnd.docker.distribution.manifest.v2+json, application/vnd.docker.distribution.manifest.list.v2+json")
 DIGEST = "sha256:" + "a" * 64
@@ -98,7 +98,7 @@ def test_manifest_get_errors(answer):
 
 CONFIG = b'{"os": "linux"}'
 CONFIG_DIGEST = "sha256:" + hashlib.sha256(CONFIG).hexdigest()
-BLOB_URL = f"{HOST}/v2/nousresearch/kunomax-agent/blobs/{CONFIG_DIGEST}"
+BLOB_URL = f"{HOST}/v2/ghcr.io/aurotrone/kunomax/blobs/{CONFIG_DIGEST}"
 STORAGE = "https://production.cloudflare.docker.com/registry-v2/docker/registry/v2/blobs/sha256/x/data?verify=1"
 
 
@@ -125,7 +125,7 @@ def test_a_cross_origin_redirect_is_requested_once_without_authorization():
     {("GET", BLOB_URL): response(307, {"Location": STORAGE}), ("GET", STORAGE): response(403)},
     {("GET", BLOB_URL): response(307, {"Location": "http://production.cloudflare.docker.com/x"})},
     {("GET", BLOB_URL): response(307, {"Location": f"{HOST}/elsewhere"})},
-    {("GET", BLOB_URL): response(307, {"Location": "/v2/nousresearch/kunomax-agent/blobs/other"})},
+    {("GET", BLOB_URL): response(307, {"Location": "/v2/ghcr.io/aurotrone/kunomax/blobs/other"})},
     {("GET", BLOB_URL): response(307)},
     {("GET", BLOB_URL): response(302, {"Location": STORAGE})},
     {("GET", BLOB_URL): response(404)},

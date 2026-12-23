@@ -21,7 +21,7 @@ from pathlib import Path
 from typing import Any, Callable
 
 REPO = "aurotrone/kunomax"
-PACKS = "NousResearch/kunomax-language-packs"
+PACKS = "aurotrone/kunomax-language-packs"
 ENTRY = "plugin-catalog/kunomax-language-packs.yaml"
 BRANCH = "i18n/pin-language-packs"
 SOURCE_SHA = "tools/language-packs/.source-sha"
@@ -74,7 +74,7 @@ def check_staging(entry: str) -> None:
 
 def repin(text: str, sha: str, version: str) -> str:
     """The catalog entry with its pin and version replaced; nothing else touched."""
-    if not re.search(r"(?m)^repo: https://github\.com/NousResearch/kunomax-language-packs$", text) or re.search(r"(?m)^subdir:", text):
+    if not re.search(r"(?m)^repo: https://github\.com/aurotrone/kunomax-language-packs$", text) or re.search(r"(?m)^subdir:", text):
         raise ValueError("catalog must point to the standalone pack root")
     if not re.fullmatch(r"[0-9]+\.[0-9]+\.[0-9]+", version):
         raise ValueError("invalid pack version")

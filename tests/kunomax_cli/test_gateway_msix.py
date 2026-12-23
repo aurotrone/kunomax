@@ -10,10 +10,10 @@ from kunomax_cli.gateway_runtime_service_identity import _vbs_identity
 pytestmark = pytest.mark.platforms("any")
 
 _PACKAGE_PYTHON = (
-    r"C:\Program Files\WindowsApps\NousResearchInc.KunomaxAgent_2026.7512.1650.0_x64__sznbd6dv1j3v4"
+    r"C:\Program Files\WindowsApps\KunomaxAgentInc.KunomaxAgent_2026.7512.1650.0_x64__sznbd6dv1j3v4"
     r"\app\resources\agent-payload\tools\python-3.14\python.exe"
 )
-_ALIAS = r"C:\Users\Sam\AppData\Local\Microsoft\WindowsApps\NousResearchInc.KunomaxAgent_sznbd6dv1j3v4\kunomax.exe"
+_ALIAS = r"C:\Users\Sam\AppData\Local\Microsoft\WindowsApps\KunomaxAgentInc.KunomaxAgent_sznbd6dv1j3v4\kunomax.exe"
 _HOME = r"C:\Users\Sam\AppData\Local\kunomax"
 
 

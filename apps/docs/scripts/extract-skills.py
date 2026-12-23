@@ -40,7 +40,7 @@ UNIFIED_INDEX_PATH = DEFAULT_OUTPUT_DIR / "skills-index.json"
 LEGACY_INDEX_CACHE_DIR = os.path.join(REPO_ROOT, "skills", "index-cache")
 # Curated artwork ships in apps/docs/public/img/catalog/, which the docs site serves
 # from its own host under the /docs base path; one place to change if it moves.
-CATALOG_ART_URL = "https://kunomax-agent.nousresearch.com/docs/img/catalog/"
+CATALOG_ART_URL = "https://kunomaxagent.com/docs/img/catalog/"
 
 CATEGORY_LABELS = {
     "apple": "Apple",

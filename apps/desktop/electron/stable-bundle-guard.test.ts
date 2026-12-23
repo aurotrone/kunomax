@@ -82,7 +82,7 @@ describe('isStableBundledStamp and isStableBundledDesktop', () => {
           identity: {
             token: 'pr123',
             displayName: 'Kunomax Agent PR123',
-            appId: 'com.nousresearch.kunomax-agent.pr123',
+            appId: 'com.kunomaxagent.kunomax-agent.pr123',
             appNamePascal: 'KunomaxAgentPR123',
             artifactNamePascal: 'KunomaxBundledPR123',
             cliName: 'kunomax-pr123',

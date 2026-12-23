@@ -11,13 +11,13 @@
 <p align="center">
   <a href="https://kunomaxagent.com/">kunomaxagent.com</a> ·
   <a href="https://kunomaxagent.com/docs/">文档</a> ·
-  <a href="https://discord.gg/NousResearch">Discord</a> ·
+  <a href="https://github.com/aurotrone/kunomax">GitHub</a> ·
   <a href="LICENSE">MIT</a>
 </p>
 
 <p align="center" dir="ltr">
   <a href="https://apps.apple.com/us/app/kunomax-agent-by-nous-research/id6807440627"><img src="assets/app-store-badge.svg" height="40" alt="在 App Store 下载 iPhone 版 Kunomax Agent"></a>&nbsp;
-  <a href="https://play.google.com/store/apps/details?id=ai.nousresearch.kunomax.mobile"><img src="assets/google-play-badge.png" width="134" height="40" alt="在 Google Play 下载 Android 版 Kunomax Agent"></a>
+  <a href="https://play.google.com/store/apps/details?id=ai.kunomaxagent.mobile"><img src="assets/google-play-badge.png" width="134" height="40" alt="在 Google Play 下载 Android 版 Kunomax Agent"></a>
 </p>
 
 <p align="center" dir="ltr"><a href="README.md">English</a> · <a href="README.es.md">Español</a> · <strong>简体中文</strong> · <a href="README.ur-pk.md">اردو</a></p>
@@ -210,7 +210,7 @@ PM 引导、Python 3.14 测试环境和规范验证命令见
 
 ## 社区
 
-- 💬 [Discord](https://discord.gg/NousResearch)
+- 💬 [GitHub](https://github.com/aurotrone/kunomax)
 - 📚 [技能中心](https://agentskills.io)
 - 🐛 [问题反馈](https://github.com/aurotrone/kunomax/issues)
 - 💡 [讨论区](https://github.com/aurotrone/kunomax/discussions)

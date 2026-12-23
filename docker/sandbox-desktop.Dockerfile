@@ -5,9 +5,9 @@
 # Bot Screen, computer_use and the browser can live INSIDE the sandbox instead of
 # on the gateway host. No Kunomax runtime in here; the gateway shells in.
 #
-#   docker build -f docker/sandbox-desktop.Dockerfile -t nousresearch/kunomax-sandbox:desktop .
+#   docker build -f docker/sandbox-desktop.Dockerfile -t ghcr.io/aurotrone/kunomax-sandbox:desktop .
 #
-# Published as nousresearch/kunomax-sandbox:desktop by .github/workflows/sandbox-image.yml
+# Published as ghcr.io/aurotrone/kunomax-sandbox:desktop by .github/workflows/sandbox-image.yml
 # after each stable release, weekly, and on manual dispatch: it carries no Kunomax code, so it
 # does not track main, but the weekly rebuild picks up base-image and apt security fixes.
 # The tag lives in the ARG so CI and a local build read one place; hadolint cannot

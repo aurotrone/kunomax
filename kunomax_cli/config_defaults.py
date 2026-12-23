@@ -19,7 +19,7 @@ from kunomax_cli.config_schema import (
 #: user pins one. LEGACY_SANDBOX_IMAGES are the plain defaults that preceded the desktop stack
 #: (the 3.14 pin shipped between the two without a migration); a saved config still holding one
 #: is the template copied, and the config migration unsets it, never a user's own pin.
-DEFAULT_SANDBOX_IMAGE = "nousresearch/kunomax-sandbox:desktop"
+DEFAULT_SANDBOX_IMAGE = "ghcr.io/aurotrone/kunomax-sandbox:desktop"
 LEGACY_SANDBOX_IMAGES = ("nikolaik/python-nodejs:python3.11-nodejs20", "nikolaik/python-nodejs:python3.14-nodejs22")
 LEGACY_SANDBOX_IMAGE = LEGACY_SANDBOX_IMAGES[0]
 # Vercel Sandbox managed image (Vercel deprecated its `runtime` presets in Aug 2026).
@@ -1971,7 +1971,7 @@ DEFAULT_CONFIG: dict[str, Any] = {
     # release. The default URL mirrors the docs-site deploy; the docs and raw GitHub copies follow it.
     "model_catalog": {
         "enabled": True,
-        "url": "https://kunomax-assets.nousresearch.com/api/model-catalog.json",
+        "url": "https://assets.kunomaxagent.com/api/model-catalog.json",
         # Disk cache TTL in minutes. A /model open on an older cache sends one conditional request
         # (If-None-Match); nothing refreshes on a timer. Network failures silently use the stale
         # cache. Legacy `ttl_hours` is honoured if set.
@@ -2269,7 +2269,7 @@ DEFAULT_CONFIG: dict[str, Any] = {
             "send": False,
             # Ingest endpoint (override for staging/local). Deliberately NOT env- overridable.
             # Non-HTTPS refused unless the host is localhost.
-            "endpoint": "https://telemetry.nousresearch.com/v1/telemetry",
+            "endpoint": "https://telemetry.kunomaxagent.com/v1/telemetry",
         },
     },
 
@@ -2467,7 +2467,7 @@ DEFAULT_CONFIG: dict[str, Any] = {
         #   terminal  always inside the terminal backend (error when it cannot host one).
         #   gateway   always on the gateway host, even with a sandbox terminal: the agent's screen, browser
         #             and computer_use then act OUTSIDE the terminal sandbox. Explicit opt-in.
-        # The sandbox image needs the desktop stack: nousresearch/kunomax-sandbox:desktop.
+        # The sandbox image needs the desktop stack: ghcr.io/aurotrone/kunomax-sandbox:desktop.
         "placement": "auto",
     },
     "computer_use": {
@@ -2615,7 +2615,7 @@ DEFAULT_CONFIG: dict[str, Any] = {
         # Portal upstream serving the model is one where native is known clean. Native is the
         # better wire but on the OpenRouter-served path it re-writes the previous turn's cache on
         # 14-20% of consecutive calls in concurrent tool loops (measured 2026-09-06;
-        # NousResearch/api#227), so chat is the default until that is fixed.
+        # api#227), so chat is the default until that is fixed.
         "anthropic_wire": "chat",
         # Nous free tier: with no other provider configured, Kunomax sets up a free Nous identity on
         # first use (inference on nous/welcome + connectors) and offers `/login` (terminal:
@@ -2791,7 +2791,7 @@ OPTIONAL_ENV_VARS = OptionalEnvVars({
         password=False, advanced=True),
     "TOOL_GATEWAY_DOMAIN": _tool(
         "Shared tool-gateway domain suffix for Nous Subscribers only, used to derive vendor "
-        "hosts, e.g. nousresearch.com -> firecrawl-gateway.nousresearch.com",
+        "hosts, e.g. kunomaxagent.com -> firecrawl-gateway.kunomaxagent.com",
         "Tool-gateway domain suffix", None, password=False, advanced=True),
     "TOOL_GATEWAY_SCHEME": _tool(
         "Shared tool-gateway URL scheme for Nous Subscribers only, used to derive vendor hosts "

@@ -50,7 +50,7 @@ result before hitting Enter.
 mkdir -p ~/.kunomax
 docker run -it --rm \
   -v ~/.kunomax:/opt/data \
-  nousresearch/kunomax-agent setup
+  ghcr.io/aurotrone/kunomax setup
 ```
 
 This drops you into the setup wizard, which will prompt you for your API keys and write them to `~/.kunomax/.env`. You only need to do this once. It is highly recommended to set up a chat system for the gateway to work with at this point.
@@ -69,7 +69,7 @@ docker run -d \
   --restart unless-stopped \
   -v ~/.kunomax:/opt/data \
   -p 8642:8642 \
-  nousresearch/kunomax-agent gateway run
+  ghcr.io/aurotrone/kunomax gateway run
 ```
 
 Port 8642 exposes the gateway's [OpenAI-compatible API server](./features/api-server.md) and health endpoint. It's optional if you only use chat platforms (Telegram, Discord, etc.), but required if you want the dashboard or external tools to reach the gateway.
@@ -109,7 +109,7 @@ docker run -d \
   -e API_SERVER_HOST=0.0.0.0 \
   -e API_SERVER_KEY="$(openssl rand -hex 32)" \
   -e API_SERVER_CORS_ORIGINS='*' \
-  nousresearch/kunomax-agent gateway run
+  ghcr.io/aurotrone/kunomax gateway run
 ```
 
 Opening any port on an internet facing machine is a security risk. You should not do it unless you understand the risks.
@@ -136,7 +136,7 @@ docker run -d \
   --restart unless-stopped \
   -v ~/.kunomax:/opt/data \
   -p 127.0.0.1:9120:9120 \
-  nousresearch/kunomax-agent gateway run
+  ghcr.io/aurotrone/kunomax gateway run
 ```
 
 Then configure **Nous Portal OAuth** inside the container and restart the gateway:
@@ -170,7 +170,7 @@ Cloudflare Tunnel needs no published port because `cloudflared` dials out; it on
 ```yaml
 services:
   kunomax:
-    image: nousresearch/kunomax-agent
+    image: ghcr.io/aurotrone/kunomax
     command: gateway run
     restart: unless-stopped
     volumes:
@@ -214,7 +214,7 @@ docker run -d \
   -p 8642:8642 \
   -p 9119:9119 \
   -e KUNOMAX_DASHBOARD=1 \
-  nousresearch/kunomax-agent gateway run
+  ghcr.io/aurotrone/kunomax gateway run
 ```
 
 The dashboard is supervised by s6 — if it crashes, `s6-supervise` restarts it. Startup *refusals* are not crashes: when the dashboard exits with a fatal configuration error (e.g. the auth gate refuses a non-loopback bind with no provider registered — exit code 78), the s6 finish script parks the service instead of restarting, and the refusal message appears in `docker logs <container>`. A parked dashboard stays down until the container restarts: fix the configuration, then run `docker restart <container>`. A refusal a restart may clear (a sign-in plugin that failed to load) exits 1 and keeps restarting. Dashboard stdout/stderr is forwarded to `docker logs <container>` (no prefix; the gateway's own output now lives in a per-agent s6-log file — see [Where the logs go](#where-the-logs-go) below — so the two streams don't clash).
@@ -297,7 +297,7 @@ docker exec kunomax kunomax config set webapp.public_url https://dashboard.examp
      -v ~/.kunomax:/opt/data \
      -p 8642:8642 \
      -p 9119:9119 \
-     nousresearch/kunomax-agent gateway run
+     ghcr.io/aurotrone/kunomax gateway run
    ```
 
    As with [Upgrading](#upgrading), the data directory is kept and anything installed into the container's own filesystem is not.
@@ -345,7 +345,7 @@ To open an interactive chat session against a running data directory:
 ```sh
 docker run -it --rm \
   -v ~/.kunomax:/opt/data \
-  nousresearch/kunomax-agent
+  ghcr.io/aurotrone/kunomax
 ```
 
 Or if you have already opened a terminal in your running container (via Docker Desktop for instance), just run:
@@ -486,7 +486,7 @@ In those cases, declare one service per agent with distinct `container_name`, `v
 ```yaml
 services:
   kunomax-work:
-    image: nousresearch/kunomax-agent:latest
+    image: ghcr.io/aurotrone/kunomax:latest
     container_name: kunomax-work
     restart: unless-stopped
     command: gateway run
@@ -496,7 +496,7 @@ services:
       - ~/.kunomax-work:/opt/data
 
   kunomax-personal:
-    image: nousresearch/kunomax-agent:latest
+    image: ghcr.io/aurotrone/kunomax:latest
     container_name: kunomax-personal
     restart: unless-stopped
     command: gateway run
@@ -537,7 +537,7 @@ docker run -it --rm \
   -v ~/.kunomax:/opt/data \
   -e ANTHROPIC_API_KEY="sk-ant-..." \
   -e OPENAI_API_KEY="sk-..." \
-  nousresearch/kunomax-agent
+  ghcr.io/aurotrone/kunomax
 ```
 
 Direct `-e` flags override values from `.env`. This is useful for CI/CD or secrets-manager integrations where you don't want keys on disk.
@@ -553,7 +553,7 @@ For persistent deployment with both the gateway and dashboard, a `docker-compose
 ```yaml
 services:
   kunomax:
-    image: nousresearch/kunomax-agent:latest
+    image: ghcr.io/aurotrone/kunomax:latest
     container_name: kunomax
     restart: unless-stopped
     command: gateway run
@@ -608,7 +608,7 @@ ctl.!default {
 Then build a small derived image with the ALSA PulseAudio plugin installed:
 
 ```dockerfile title="Dockerfile.audio"
-FROM nousresearch/kunomax-agent:latest
+FROM ghcr.io/aurotrone/kunomax:latest
 
 USER root
 RUN apt-get update \
@@ -677,7 +677,7 @@ docker run -d \
   --restart unless-stopped \
   --memory=4g --cpus=2 \
   -v ~/.kunomax:/opt/data \
-  nousresearch/kunomax-agent gateway run
+  ghcr.io/aurotrone/kunomax gateway run
 ```
 
 ## What the Dockerfile does
@@ -767,7 +767,7 @@ If you must override the entrypoint, add Docker's init as PID 1 so orphans are r
 ```yaml
 services:
   kunomax-dashboard:
-    image: nousresearch/kunomax-agent:latest
+    image: ghcr.io/aurotrone/kunomax:latest
     init: true                                      # docker-init becomes PID 1 and reaps orphans
     entrypoint: ["/opt/kunomax/.venv/bin/kunomax"]
     command: ["dashboard", "--host", "0.0.0.0", "--port", "9119", "--no-open", "--skip-build"]
@@ -816,13 +816,13 @@ When a migration is needed, Kunomax writes timestamped backups next to
 `config.yaml` and `.env` first.
 
 ```sh
-docker pull nousresearch/kunomax-agent:latest
+docker pull ghcr.io/aurotrone/kunomax:latest
 docker rm -f kunomax
 docker run -d \
   --name kunomax \
   --restart unless-stopped \
   -v ~/.kunomax:/opt/data \
-  nousresearch/kunomax-agent gateway run
+  ghcr.io/aurotrone/kunomax gateway run
 ```
 
 Or with Docker Compose:
@@ -863,10 +863,10 @@ This is a good fit for tools that are quick to install and used occasionally. Fo
 
 ### Durable installs — build a derived image
 
-When a tool must be available immediately on every container start with no re-install delay, build a new image that inherits from `nousresearch/kunomax-agent` and installs the tool in a layer:
+When a tool must be available immediately on every container start with no re-install delay, build a new image that inherits from `ghcr.io/aurotrone/kunomax` and installs the tool in a layer:
 
 ```dockerfile
-FROM nousresearch/kunomax-agent:latest
+FROM ghcr.io/aurotrone/kunomax:latest
 
 USER root
 RUN apt-get update \
@@ -887,7 +887,7 @@ docker run -d \
   my-kunomax:latest gateway run
 ```
 
-The entrypoint script and `/opt/data` semantics are inherited unchanged, so the rest of this page still applies. Remember to rebuild the image when pulling a newer upstream `nousresearch/kunomax-agent`.
+The entrypoint script and `/opt/data` semantics are inherited unchanged, so the rest of this page still applies. Remember to rebuild the image when pulling a newer upstream `ghcr.io/aurotrone/kunomax`.
 
 ### Complex tools or multi-service stacks — run a sidecar container
 
@@ -896,7 +896,7 @@ For tools that bring their own service (a database, a web server, a queue, a hea
 ```yaml
 services:
   kunomax:
-    image: nousresearch/kunomax-agent:latest
+    image: ghcr.io/aurotrone/kunomax:latest
     container_name: kunomax
     restart: unless-stopped
     command: gateway run
@@ -954,7 +954,7 @@ services:
             - capabilities: [gpu]
 
   kunomax:
-    image: nousresearch/kunomax-agent:latest
+    image: ghcr.io/aurotrone/kunomax:latest
     container_name: kunomax
     restart: unless-stopped
     command: gateway run
@@ -998,7 +998,7 @@ docker run -d \
   --name kunomax \
   -v ~/.kunomax:/opt/data \
   -p 8642:8642 \
-  nousresearch/kunomax-agent gateway run
+  ghcr.io/aurotrone/kunomax gateway run
 ```
 
 ```yaml
@@ -1017,7 +1017,7 @@ docker run -d \
   --name kunomax \
   --network host \
   -v ~/.kunomax:/opt/data \
-  nousresearch/kunomax-agent gateway run
+  ghcr.io/aurotrone/kunomax gateway run
 ```
 
 ```yaml
@@ -1080,7 +1080,7 @@ docker run -d \
   --name kunomax \
   -e PUID=1000 -e PGID=10 \
   -v /volume1/docker/kunomax:/opt/data \
-  nousresearch/kunomax-agent gateway run
+  ghcr.io/aurotrone/kunomax gateway run
 ```
 
 The first boot with a new `PUID` re-owns the files UID 10000 left in the data directory, once, and records that in `/opt/data/.kunomax-uid-remap`; later boots with the same `PUID` skip the walk, so restarts stay fast on large volumes. If you copy files owned by UID 10000 into the directory from the host afterwards (a backup restore, say), delete that file and restart to re-own them.
@@ -1114,7 +1114,7 @@ docker run -d \
   --name kunomax \
   --shm-size=1g \
   -v ~/.kunomax:/opt/data \
-  nousresearch/kunomax-agent gateway run
+  ghcr.io/aurotrone/kunomax gateway run
 ```
 
 ### Gateway not reconnecting after network issues
@@ -1129,6 +1129,6 @@ docker restart kunomax
 
 ```sh
 docker logs --tail 50 kunomax          # Recent logs
-docker run -it --rm nousresearch/kunomax-agent:latest --version   # Verify version
+docker run -it --rm ghcr.io/aurotrone/kunomax:latest --version   # Verify version
 docker stats kunomax                    # Resource usage
 ```

@@ -253,28 +253,28 @@ describe('buildToolView browser_navigate title', () => {
     const view = buildToolView(
       part({
         toolName: 'browser_navigate',
-        args: { url: 'https://kunomax-agent.nousresearch.com/docs' },
+        args: { url: 'https://kunomaxagent.com/docs' },
         result: { success: false, error: 'Command timed out after 60 seconds' }
       }),
       ''
     )
 
     expect(view.status).toBe('error')
-    expect(view.title).toContain('kunomax-agent.nousresearch.com/docs')
+    expect(view.title).toContain('kunomaxagent.com/docs')
   })
 
   it('shows opened title on success', () => {
     const view = buildToolView(
       part({
         toolName: 'browser_navigate',
-        args: { url: 'https://kunomax-agent.nousresearch.com/docs' },
-        result: { success: true, url: 'https://kunomax-agent.nousresearch.com/docs', title: 'Docs' }
+        args: { url: 'https://kunomaxagent.com/docs' },
+        result: { success: true, url: 'https://kunomaxagent.com/docs', title: 'Docs' }
       }),
       ''
     )
 
     expect(view.status).toBe('success')
-    expect(view.title).toContain('kunomax-agent.nousresearch.com/docs')
+    expect(view.title).toContain('kunomaxagent.com/docs')
   })
 })
 

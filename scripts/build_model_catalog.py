@@ -20,8 +20,8 @@ Output: ``apps/docs/public/api/model-catalog.json`` (served at
 Kunomax clients fetch, which a web redirect cannot repair.
 
 Live URL (after ``deploy-site.yml`` runs on merge to main):
-``https://kunomax-assets.nousresearch.com/api/model-catalog.json``, a mirror of
-``https://kunomax-agent.nousresearch.com/docs/api/model-catalog.json``
+``https://assets.kunomaxagent.com/api/model-catalog.json``, a mirror of
+``https://kunomaxagent.com/docs/api/model-catalog.json``
 """
 
 from __future__ import annotations
@@ -76,7 +76,7 @@ def build_catalog() -> dict:
         "updated_at": datetime.now(UTC).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "metadata": {
             "source": "kunomax-agent repo",
-            "docs": "https://kunomax-agent.nousresearch.com/docs/reference/model-catalog",
+            "docs": "https://kunomaxagent.com/docs/reference/model-catalog",
         },
         "providers": {
             "openrouter": {

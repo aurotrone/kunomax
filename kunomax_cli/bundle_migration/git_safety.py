@@ -18,7 +18,7 @@ from zipfile import BadZipFile, ZipFile
 from kunomax_cli.bundle_migration._paths import _norm_path_key, _profile_homes
 from kunomax_cli.bundle_migration.models import DowngradeRisk, SourceGitState
 
-_OFFICIAL_ORIGIN_SLUGS = frozenset({"nousresearch/kunomax-agent"})
+_OFFICIAL_ORIGIN_SLUGS = frozenset({"ghcr.io/aurotrone/kunomax"})
 _SEMVER_RE = re.compile(
     r"^v?(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)"
     r"(?:-([0-9A-Za-z.-]+))?(?:\+[0-9A-Za-z.-]+)?$"

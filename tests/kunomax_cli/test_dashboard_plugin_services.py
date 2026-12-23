@@ -120,7 +120,7 @@ def _panel(plugins: Path, *, portable: bool = False, body: str = "def register(c
     if portable:
         (root / "plugin.json").write_text(json.dumps({
             "$schema": PLUGIN_SCHEMA_V1, "name": NAME,
-            "extensions": {"com.nousresearch.kunomax": {"config_schema": _PORTABLE_SCHEMA}}}))
+            "extensions": {"com.kunomaxagent.kunomax": {"config_schema": _PORTABLE_SCHEMA}}}))
     else:
         (root / "plugin.yaml").write_text(f"name: {NAME}\nversion: '1.0'\nrequires_env: [{KEY}]\n")
         (root / "__init__.py").write_text(body)

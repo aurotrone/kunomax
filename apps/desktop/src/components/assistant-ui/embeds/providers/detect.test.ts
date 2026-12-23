@@ -117,7 +117,7 @@ describe('detectEmbed — Twitter/X', () => {
 describe('detectEmbed — non-matches', () => {
   it.each([
     'https://example.com/watch?v=dQw4w9WgXcQ',
-    'https://github.com/NousResearch/kunomax',
+    'https://github.com/aurotrone/kunomax',
     'not-a-url',
     'ftp://youtube.com/watch?v=dQw4w9WgXcQ',
     'mailto:someone@youtube.com'

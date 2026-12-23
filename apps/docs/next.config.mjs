@@ -41,7 +41,7 @@ const config = withMDX({
           "script-src 'self' 'unsafe-inline' https://vercel.live",
           "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
           "img-src 'self' data: blob: https:", "font-src 'self' data: https:",
-          "media-src 'self' https://nousresearch.github.io https://kunomax-assets.nousresearch.com",
+          "media-src 'self' https://nousresearch.github.io https://assets.kunomaxagent.com",
           "connect-src 'self' https://nousresearch.github.io https://*.algolia.net https://*.algolianet.com https://vercel.live",
           "frame-src 'self' https://www.youtube.com https://www.youtube-nocookie.com https://vercel.live",
           "worker-src 'self' blob:",

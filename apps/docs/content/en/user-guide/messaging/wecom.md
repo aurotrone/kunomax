@@ -10,7 +10,7 @@ description: "WeCom moved out of Kunomax core into the wecom Kunomax Labs plugin
 WeCom is now a Kunomax Labs plugin: built by Kunomax, not supported, and likely not maintained going forward. Fixes from the community are welcome.
 :::
 
-The [WeCom](https://work.weixin.qq.com/) (Enterprise WeChat) gateway platform is no longer part of Kunomax core. It ships as the `wecom` Kunomax Labs plugin in [NousResearch/kunomax-labs-plugins](https://github.com/NousResearch/kunomax-labs-plugins/tree/main/wecom), which carries the full setup guide. The same plugin serves both WeCom modes: the AI Bot WebSocket gateway (this page) and the [self-built app callback](wecom-callback.md).
+The [WeCom](https://work.weixin.qq.com/) (Enterprise WeChat) gateway platform is no longer part of Kunomax core. It ships as the `wecom` Kunomax Labs plugin in [NousResearch/kunomax-labs-plugins](https://github.com/aurotrone/kunomax-labs-plugins/tree/main/wecom), which carries the full setup guide. The same plugin serves both WeCom modes: the AI Bot WebSocket gateway (this page) and the [self-built app callback](wecom-callback.md).
 
 ## Install
 

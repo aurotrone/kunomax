@@ -3901,7 +3901,7 @@ tips:
   t279: "KUNOMAX_DEV=1 omseil houermodus-bespeuring vir plaaslike ontwikkeling."
   t280: "Elke MCP-bediener kry sy eie gereedskapstel (mcp-servername) wat onafhanklik via kunomax tools aan- of afgeskakel kan word."
   t281: "MCP ${ENV_VAR}-plekhouers in die konfigurasie word by bedienerbegin opgelos — insluitend veranderlikes uit ~/.kunomax/.env."
-  t282: "Vaardighede uit vertroude bewaarplekke (NousResearch) kry 'n 'trusted'-sekuriteitsvlak; gemeenskapsvaardighede kry ekstra skandering."
+  t282: "Vaardighede uit vertroude bewaarplekke (aurotrone) kry 'n 'trusted'-sekuriteitsvlak; gemeenskapsvaardighede kry ekstra skandering."
   t283: "Die vaardigheidskwarantyn by ~/.kunomax/skills/.hub/quarantine/ hou vaardighede wat op sekuriteitshersiening wag."
   t284: "/steer <prompt> voeg 'n nota na die volgende gereedskapsoproep in — stuur die rigting middel in 'n taak sonder om te onderbreek."
   t285: "/goal <text> stel 'n staande Ralph-lus-doelwit — Kunomax gaan outomaties beurt na beurt voort totdat 'n beoordelaar sê dit is klaar."

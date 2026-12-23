@@ -4,7 +4,7 @@ contact_links:
     url: https://github.com/aurotrone/kunomax/security/advisories/new
     about: Report vulnerabilities privately — never in a public issue. Read SECURITY.md for scope first.
   - name: 💬 Kunomax Discord
-    url: https://discord.gg/NousResearch
+    url: https://github.com/aurotrone/kunomax
     about: For quick questions, showcasing projects, sharing skills, and community chat.
   - name: 📖 Documentation
     url: https://github.com/aurotrone/kunomax/blob/main/README.md

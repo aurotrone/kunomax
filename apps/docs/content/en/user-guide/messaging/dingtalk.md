@@ -10,7 +10,7 @@ description: "DingTalk moved out of Kunomax core into the dingtalk Kunomax Labs 
 DingTalk is now a Kunomax Labs plugin: built by Kunomax, not supported, and likely not maintained going forward. Fixes from the community are welcome.
 :::
 
-The [DingTalk](https://www.dingtalk.com/) gateway platform (Stream Mode bot, AI Cards, QR-code setup) is no longer part of Kunomax core. It ships as the `dingtalk` plugin in [NousResearch/kunomax-labs-plugins](https://github.com/NousResearch/kunomax-labs-plugins/tree/main/dingtalk), which carries the full setup guide.
+The [DingTalk](https://www.dingtalk.com/) gateway platform (Stream Mode bot, AI Cards, QR-code setup) is no longer part of Kunomax core. It ships as the `dingtalk` plugin in [NousResearch/kunomax-labs-plugins](https://github.com/aurotrone/kunomax-labs-plugins/tree/main/dingtalk), which carries the full setup guide.
 
 ## Install
 

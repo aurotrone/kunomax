@@ -118,7 +118,7 @@ export function isServerSideHttpError(error: unknown): {
  *    runs BEFORE the readiness loop; and
  *  - readiness-probe exhaustion in waitForKunomaxReady().
  *
- * Returns null unless the backend is a *.agents.nousresearch.com host AND the
+ * Returns null unless the backend is a *.agents.kunomaxagent.com host AND the
  * error classifies as 502/503/504. When it matches, returns an error carrying:
  * isCloudBackendDown, statusCode, detail, and the original cause. The renderer
  * overlay keys on isCloudBackendDown/statusCode; main owns the classification.
@@ -150,7 +150,7 @@ export function makeNousCloudBackendDownError(baseUrl: string, error: unknown): 
       `(HTTP ${serverError.statusCode}: server-side fault). ` +
       'Check https://portal.nousresearch.com for backend status, ' +
       shellMessages.switchToLocalMode() +
-      'You can also reach out on Discord at discord.gg/NousResearch ' +
+      'You can also reach out on Discord at github.com/aurotrone/kunomax ' +
       'for immediate assistance. ' +
       `Original detail: ${detail}`
   ) as any
@@ -165,7 +165,7 @@ export function makeNousCloudBackendDownError(baseUrl: string, error: unknown): 
 
 /**
  * True when the backend URL points at a Nous-managed Kunomax Cloud instance
- * (e.g. ares-3009.agents.nousresearch.com, or its staging twin). These are
+ * (e.g. ares-3009.agents.kunomaxagent.com, or its staging twin). These are
  * hosted machines the user cannot restart themselves — a 503 from one means
  * the server is down and the recovery path is Portal/Discord/wait.
  */

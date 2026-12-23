@@ -48,7 +48,7 @@ CHANNEL_MAIN = "main"
 CHANNEL_STABLE = "stable"
 CHANNEL_CANARY = "canary"
 
-_DESKTOP_CANARY_DOWNLOADS_URL = "https://kunomax-assets.nousresearch.com/releases/canary/index.html"
+_DESKTOP_CANARY_DOWNLOADS_URL = "https://assets.kunomaxagent.com/releases/canary/index.html"
 _DESKTOP_STORE_CANARY_DOCS_URL = "https://kunomaxagent.com/docs/getting-started/updating#canary-nightly-builds"
 _DESKTOP_STABLE_DOWNLOADS_URL = "https://kunomaxagent.com/"
 # Tuple (not set) so malformed non-hashable JSON stamp fields return False instead of TypeError.
@@ -56,8 +56,8 @@ _DESKTOP_PACKAGE_MECHANISMS = ("electron-updater", "app-installer", "microsoft-s
 _STEWARD_DESKTOP = "desktop-app"
 # Native identity fields that collide with regular Stable (apps/desktop/product-identity.cjs).
 _STABLE_DESKTOP_IDENTITY_MARKERS = (
-    ("appId", "com.nousresearch.kunomax-bundled"),
-    ("msixAppIdWithOrg", "NousResearch.KunomaxBundled"),
+    ("appId", "com.kunomaxagent.kunomax-bundled"),
+    ("msixAppIdWithOrg", "KunomaxAgent.KunomaxBundled"),
     ("cliName", "kunomax"),
 )
 

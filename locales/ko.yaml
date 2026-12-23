@@ -3901,7 +3901,7 @@ tips:
   t279: "KUNOMAX_DEV=1은 로컬 개발을 위해 컨테이너 모드 감지를 건너뛰어요."
   t280: "각 MCP 서버는 자체 도구 세트(mcp-servername)를 가지며, kunomax tools로 독립적으로 켜고 끌 수 있어요."
   t281: "설정의 MCP ${ENV_VAR} 자리 표시자는 서버 실행 시점에 해석돼요 — ~/.kunomax/.env의 변수도 포함해요."
-  t282: "신뢰된 저장소(NousResearch)의 스킬은 'trusted' 보안 등급을 받고, 커뮤니티 스킬은 추가 검사를 거쳐요."
+  t282: "신뢰된 저장소(aurotrone)의 스킬은 'trusted' 보안 등급을 받고, 커뮤니티 스킬은 추가 검사를 거쳐요."
   t283: "~/.kunomax/skills/.hub/quarantine/의 스킬 격리 구역에는 보안 리뷰를 기다리는 스킬이 보관돼요."
   t284: "/steer <prompt>는 다음 도구 호출 뒤에 메모를 끼워 넣어요 — 중단 없이 작업 도중 방향을 조정할 수 있어요."
   t285: "/goal <text>는 지속적인 Ralph 루프 목표를 설정해요 — 판정자가 완료라고 할 때까지 Kunomax가 턴을 계속 이어가요."

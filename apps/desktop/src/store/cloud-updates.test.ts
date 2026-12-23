@@ -17,7 +17,7 @@ afterEach(() => {
 
 describe('Kunomax Cloud owns updates', () => {
   it('native Desktop connected to a Cloud agent: only the backend is Cloud-owned', () => {
-    $connection.set(remote('https://lab.agents.nousresearch.com', 'cloud'))
+    $connection.set(remote('https://lab.agents.kunomaxagent.com', 'cloud'))
     expect($cloudOwnsUpdates.get()).toEqual({ backend: true, client: false })
     // The generic "Update Kunomax" command then updates this machine's app.
     expect(updateTargetFor($connection.get())).toBe('client')
@@ -33,7 +33,7 @@ describe('Kunomax Cloud owns updates', () => {
 
   it('a Webapp tab served by a Cloud agent hides every update target', () => {
     document.documentElement.dataset.kunomaxDesktopHost = 'browser'
-    vi.stubGlobal('location', new URL('https://lab--app.agents.nousresearch.com/'))
+    vi.stubGlobal('location', new URL('https://lab--app.agents.kunomaxagent.com/'))
     expect(cloudOwnsUpdates('client', null)).toBe(true)
     expect(cloudOwnsUpdates('backend', null)).toBe(true)
 

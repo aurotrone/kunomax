@@ -48,7 +48,7 @@ def _fake_launchctl(monkeypatch, calls):
 def test_remove_launchd_gateway_sweeps_both_label_patterns(launch_agents, monkeypatch):
     current = launch_agents / "ai.kunomax.gateway.plist"
     profiled = launch_agents / "ai.kunomax.gateway-work.plist"
-    legacy = launch_agents / "io.nousresearch.kunomax-agent.gateway.plist"
+    legacy = launch_agents / "io.kunomaxagent.gateway.plist"
     unrelated = launch_agents / "com.other.agent.plist"
     for p in (current, profiled, legacy, unrelated):
         p.write_text("<plist/>", encoding="utf-8")
@@ -61,7 +61,7 @@ def test_remove_launchd_gateway_sweeps_both_label_patterns(launch_agents, monkey
     assert unrelated.exists()  # never touch another app's agent
     labels = {c[-1].rsplit("/", 1)[-1] for c in calls if c[1] == "bootout"}
     assert labels == {"ai.kunomax.gateway", "ai.kunomax.gateway-work",
-                      "io.nousresearch.kunomax-agent.gateway"}
+                      "io.kunomaxagent.gateway"}
 
 
 def test_remove_launchd_gateway_returns_false_when_no_plists(launch_agents, monkeypatch):
@@ -79,11 +79,11 @@ def test_remove_desktop_app_leftovers_removes_kunomax_library_entries(fake_home)
     library = fake_home / "Library"
     ours = []
     for parent, name in (
-        ("Caches", "com.nousresearch.kunomax"),
+        ("Caches", "com.kunomaxagent.kunomax"),
         ("Logs", "Kunomax"),
-        ("WebKit", "com.nousresearch.kunomax"),
-        ("HTTPStorages", "com.nousresearch.kunomax"),
-        ("Saved Application State", "com.nousresearch.kunomax.savedState"),
+        ("WebKit", "com.kunomaxagent.kunomax"),
+        ("HTTPStorages", "com.kunomaxagent.kunomax"),
+        ("Saved Application State", "com.kunomaxagent.kunomax.savedState"),
     ):
         d = library / parent / name
         d.mkdir(parents=True)

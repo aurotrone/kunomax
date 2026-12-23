@@ -5,8 +5,8 @@ import { resolvePluginSourceLinks } from './plugin-source-urls'
 describe('resolvePluginSourceLinks', () => {
   it('maps owner/repo to github browse and clone urls', () => {
     expect(resolvePluginSourceLinks('NousResearch/kunomax-example-plugins')).toEqual({
-      gitUrl: 'https://github.com/NousResearch/kunomax-example-plugins.git',
-      browseUrl: 'https://github.com/NousResearch/kunomax-example-plugins',
+      gitUrl: 'https://github.com/aurotrone/kunomax-example-plugins.git',
+      browseUrl: 'https://github.com/aurotrone/kunomax-example-plugins',
       subdir: null
     })
   })

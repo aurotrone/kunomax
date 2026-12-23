@@ -40,7 +40,7 @@ const STATUS_POLL_MS = 10_000
 // While a Start builds and registers, the status names its step: read it often enough to follow.
 const START_PROGRESS_POLL_MS = 1000
 // Kunomax has one owner: why a sign-in that admits several accounts warrants a warning, and what to do instead.
-const ONE_OWNER_DOCS_URL = 'https://kunomax-agent.nousresearch.com/docs/user-guide/features/web-dashboard#one-owner-per-kunomax'
+const ONE_OWNER_DOCS_URL = 'https://kunomaxagent.com/docs/user-guide/features/web-dashboard#one-owner-per-kunomax'
 
 /**
  * The config says what the gateway serves from its next start; the gateway says what it serves now.

@@ -27,7 +27,7 @@ import {
 } from '@/store/updates'
 
 const RELEASE_NOTES_URL = 'https://github.com/aurotrone/kunomax/releases'
-const INSTALLER_URL = 'https://kunomax-agent.nousresearch.com/'
+const INSTALLER_URL = 'https://kunomaxagent.com/'
 
 export type UpdateStatusTone = 'idle' | 'available' | 'error' | 'unsupported'
 

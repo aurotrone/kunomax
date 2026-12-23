@@ -249,7 +249,7 @@ def test_no_channels_install_takes_the_labs_plugin_for_a_set_up_dingtalk_home(mo
     from kunomax_cli.plugin_catalog import PluginCatalogEntry
     from kunomax_constants import get_kunomax_home
 
-    entry = PluginCatalogEntry(name="dingtalk", repo="https://github.com/NousResearch/kunomax-labs-plugins",
+    entry = PluginCatalogEntry(name="dingtalk", repo="https://github.com/aurotrone/kunomax-labs-plugins",
                                sha="1" * 40, description="DingTalk.", maintainer="Kunomax", tier="community",
                                category="platform")
     monkeypatch.setattr(plugin_catalog, "load_catalog_live", lambda: [entry])

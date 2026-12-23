@@ -63,11 +63,11 @@ def test_a_full_publish_has_the_whole_schema(env):
         "pr": 1234, "headSha": HEAD, "headRepo": "someone/kunomax-agent",
         "request": {"commentId": 555, "login": "octocat", "userId": 583231, "authorized": True},
         "base": "0.23.3", "version": "0.23.3+12.g1a2b3c4",
-        "registry": "docker.io", "imageRepository": "nousresearch/kunomax-agent", "platform": "linux/amd64",
+        "registry": "docker.io", "imageRepository": "ghcr.io/aurotrone/kunomax", "platform": "linux/amd64",
         "variants": {
-            "slim": {"tag": SLIM, "ref": f"docker.io/nousresearch/kunomax-agent:{SLIM}",
+            "slim": {"tag": SLIM, "ref": f"docker.io/ghcr.io/aurotrone/kunomax:{SLIM}",
                      "outcome": "published", "digest": DIGEST["slim"], "detail": None},
-            "desktop": {"tag": f"{SLIM}-desktop", "ref": f"docker.io/nousresearch/kunomax-agent:{SLIM}-desktop",
+            "desktop": {"tag": f"{SLIM}-desktop", "ref": f"docker.io/ghcr.io/aurotrone/kunomax:{SLIM}-desktop",
                         "outcome": "published", "digest": DIGEST["desktop"], "detail": None},
         },
         "jobs": {"auth": "success", "plan": "success", "build": "success", "publish": "success"},
@@ -236,7 +236,7 @@ def test_main_writes_the_result_and_a_summary_without_the_title(env, tmp_path):
     data = json.loads((tmp_path / "preview-result.json").read_text(encoding="utf-8"))
     assert data["status"] == "published"
     summary = (tmp_path / "summary.md").read_text(encoding="utf-8") if (tmp_path / "summary.md").exists() else ""
-    assert "| slim | `docker.io/nousresearch/kunomax-agent:" in summary
+    assert "| slim | `docker.io/ghcr.io/aurotrone/kunomax:" in summary
     assert "`octocat`" in summary and "`someone/kunomax-agent`" in summary
     assert "TITLE-MUST-NOT-LEAK" not in summary
     assert "```json" in summary
@@ -250,7 +250,7 @@ def test_main_writes_the_result_and_a_summary_without_the_title(env, tmp_path):
 def test_the_summary_says_how_each_variant_was_matched(env, outcome, detail):
     # "existing" is not always a byte comparison: the summary carries publish's own words for it.
     text = report.summary(result(env, SLIM_OUTCOME=outcome, SLIM_DETAIL=detail))
-    assert (f"| slim | `docker.io/nousresearch/kunomax-agent:{SLIM}` | {outcome} | `{DIGEST['slim']}` | {detail} |"
+    assert (f"| slim | `docker.io/ghcr.io/aurotrone/kunomax:{SLIM}` | {outcome} | `{DIGEST['slim']}` | {detail} |"
             in text)
     assert "| variant | ref | outcome | digest | detail |" in text
 

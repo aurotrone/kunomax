@@ -27,7 +27,7 @@ Full docs: https://kunomaxagent.com/docs/integrations/providers
 | bedrock / vertex / azure-foundry | Cloud SDK / key | AWS SDK creds / Vertex ADC / `AZURE_FOUNDRY_API_KEY` |
 | custom | Config | `model.base_url` + `model.api_key` in config.yaml |
 
-GitHub Copilot (`copilot`, `copilot-acp`) is a labs plugin, not core: `kunomax plugins install github-copilot`, then `kunomax auth add copilot` (https://github.com/NousResearch/kunomax-labs-plugins/tree/main/github-copilot).
+GitHub Copilot (`copilot`, `copilot-acp`) is a labs plugin, not core: `kunomax plugins install github-copilot`, then `kunomax auth add copilot` (https://github.com/aurotrone/kunomax-labs-plugins/tree/main/github-copilot).
 
 Multiple credentials per provider pool and rotate automatically (`kunomax auth`).
 Fallback chain when the primary fails: `kunomax fallback add|remove|list`.

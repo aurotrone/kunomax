@@ -12,7 +12,7 @@ test('canonical-origin results become root-relative links that keep query and ha
 
 test('results indexed under the pre-cutover host still open', () => {
   assert.equal(
-    transformResultUrl('https://kunomax-agent.nousresearch.com/docs/user-guide/cli#setup'),
+    transformResultUrl('https://kunomaxagent.com/docs/user-guide/cli#setup'),
     '/docs/user-guide/cli#setup',
   );
 });

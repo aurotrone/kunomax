@@ -60,13 +60,13 @@ def reset_bundled_skill(name: str, restore: bool = False) -> dict:
     return {"ok": True, "action": action, "message": message, "synced": synced}
 
 
-_OWN_REPO_PREFIXES = ("nousresearch/kunomax-agent/skills/", "skills-sh/nousresearch/kunomax-agent/")
+_OWN_REPO_PREFIXES = ("ghcr.io/aurotrone/kunomax/skills/", "skills-sh/ghcr.io/aurotrone/kunomax/")
 
 
 def bundled_skill_for_install(identifier: str) -> Optional[str]:
     """Bundled skill name an install identifier means, else None: a bare bundled name, or this
     repo's own copy of one (``aurotrone/kunomax/skills/<cat>/<name>``, which the Skills Hub
-    site hands out for built-ins, or its ``skills-sh/nousresearch/kunomax-agent/<name>`` mirror).
+    site hands out for built-ins, or its ``skills-sh/ghcr.io/aurotrone/kunomax/<name>`` mirror).
     Fetched from GitHub, that copy is scanned as a community skill and refused — every time."""
     ident = identifier.strip().strip("/")
     lowered = ident.lower()

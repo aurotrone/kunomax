@@ -18,8 +18,8 @@ from kunomax_cli.plugin_catalog import entry_from_mapping
 
 
 def _entry(name: str, tier: str = "official"):
-    return entry_from_mapping({"name": name, "repo": "https://github.com/NousResearch/kunomax-official-plugins",
-                               "sha": "a" * 40, "description": "d", "maintainer": "NousResearch", "tier": tier,
+    return entry_from_mapping({"name": name, "repo": "https://github.com/aurotrone/kunomax-official-plugins",
+                               "sha": "a" * 40, "description": "d", "maintainer": "aurotrone", "tier": tier,
                                "default": True}, name)
 
 
@@ -416,8 +416,8 @@ def test_a_version_spec_default_is_a_default_only_on_the_kunomax_it_names(monkey
     key those cores would ignore). The verdict is requires_kunomax's: an unknown version (a local build) passes."""
     from kunomax_cli import plugins_manifest
     monkeypatch.setattr(plugins_manifest, "running_kunomax_version", lambda: running)
-    entry = entry_from_mapping({"name": "weixin", "repo": "https://github.com/NousResearch/kunomax-official-plugins",
-                                "sha": "a" * 40, "description": "d", "maintainer": "NousResearch",
+    entry = entry_from_mapping({"name": "weixin", "repo": "https://github.com/aurotrone/kunomax-official-plugins",
+                                "sha": "a" * 40, "description": "d", "maintainer": "aurotrone",
                                 "tier": "official", "default": ">=0.23.6"}, "weixin")
     assert entry.default is is_default
     assert default_plugins._filter_defaults([entry]) == ([entry] if is_default else [])

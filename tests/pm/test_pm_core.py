@@ -725,7 +725,7 @@ def test_python_package_stably_signs_macos_runtime(tmp_path):
                    check=True, capture_output=True, timeout=30)
     identity = subprocess.run(["codesign", "-d", "-r-", str(binary)],
                               check=True, capture_output=True, text=True, timeout=30)
-    assert 'designated => identifier "com.nousresearch.kunomax.managed-python"' in identity.stdout + identity.stderr
+    assert 'designated => identifier "com.kunomaxagent.kunomax.managed-python"' in identity.stdout + identity.stderr
 
 
 def test_machine_matches_binary_pe_headers(tmp_path):

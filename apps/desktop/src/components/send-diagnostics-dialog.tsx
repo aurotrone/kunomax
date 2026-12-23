@@ -33,7 +33,7 @@ import {
 const SUPPORT_LINKS = [
   { key: 'github', url: 'https://github.com/aurotrone/kunomax/issues' },
   { key: 'portal', url: 'https://portal.nousresearch.com/help' },
-  { key: 'discord', url: 'https://discord.gg/NousResearch' }
+  { key: 'discord', url: 'https://github.com/aurotrone/kunomax' }
 ] as const
 
 export function SendDiagnosticsHost() {

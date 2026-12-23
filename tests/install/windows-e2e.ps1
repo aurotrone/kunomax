@@ -109,7 +109,7 @@ param(
 
     [string]$WorkRoot = $(if ($env:KUNOMAX_E2E_WORKROOT) { $env:KUNOMAX_E2E_WORKROOT } else { Join-Path $env:TEMP "kunomax-desktop-gui-e2e" }),
 
-    [string]$SetupExeUrl = "https://kunomax-assets.nousresearch.com/Kunomax-Setup.exe",
+    [string]$SetupExeUrl = "https://assets.kunomaxagent.com/Kunomax-Setup.exe",
 
     # AutoHotkey v2, portable zip. The workflow passes a file:// URL to the copy its prepare job
     # fetched once for the run.

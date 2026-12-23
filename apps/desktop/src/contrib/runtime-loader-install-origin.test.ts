@@ -16,7 +16,7 @@ const readFileText = vi.fn<(path: string) => Promise<{ text: string }>>()
 
 const ORIGIN = {
   catalogName: 'accent-picker',
-  repo: 'https://github.com/NousResearch/kunomax-official-plugins',
+  repo: 'https://github.com/aurotrone/kunomax-official-plugins',
   sha: 'a'.repeat(40)
 }
 

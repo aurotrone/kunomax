@@ -1,5 +1,5 @@
 name: teams-pipeline
-repo: https://github.com/NousResearch/kunomax-official-plugins
+repo: https://github.com/aurotrone/kunomax-official-plugins
 sha: 29d4315d151fed9cd4c8c4e196f3dc5007ad4167
 subdir: teams-pipeline
 description: 'Microsoft Teams meeting pipeline: turns Microsoft Graph change notifications from the
@@ -23,7 +23,7 @@ category: general
 requires_kunomax: ">=0.21.7"
 version: "0.2.3"
 image: https://raw.githubusercontent.com/NousResearch/kunomax-official-plugins/29d4315d151fed9cd4c8c4e196f3dc5007ad4167/assets/teams-pipeline.jpg
-docs_url: https://github.com/NousResearch/kunomax-official-plugins/tree/main/teams-pipeline
+docs_url: https://github.com/aurotrone/kunomax-official-plugins/tree/main/teams-pipeline
 platforms: []
 capabilities:
   provides_tools: []

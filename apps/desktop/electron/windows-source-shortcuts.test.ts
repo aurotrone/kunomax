@@ -17,7 +17,7 @@ const EXE = `${UNPACKED}\\Kunomax.exe`
 const DESKTOP = 'C:\\Users\\u\\Desktop'
 const PROGRAMS = 'C:\\Users\\u\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs'
 const ENV = { USERPROFILE: 'C:\\Users\\u', SystemRoot: 'C:\\Windows' }
-const FAMILY = 'NousResearch.KunomaxBundled_e60prshbsznhj'
+const FAMILY = 'KunomaxAgent.KunomaxBundled_e60prshbsznhj'
 const ACTIVATION_ARGS = `shell:AppsFolder\\${FAMILY}!KunomaxBundled`
 
 vi.mock('./updater/channel-native', () => ({
@@ -97,7 +97,7 @@ describe('isInstallerSourceShortcut', () => {
       description: 'Kunomax',
       icon: '',
       iconIndex: 0,
-      appUserModelId: 'com.nousresearch.kunomax'
+      appUserModelId: 'com.kunomaxagent.kunomax'
     }
 
     expect(isInstallerSourceShortcut(stamped, ROOT, ENV)).toBe(true)
@@ -203,7 +203,7 @@ describe('repairSourceDesktopShortcuts', () => {
       description: 'Kunomax',
       icon: '',
       iconIndex: 0,
-      appUserModelId: 'com.nousresearch.kunomax'
+      appUserModelId: 'com.kunomaxagent.kunomax'
     }
 
     const h = harness({ [PROGRAMS_LNK]: stamped })
@@ -354,7 +354,7 @@ describe('repairSourceDesktopShortcuts', () => {
   it('rejects a malformed activation identity instead of guessing', async () => {
     const h = harness(
       { [DESKTOP_LNK]: desktopShortcut(), [PROGRAMS_LNK]: programsShortcut() },
-      { resolveActivation: async () => ({ familyName: 'NousResearch.KunomaxBundled_2026.1.0.0_x64__e60prshbsznhj', appId: 'KunomaxBundled' }) }
+      { resolveActivation: async () => ({ familyName: 'KunomaxAgent.KunomaxBundled_2026.1.0.0_x64__e60prshbsznhj', appId: 'KunomaxBundled' }) }
     )
 
     expect((await repairSourceDesktopShortcuts(h.deps)).status).toBe('unsupported')

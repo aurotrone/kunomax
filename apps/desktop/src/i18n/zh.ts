@@ -1726,7 +1726,7 @@ export const zhOverrides = {
         'SSH 认证失败。请将密钥加载到 ssh-agent（ssh-add），或在 ~/.ssh/config 中设置 IdentityFile——Kunomax 以非交互方式运行 ssh。',
       sshErrHostKey: '自上次连接以来主机密钥已更改。请确认这是预期的，然后运行 ssh-keygen -R <host> 并重新连接。',
       sshErrNotInstalled:
-        '远程主机上未安装 Kunomax。请在远程安装（curl -fsSL https://kunomax-agent.nousresearch.com/install.sh | sh）或设置 Kunomax 路径。',
+        '远程主机上未安装 Kunomax。请在远程安装（curl -fsSL https://kunomaxagent.com/install.sh | sh）或设置 Kunomax 路径。',
       sshErrPlatform: '不支持的远程平台。Kunomax Desktop 的 SSH 模式支持 Linux、macOS 和 Windows 远程主机。',
       sshRetryPaused: (seconds: number) => `重试已暂停，请在 ${seconds} 秒后重试。`,
       sshErrTimeout: 'SSH 连接超时。主机可能无法访问或处于休眠状态。',

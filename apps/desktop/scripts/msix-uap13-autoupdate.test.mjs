@@ -41,7 +41,7 @@ function makeFixture({ store = false, light = false, canary = false, tag = 'v0.2
       light,
       appNamePascal: `KunomaxBundled${pascalSuffix}`,
       artifactNamePascal: 'KunomaxBundled',
-      msixAppIdWithOrg: `NousResearch.KunomaxBundled${pascalSuffix}`
+      msixAppIdWithOrg: `KunomaxAgent.KunomaxBundled${pascalSuffix}`
     })}\n`
   )
   fs.writeFileSync(path.join(app, 'package.json'), JSON.stringify({ name: 'kunomax', version: '0.27.1' }))
@@ -70,17 +70,17 @@ function attributes(xml, tag) {
   return Object.fromEntries([...element[0].matchAll(/(\w+)="([^"]*)"/g)].map(([, key, value]) => [key, value]))
 }
 
-const assets = 'https://kunomax-assets.nousresearch.com'
+const assets = 'https://assets.kunomaxagent.com'
 
 // Stable promotion points its feed at the receipt-bound archive copy of the bundle; canary
 // publication keeps its copy beside the feed (scripts/bundles/release_artifacts.py).
 test.each([
-  ['v0.27.1', 'rc.2-v0.27.1', false, 'NousResearch.KunomaxBundled',
+  ['v0.27.1', 'rc.2-v0.27.1', false, 'KunomaxAgent.KunomaxBundled',
     'releases/win32/stable/stable.appinstaller', version => `releases/tag/rc.2-v0.27.1/KunomaxBundled-${version}-win.msixbundle`],
   // No archive ref: the bundle stages under the payload tag, as the workflow's handoff stage does.
-  ['v0.27.1', '', false, 'NousResearch.KunomaxBundled',
+  ['v0.27.1', '', false, 'KunomaxAgent.KunomaxBundled',
     'releases/win32/stable/stable.appinstaller', version => `releases/tag/v0.27.1/KunomaxBundled-${version}-win.msixbundle`],
-  ['canary.20260907T001800Z-v0.27.1', '', true, 'NousResearch.KunomaxBundledCanary',
+  ['canary.20260907T001800Z-v0.27.1', '', true, 'KunomaxAgent.KunomaxBundledCanary',
     'releases/win32/canary/canary.appinstaller', version => `releases/win32/canary/KunomaxBundled-${version}-win.msixbundle`]
 ])(
   'sideload release manifest %s (archive "%s") embeds uap13:AutoUpdate and the descriptor its promotion publishes',
@@ -135,7 +135,7 @@ test('Store, commit, dev, light, and channel-request builds strictly exclude uap
   expect(fs.existsSync(staleAi)).toBe(false)
 
   // Eligibility gate rejects every non-sideload-release mode.
-  const base = 'https://kunomax-assets.nousresearch.com'
+  const base = 'https://assets.kunomaxagent.com'
   expect(sideloadAutoUpdateFeed({ tag: 'v0.27.1', store: true, light: false, channelRequest: null, publicUrl: base, variant: 'store' })).toBeNull()
   expect(sideloadAutoUpdateFeed({ tag: 'v0.27.1', store: false, light: true, channelRequest: null, publicUrl: base, variant: 'light' })).toBeNull()
   expect(sideloadAutoUpdateFeed({ tag: 'commit.20260907T001800Z-v0.27.1', store: false, light: false, channelRequest: null, publicUrl: base, variant: 'bundled' })).toBeNull()
@@ -196,7 +196,7 @@ test('electron-builder win.extraResources includes Update.appinstaller only for 
     return req(configPath)
   }
 
-  const base = 'https://kunomax-assets.nousresearch.com'
+  const base = 'https://assets.kunomaxagent.com'
   const hasAi = cfg => cfg.win.extraResources.some(r => r.to === 'Update.appinstaller')
 
   expect(hasAi(loadConfig({ KUNOMAX_DESKTOP_VARIANT: 'bundled', KUNOMAX_PAYLOAD_TAG: 'v0.27.1', CLOUDFLARE_R2_PUBLIC_URL: base }))).toBe(true)

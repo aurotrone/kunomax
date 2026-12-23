@@ -15,7 +15,7 @@ from scripts.ci.docker_preview import plan, registry
 from tests.ci.docker_preview.fakes import CannedRegistry, read_outputs
 
 HOST = "https://registry-1.docker.io"
-TOKEN_URL = "https://auth.docker.io/token?service=registry.docker.io&scope=repository:nousresearch/kunomax-agent:pull"
+TOKEN_URL = "https://auth.docker.io/token?service=registry.docker.io&scope=repository:ghcr.io/aurotrone/kunomax:pull"
 TOKEN = registry.Response(200, {}, json.dumps({"access_token": "anon"}).encode())
 UPSTREAM = "https://github.com/aurotrone/kunomax"
 
@@ -69,7 +69,7 @@ def registry_for(slim, desktop, answers):
     """Manifest HEAD answers per variant: a digest (present), None (absent) or an exception."""
     routes = {("GET", TOKEN_URL): TOKEN}
     for tag, answer in ((slim, answers[0]), (desktop, answers[1])):
-        url = f"{HOST}/v2/nousresearch/kunomax-agent/manifests/{tag}"
+        url = f"{HOST}/v2/ghcr.io/aurotrone/kunomax/manifests/{tag}"
         if isinstance(answer, BaseException):
             routes[("HEAD", url)] = answer
         elif answer is None:

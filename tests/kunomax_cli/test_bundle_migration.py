@@ -50,7 +50,7 @@ def test_official_origin_url_matching() -> None:
     assert is_official_origin_url("https://github.com/aurotrone/kunomax")
     assert is_official_origin_url("https://github.com/aurotrone/kunomax.git")
     assert is_official_origin_url("git@github.com:aurotrone/kunomax.git")
-    assert is_official_origin_url("ssh://git@github.com/nousresearch/kunomax-agent.git")
+    assert is_official_origin_url("ssh://git@github.com/ghcr.io/aurotrone/kunomax.git")
     assert not is_official_origin_url("https://github.com/someone-else/kunomax-agent.git")
     assert not is_official_origin_url("git@gitlab.com:aurotrone/kunomax.git")
     assert not is_official_origin_url("")
@@ -127,7 +127,7 @@ def test_clean_official_source_full_migration_preserves_data_and_local_bin_path(
 
     desktop_dir = fake_home / ".local" / "share" / "applications"
     desktop_dir.mkdir(parents=True)
-    src_desktop = desktop_dir / "com.nousresearch.kunomax.desktop"
+    src_desktop = desktop_dir / "com.kunomaxagent.kunomax.desktop"
     src_desktop.write_text(f"[Desktop Entry]\nExec={source_root}/apps/desktop/release/kunomax\n", encoding="utf-8")
     (kunomax_home / "desktop-build-stamp.json").write_text("{}\n", encoding="utf-8")
 

@@ -82,7 +82,7 @@ class TestPackagedChannelRefusalHints:
         assert "Kunomax Agent Canary" in message
         assert "kunomax-canary" in message
         assert "nightly preview builds" in message
-        assert "https://kunomax-assets.nousresearch.com/releases/canary/index.html" in message
+        assert "https://assets.kunomaxagent.com/releases/canary/index.html" in message
         assert "kunomaxagent.com/docs/getting-started/updating#canary-nightly-builds" not in message
         assert cfg.read_bytes() == before
 
@@ -124,7 +124,7 @@ class TestPackagedChannelRefusalHints:
         assert "Microsoft Store" in message
         assert "side by side" in message
         assert "https://kunomaxagent.com/docs/getting-started/updating#canary-nightly-builds" in message
-        assert "kunomax-assets.nousresearch.com" not in message
+        assert "assets.kunomaxagent.com" not in message
         assert cfg.read_bytes() == before
 
     @pytest.mark.parametrize("mechanism", ["electron-updater", "app-installer", "external"])
@@ -159,7 +159,7 @@ class TestPackagedChannelRefusalHints:
         assert "macOS/Windows" in message
         assert "Linux" in message
         assert "https://kunomaxagent.com/" in message
-        assert "kunomax-assets.nousresearch.com" not in message
+        assert "assets.kunomaxagent.com" not in message
         assert cfg.read_bytes() == before
 
     def test_packaged_custom_channel_bundle_refuses_with_stable_hint(self, tmp_path, monkeypatch):
@@ -200,7 +200,7 @@ class TestPackagedChannelRefusalHints:
         assert "r2-preview" in message
         assert "side by side" in message
         assert "https://kunomaxagent.com/" in message
-        assert "kunomax-assets.nousresearch.com" not in message
+        assert "assets.kunomaxagent.com" not in message
         assert cfg.read_bytes() == before
 
     def test_packaged_stable_branded_custom_channel_does_not_promise_side_by_side_stable(
@@ -224,12 +224,12 @@ class TestPackagedChannelRefusalHints:
                     "identity": {
                         "token": "fedcba9876543210",
                         "displayName": "Kunomax Agent",
-                        "appId": "com.nousresearch.kunomax-bundled",
+                        "appId": "com.kunomaxagent.kunomax-bundled",
                         "appNamePascal": "KunomaxBundled",
                         "artifactNamePascal": "KunomaxBundled",
                         "cliName": "kunomax",
                         "windowsExecutableName": "Kunomax Agent",
-                        "msixAppIdWithOrg": "NousResearch.KunomaxBundled",
+                        "msixAppIdWithOrg": "KunomaxAgent.KunomaxBundled",
                     },
                 },
             },
@@ -245,7 +245,7 @@ class TestPackagedChannelRefusalHints:
         assert "side-by-side" not in message
         assert "side by side" not in message
         assert "https://kunomaxagent.com/" in message
-        assert "kunomax-assets.nousresearch.com" not in message
+        assert "assets.kunomaxagent.com" not in message
         assert cfg.read_bytes() == before
 
     def test_packaged_custom_channel_without_identity_avoids_side_by_side_claim(
@@ -610,7 +610,7 @@ class TestPackagedChannelRefusalCLI:
                     "tag": "v1.0.0",
                 },
                 "canary",
-                "https://kunomax-assets.nousresearch.com/releases/canary/index.html",
+                "https://assets.kunomaxagent.com/releases/canary/index.html",
                 "kunomaxagent.com/docs/getting-started/updating#canary-nightly-builds",
             ),
             (
@@ -623,7 +623,7 @@ class TestPackagedChannelRefusalCLI:
                 },
                 "canary",
                 "https://kunomaxagent.com/docs/getting-started/updating#canary-nightly-builds",
-                "kunomax-assets.nousresearch.com",
+                "assets.kunomaxagent.com",
             ),
             (
                 {
@@ -635,7 +635,7 @@ class TestPackagedChannelRefusalCLI:
                 },
                 "stable",
                 "https://kunomaxagent.com/",
-                "kunomax-assets.nousresearch.com",
+                "assets.kunomaxagent.com",
             ),
             (
                 {

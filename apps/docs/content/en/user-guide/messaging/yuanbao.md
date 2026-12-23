@@ -10,7 +10,7 @@ description: "Yuanbao moved out of Kunomax core into the yuanbao Kunomax Labs pl
 Yuanbao is now a Kunomax Labs plugin: built by Kunomax, not supported, and likely not maintained going forward. Fixes from the community are welcome.
 :::
 
-The [Yuanbao](https://yuanbao.tencent.com/) gateway platform and its `yb_*` tools (`yb_query_group_info`, `yb_query_group_members`, `yb_send_dm`, `yb_search_sticker`, `yb_send_sticker`) are no longer part of Kunomax core. They ship as the `yuanbao` plugin in [NousResearch/kunomax-labs-plugins](https://github.com/NousResearch/kunomax-labs-plugins/tree/main/yuanbao), which carries the full setup guide.
+The [Yuanbao](https://yuanbao.tencent.com/) gateway platform and its `yb_*` tools (`yb_query_group_info`, `yb_query_group_members`, `yb_send_dm`, `yb_search_sticker`, `yb_send_sticker`) are no longer part of Kunomax core. They ship as the `yuanbao` plugin in [NousResearch/kunomax-labs-plugins](https://github.com/aurotrone/kunomax-labs-plugins/tree/main/yuanbao), which carries the full setup guide.
 
 ## Install
 

@@ -516,7 +516,7 @@ def _is_source_owned_mac_app(app_bundle: Path) -> bool:
                 info = plistlib.load(fh)
             if isinstance(info, dict):
                 bundle_id = str(info.get("CFBundleIdentifier") or "").lower()
-                if bundle_id.startswith(("ai.kunomax.", "com.nousresearch.kunomax", "io.nousresearch.kunomax")):
+                if bundle_id.startswith(("ai.kunomax.", "com.kunomaxagent.kunomax", "io.kunomaxagent")):
                     return True
         except (OSError, ValueError):
             return False
@@ -577,7 +577,7 @@ def find_source_gui_leftovers(
     elif plat == "linux":
         xdg_data = os.environ.get("XDG_DATA_HOME", "").strip()
         apps_dir = (Path(xdg_data) if xdg_data else Path.home() / ".local" / "share") / "applications"
-        for name in ("com.nousresearch.kunomax.desktop", "kunomax.desktop", "Kunomax.desktop"):
+        for name in ("com.kunomaxagent.kunomax.desktop", "kunomax.desktop", "Kunomax.desktop"):
             entry = apps_dir / name
             if not entry.is_file():
                 continue

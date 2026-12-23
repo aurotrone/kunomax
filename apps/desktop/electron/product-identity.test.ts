@@ -302,8 +302,8 @@ test('commit builds cannot claim the official Store package; a canary builds one
   assert.equal(canary.store, true)
   assert.equal(canary.channel, null)
   assert.match(canary.displayName, /Canary$/)
-  assert.equal(canary.storeMsix?.identityName, 'NousResearchInc.KunomaxAgentCanary')
-  assert.notEqual(canary.storeMsix?.identityName, 'NousResearchInc.KunomaxAgent')
+  assert.equal(canary.storeMsix?.identityName, 'KunomaxAgentInc.KunomaxAgentCanary')
+  assert.notEqual(canary.storeMsix?.identityName, 'KunomaxAgentInc.KunomaxAgent')
   delete process.env.KUNOMAX_PAYLOAD_TAG
   process.env.KUNOMAX_BUILD_COMMIT = 'abcdef1234567890abcdef1234567890abcdef12'
   await assert.rejects(identityForVariant('store'), /Store.*release tags/)
@@ -312,7 +312,7 @@ test('commit builds cannot claim the official Store package; a canary builds one
 test('store carries the Partner Center MSIX identity and no other variant does', async (): Promise<void> => {
   const store: ProductIdentity = await identityForVariant('store')
   assert.deepEqual(store.storeMsix, {
-    identityName: 'NousResearchInc.KunomaxAgent',
+    identityName: 'KunomaxAgentInc.KunomaxAgent',
     publisher: 'CN=EE6D86E4-606F-4E38-B940-AD7248C9D519',
     publisherDisplayName: 'Kunomax Inc.'
   })

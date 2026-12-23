@@ -13,7 +13,7 @@ Kunomax 从托管于文档站点旁的 JSON 清单中获取 **OpenRouter** 和 *
 ## 线上清单 URL
 
 ```
-https://kunomax-agent.nousresearch.com/docs/api/model-catalog.json
+https://kunomaxagent.com/docs/api/model-catalog.json
 ```
 
 每次合并到 `main` 时，通过现有的 `deploy-site.yml` GitHub Pages 流水线发布。规范来源位于仓库的 `apps/docs/public/api/model-catalog.json`。请保持 `website/static/api/model-catalog.json` 与其字节一致，以兼容仍通过原始 GitHub URL 获取清单的已发布客户端。
@@ -69,7 +69,7 @@ https://kunomax-agent.nousresearch.com/docs/api/model-catalog.json
 ```yaml
 model_catalog:
   enabled: true
-  url: https://kunomax-agent.nousresearch.com/docs/api/model-catalog.json
+  url: https://kunomaxagent.com/docs/api/model-catalog.json
   ttl_hours: 1
   providers: {}
 ```

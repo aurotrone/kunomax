@@ -2,7 +2,7 @@
 name = "kunomax-bootstrap"
 version = "0.0.0"
 description = "Kunomax Setup — signed installer that drives scripts/install.ps1"
-authors = ["Kunomax <info@nousresearch.com>"]
+authors = ["Kunomax <info@kunomaxagent.com>"]
 edition = "2021"
 rust-version = "1.77"
 

@@ -377,7 +377,7 @@ branch protection.
 | `desktop-deps-warm.yml`, **Desktop dependency cache warm** | every 6 h `schedule`; `push: main` on the dependency locks, the Windows build deps, `scripts/bundles/desktop_toolchain.py`, the desktop cache transport, itself; `workflow_dispatch` | Upstream `main` only. Prepares win32-arm64 dependencies for the `desktop` producer (release runner label) and `payload-test` (pm-bundle's) and saves the exact keys those legs restore, so a release never compiles native sdists (obstore, cryptography) or re-uploads the snapshot. | `gh workflow run desktop-deps-warm.yml` |
 | `termux-verify.yml`, **Termux verification** | `push: main` / `pull_request` on `scripts/termux/**`, `pm/**` (not `*.md`), `tests/scripts/test_termux*`, itself; `workflow_dispatch`; `workflow_call` (stable) | `contracts` and `tui` always run. `r2-provisioned` is skipped on PRs. `native-runtime` (arm64) runs only when R2 secrets exist or `release: true`. A release run fails loudly without R2. | `gh workflow run termux-verify.yml` |
 | `plugin-catalog-ci.yml`, **Plugin Catalog CI** | `pull_request` on `plugin-catalog/**` | `structural` (schema) and `pinned-source-validate` (the pinned SHA is reachable and the plugin passes `kunomax plugins validate`; inner steps skip when no entry file changed). | none |
-| `sandbox-image.yml`, **Sandbox desktop image** | `pull_request` on its Dockerfile and smoke script; `workflow_run` of a successful Stable Release; weekly `schedule`; `workflow_dispatch` (`publish`) | `build`+smoke on the upstream repo only. `publish`/`merge` (push `nousresearch/kunomax-sandbox:desktop`, plus `:v<version>-desktop` after a stable release) on those three, a dispatch only with `publish=true`; publishing builds skip the layer cache to pick up base and apt fixes. The weekly run rolls `:desktop` from main's Dockerfile, so a Dockerfile change reaches users within a week. Never on `main` pushes. | `gh workflow run sandbox-image.yml -f publish=true` |
+| `sandbox-image.yml`, **Sandbox desktop image** | `pull_request` on its Dockerfile and smoke script; `workflow_run` of a successful Stable Release; weekly `schedule`; `workflow_dispatch` (`publish`) | `build`+smoke on the upstream repo only. `publish`/`merge` (push `ghcr.io/aurotrone/kunomax-sandbox:desktop`, plus `:v<version>-desktop` after a stable release) on those three, a dispatch only with `publish=true`; publishing builds skip the layer cache to pick up base and apt fixes. The weekly run rolls `:desktop` from main's Dockerfile, so a Dockerfile change reaches users within a week. Never on `main` pushes. | `gh workflow run sandbox-image.yml -f publish=true` |
 | `windows-bundle-sdk.yml`, **Windows bundle SDK** | `pull_request` on the Windows bundle and signing scripts plus their tests; `workflow_dispatch` | Runs the real Windows SDK downloader on cold Windows runners. | `gh workflow run windows-bundle-sdk.yml --ref <branch>` |
 | `codeql-canaries.yml`, **CodeQL canaries** | `pull_request` on `.github/codeql/**`, `codeql.yml`, itself, `scripts/ci/check_codeql_canaries.py` and `scripts/ci/codeql_alert_drift.py`; weekly `schedule`; `workflow_dispatch` | Calls `codeql.yml` with `canaries: true`: one full scan with the detection canaries in `.github/codeql/canaries` included, fails if any case gives the wrong result, uploads nothing. Also compares the alert counts with main's last scan (advisory). | `gh workflow run codeql-canaries.yml` |
 
@@ -391,14 +391,14 @@ branch protection.
 | `plugin-catalog-trusted-tier.yml`, **Plugin catalog trusted tier** | `workflow_run` of the relay | Posts the required `Plugin catalog trusted-tier approval` commit status on every PR head: failure while the PR adds an entry at `official`/`verified`, moves one onto those tiers or newly sets `default: true` without an approval from teknium1 or unsupportedpastels, success otherwise. Not `pull_request_target`: that event ends in `startup_failure` in this organisation. Runs the default branch's script and reads the PR only through the API, so a PR cannot edit the gate judging it. |
 | `plugin-catalog-review-relay.yml`, **Plugin catalog review relay** | `pull_request` (opened, synchronize, reopened, edited); `pull_request_review` (submitted, edited, dismissed) | No logic, no permissions: its completion wakes the trusted-tier gate so every push and review re-evaluates the status. Its run title `Relay PR <n>` tells the gate which PR to read, since `workflow_run` carries no PR for a fork. |
 | `label-rerun.yml`, **Label rerun** | `pull_request: labeled` | Only for the `run-e2e` label. Cancels the head commit's `ci.yaml`, `docker.yml` and `nix.yml` runs if they are still going, then reruns them. Their `detect` reads the live labels, so Docker and Nix build. Exits if the PR head moved. The E2E suites stay off. |
-| `docker-preview.yml`, **Docker preview image** | `issue_comment` (`created`) | An `all-of-nous` member's exact `/preview <full head SHA>` builds that PR head and publishes it to Docker Hub (`nousresearch/kunomax-agent`, `-pr<N>-` tags), with a "started" comment edited at the end. See [Preview images](#preview-images-preview). |
+| `docker-preview.yml`, **Docker preview image** | `issue_comment` (`created`) | An `all-of-nous` member's exact `/preview <full head SHA>` builds that PR head and publishes it to Docker Hub (`ghcr.io/aurotrone/kunomax`, `-pr<N>-` tags), with a "started" comment edited at the end. See [Preview images](#preview-images-preview). |
 
 ---
 
 ## Preview images (`/preview`)
 
 `docker-preview.yml` builds the image of a pull request's head the way a release builds
-`Dockerfile`, and publishes it to Docker Hub, `docker.io/nousresearch/kunomax-agent` (the release
+`Dockerfile`, and publishes it to Docker Hub, `docker.io/ghcr.io/aurotrone/kunomax` (the release
 repository), as `v<base>-pr<N>-<sha7>` (slim) and `v<base>-pr<N>-<sha7>-desktop`, `linux/amd64`
 only. `<base>` is the newest release reachable from the PR's merge-base with `main`. These tags
 never move `latest`, `stable` or any release tag; release tooling refuses their shape. Preview
@@ -455,8 +455,8 @@ Security notes:
 - Releases and previews share one Docker Hub credential (`DOCKERHUB_USERNAME` and
   `DOCKERHUB_TOKEN` in `container-publish`). It can write, and depending on its token scope (not
   readable without admin access) delete, tags in every repository that account can push: at
-  least `nousresearch/kunomax-agent` (including `latest`, `stable` and `vX.Y.Z`) and
-  `nousresearch/kunomax-sandbox` (`sandbox-image.yml`). The protections are code: only trusted
+  least `ghcr.io/aurotrone/kunomax` (including `latest`, `stable` and `vX.Y.Z`) and
+  `ghcr.io/aurotrone/kunomax-sandbox` (`sandbox-image.yml`). The protections are code: only trusted
   code from `github.workflow_sha` runs in `publish`; the destination is a constant; the tag is
   re-rendered from trusted inputs; only validated archives are copied. The destination guard
   permits only this run's preview tag and the validated manifest digest in the preview repository.
@@ -489,7 +489,7 @@ Security notes:
    App members read.
 
 2. **Fork previews**: a member's `/preview <sha>` on a fork PR publishes that fork's commit under
-   the official name, `nousresearch/kunomax-agent:v<base>-pr<N>-<sha7>`, and anyone can pull it.
+   the official name, `ghcr.io/aurotrone/kunomax:v<base>-pr<N>-<sha7>`, and anyone can pull it.
    The member's comment is the only gate: it names the commit the member reviewed, and only that
    commit is built. A push to the fork after the review makes the request build nothing. This is
    a deliberate choice: the enterprise team works from forks.
@@ -587,7 +587,7 @@ merge:
 
 ## Scheduled monitors
 
-`language-packs-pin.yml` checks the public `NousResearch/kunomax-language-packs` main
+`language-packs-pin.yml` checks the public `aurotrone/kunomax-language-packs` main
 manifest every eight hours. Enable `LANGUAGE_PACKS_PIN=on` in core only after the
 initial catalog entry lands and the packs are public. The main-only `trusted-automation`
 App opens or updates `i18n/pin-language-packs-<current-pin>` for review; it never merges. The job
@@ -612,7 +612,7 @@ stays open for a maintainer. Branches are left in place; the next proposal uses 
 this repository does not run:
 
 1. A core change adds or edits English strings on `main`.
-2. `language-packs-sync.yml` in `NousResearch/kunomax-language-packs` translates what changed
+2. `language-packs-sync.yml` in `aurotrone/kunomax-language-packs` translates what changed
    since its `tools/language-packs/.source-sha` and pushes to the pack's `main`. Its
    `LANGUAGE_PACKS_SYNC` variable controls when it runs: `on` runs every eight hours,
    `manual` runs only on `workflow_dispatch`, and any other value runs nothing.
@@ -622,7 +622,7 @@ this repository does not run:
 
 Owner: when merging English changes, ask the pack maintainers to include them in the next sync.
 In `manual` mode a pack maintainer reviews the preview and dispatches the sync before a pin
-request (`gh workflow run language-packs-sync.yml -R NousResearch/kunomax-language-packs`).
+request (`gh workflow run language-packs-sync.yml -R aurotrone/kunomax-language-packs`).
 Until then new strings use the English fallback. Pack repository admins own that variable. Changes to locales or `requires_kunomax`
 are never proposed automatically; update `plugin-catalog/kunomax-language-packs.yaml` by hand.
 
@@ -630,12 +630,12 @@ are never proposed automatically; update `plugin-catalog/kunomax-language-packs.
 |---|---|---|---|
 | `canary-release.yml` | daily 06:41 | dispatch | See [Canary](#canary-releases) |
 | `skills-index.yml` | 06:00, 18:00 | push, dispatch | See above |
-| `skills-index-freshness.yml` | every 4 h | dispatch | Upstream only. Opens an issue if `kunomax-assets.nousresearch.com/api/skills-index.json` (the copy clients read first) is more than 26 h stale, missing, or a source collapsed. Also checks CORS on `/docs/api/plugins.json`. |
+| `skills-index-freshness.yml` | every 4 h | dispatch | Upstream only. Opens an issue if `assets.kunomaxagent.com/api/skills-index.json` (the copy clients read first) is more than 26 h stale, missing, or a source collapsed. Also checks CORS on `/docs/api/plugins.json`. |
 | `docs-search-monitor.yml` | every 6 h at :17 | `workflow_run` after every **Deploy Site** and **Deploy Docs (Vercel)**; dispatch | Upstream only. Live Algolia and headless-browser probe of docs search. A red run is the alert. |
 | `codeql.yml` | Mondays 07:45 | dispatch; called by `codeql-canaries.yml` | CodeQL scan of Python, JS/TS, Actions and Rust. Results go to the Security tab. Then compares alert counts with the previous scan; a failed scheduled run opens an issue. Setup: `.github/codeql/README.md`. |
 | `codeql-canaries.yml` | Mondays 09:45 | PR (paths: the CodeQL setup), dispatch | Runs the `codeql.yml` scan with the detection canaries included, fails if a canary gives the wrong result, and uploads nothing. |
 | `osv-scanner.yml` | Mondays 09:00 | dispatch | OSV scan of `uv.lock`, `pnpm-lock.yaml` and the nested `package-lock.json` files. Results go to the Security tab. Advisory (does not fail on vulnerabilities). Intentionally not per-PR. |
-| `sandbox-image.yml` | Mondays 04:23 | PR (paths), `workflow_run` after Stable Release, dispatch | Upstream only. Rebuilds `nousresearch/kunomax-sandbox:desktop` without layer cache so base-image and apt security fixes land between releases. See [standalone](#standalone-pr--main-checks). |
+| `sandbox-image.yml` | Mondays 04:23 | PR (paths), `workflow_run` after Stable Release, dispatch | Upstream only. Rebuilds `ghcr.io/aurotrone/kunomax-sandbox:desktop` without layer cache so base-image and apt security fixes land between releases. See [standalone](#standalone-pr--main-checks). |
 
 ---
 
@@ -792,7 +792,7 @@ Re-smoke an already staged artifact without rebuilding:
 ```sh
 gh workflow run desktop-bundle-smoke.yml --ref <test-branch> \
   -f platform=win32 -f arch=x64 -f format=msix -f sha=<built commit> \
-  -f commit-build=true -f public-base=https://kunomax-assets.nousresearch.com/
+  -f commit-build=true -f public-base=https://assets.kunomaxagent.com/
 ```
 
 ### Install & update E2E family

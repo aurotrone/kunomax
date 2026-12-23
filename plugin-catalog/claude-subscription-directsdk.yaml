@@ -1,5 +1,5 @@
 name: claude-subscription-directsdk
-repo: https://github.com/NousResearch/kunomax-official-plugins
+repo: https://github.com/aurotrone/kunomax-official-plugins
 sha: 4ee5f2e99f354acd93753763439c268fa40af808
 subdir: claude-subscription-directsdk
 description: Experimental model provider that runs Kunomax turns on a Claude Pro/Max subscription through
@@ -17,7 +17,7 @@ maintainer: NousResearch
 tier: official
 category: models
 requires_kunomax: ">=0.21.4"
-docs_url: https://github.com/NousResearch/kunomax-official-plugins/tree/main/claude-subscription-directsdk
+docs_url: https://github.com/aurotrone/kunomax-official-plugins/tree/main/claude-subscription-directsdk
 version: "0.5.10"
 image: https://raw.githubusercontent.com/NousResearch/kunomax-official-plugins/4ee5f2e99f354acd93753763439c268fa40af808/assets/claude-subscription-directsdk.jpg
 platforms: []

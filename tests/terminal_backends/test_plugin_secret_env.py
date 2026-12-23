@@ -133,7 +133,7 @@ def test_plugin_editor_and_discovery_secret_names(isolated_home, monkeypatch):
     home = isolated_home / "kunomax"
     _install_plugin(home, "plugin.yml")
     (home / "plugins" / "example-plugin" / "plugin.json").write_text(
-        '{"name":"example-plugin","extensions":{"com.nousresearch.kunomax":{"config_schema":'
+        '{"name":"example-plugin","extensions":{"com.kunomaxagent.kunomax":{"config_schema":'
         '{"token":{"type":"secret","env":"EDITOR_TOKEN"}}}}}', encoding="utf-8",
     )
     monkeypatch.setenv("EDITOR_TOKEN", VALUE)

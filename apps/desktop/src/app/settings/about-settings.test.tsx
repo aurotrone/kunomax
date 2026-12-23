@@ -152,7 +152,7 @@ describe('AboutSettings', (): void => {
   })
 
   it('hides the Kunomax Cloud backend update card and never checks it', (): void => {
-    $connection.set({ ...connection('remote'), baseUrl: 'https://lab.agents.nousresearch.com', remoteKind: 'cloud' })
+    $connection.set({ ...connection('remote'), baseUrl: 'https://lab.agents.kunomaxagent.com', remoteKind: 'cloud' })
     render(<AboutSettings />)
 
     expect(screen.getByText(en.updates.latestBody)).toBeTruthy()
@@ -241,7 +241,7 @@ describe('AboutSettings', (): void => {
     expect(screen.queryByRole('button', { name: about.stable })).toBeNull()
     expect(screen.queryByRole('button', { name: about.main })).toBeNull()
     expect(screen.getByRole('link', { name: about.downloadCanary }).getAttribute('href')).toBe(
-      'https://kunomax-assets.nousresearch.com/releases/canary/index.html'
+      'https://assets.kunomaxagent.com/releases/canary/index.html'
     )
   })
 
@@ -264,9 +264,9 @@ describe('AboutSettings', (): void => {
       expect(screen.getByText(en.updates.channels.stable)).toBeTruthy()
       expect(screen.getByText(about.packagedStableDescription)).toBeTruthy()
       const canaryLink = screen.getByRole('link', { name: about.downloadCanary })
-      expect(canaryLink.getAttribute('href')).toBe('https://kunomax-assets.nousresearch.com/releases/canary/index.html')
+      expect(canaryLink.getAttribute('href')).toBe('https://assets.kunomaxagent.com/releases/canary/index.html')
       fireEvent.click(canaryLink)
-      expect(openExternal).toHaveBeenCalledWith('https://kunomax-assets.nousresearch.com/releases/canary/index.html')
+      expect(openExternal).toHaveBeenCalledWith('https://assets.kunomaxagent.com/releases/canary/index.html')
 
       $desktopVersion.set({
         ...$desktopVersion.get()!,
@@ -398,7 +398,7 @@ describe('AboutSettings', (): void => {
     const FLEET = [
       { id: 'studio', kind: 'remote', label: 'Studio box', tokenPreview: null, tokenSet: true, url: 'http://studio:9119' },
       { id: 'local', kind: 'local', label: 'This device', tokenPreview: null, tokenSet: false },
-      { id: 'lab', kind: 'cloud', label: 'Cloud box', tokenPreview: null, tokenSet: true, url: 'https://lab.agents.nousresearch.com' }
+      { id: 'lab', kind: 'cloud', label: 'Cloud box', tokenPreview: null, tokenSet: true, url: 'https://lab.agents.kunomaxagent.com' }
     ]
 
     const rowTitles = (container: HTMLElement) =>
@@ -428,7 +428,7 @@ describe('AboutSettings', (): void => {
       // The window moves to another machine: the list keeps its order, only the tag moves.
       $connection.set({
         ...connection('remote'),
-        baseUrl: 'https://lab.agents.nousresearch.com',
+        baseUrl: 'https://lab.agents.kunomaxagent.com',
         connectionId: 'lab',
         remoteKind: 'cloud'
       })

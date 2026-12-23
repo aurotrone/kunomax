@@ -13,13 +13,13 @@
 <p align="center">
   <a href="https://kunomaxagent.com/">kunomaxagent.com</a> ·
   <a href="https://kunomaxagent.com/docs/">دستاویزات</a> ·
-  <a href="https://discord.gg/NousResearch">Discord</a> ·
+  <a href="https://github.com/aurotrone/kunomax">GitHub</a> ·
   <a href="LICENSE">MIT</a>
 </p>
 
 <p align="center" dir="ltr">
   <a href="https://apps.apple.com/us/app/kunomax-agent-by-nous-research/id6807440627"><img src="assets/app-store-badge.svg" height="40" alt="آئی فون کے لیے App Store سے کنومیکس ایجنٹ ڈاؤن لوڈ کریں"></a>&nbsp;
-  <a href="https://play.google.com/store/apps/details?id=ai.nousresearch.kunomax.mobile"><img src="assets/google-play-badge.png" width="134" height="40" alt="اینڈرائیڈ کے لیے Google Play سے کنومیکس ایجنٹ ڈاؤن لوڈ کریں"></a>
+  <a href="https://play.google.com/store/apps/details?id=ai.kunomaxagent.mobile"><img src="assets/google-play-badge.png" width="134" height="40" alt="اینڈرائیڈ کے لیے Google Play سے کنومیکس ایجنٹ ڈاؤن لوڈ کریں"></a>
 </p>
 
 <p align="center" dir="ltr"><a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.zh-CN.md">简体中文</a> · <strong>اردو</strong></p>
@@ -256,7 +256,7 @@ PM اور Python 3.14 کے ٹیسٹ ماحول اور تصدیقی کمانڈز 
 
 ## کمیونٹی (Community)
 
-- 💬 [ڈسکارڈ (Discord)](https://discord.gg/NousResearch)
+- 💬 [ڈسکارڈ (Discord)](https://github.com/aurotrone/kunomax)
 - 📚 [سکلز ہب (Skills Hub)](https://agentskills.io)
 - 🐛 [مسائل (Issues)](https://github.com/aurotrone/kunomax/issues)
 - 🔌 [computer-use-linux](https://github.com/avifenesh/computer-use-linux) — کنومیکس اور دیگر MCP ہوسٹس کے لیے لینکس (Linux) ڈیسک ٹاپ کنٹرول MCP سرور، جس میں AT-SPI ایکسیسیبلٹی ٹریز، Wayland/X11 ان پٹ، سکرین شاٹس، اور کمپوزیٹر ونڈو ٹارگیٹنگ شامل ہے۔

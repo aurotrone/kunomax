@@ -19,8 +19,8 @@ from tests.ci.docker_preview.fakes import read_outputs
 HEAD = "1a2b3c4" + "d" * 33
 HOST = "docker.io"
 ORIGIN = "https://registry-1.docker.io"
-TOKEN_URL = "https://auth.docker.io/token?service=registry.docker.io&scope=repository:nousresearch/kunomax-agent:pull"
-DESTINATION = "docker://docker.io/nousresearch/kunomax-agent"
+TOKEN_URL = "https://auth.docker.io/token?service=registry.docker.io&scope=repository:ghcr.io/aurotrone/kunomax:pull"
+DESTINATION = "docker://docker.io/ghcr.io/aurotrone/kunomax"
 SLIM = "v0.23.3-pr1234-1a2b3c4"
 TAGS = {"slim": SLIM, "desktop": f"{SLIM}-desktop"}
 PASSWORD = "dockerhub-secret-token"
@@ -40,9 +40,9 @@ def remote_image(which, **changes):
     labels = {"org.opencontainers.image.revision": HEAD,
               "org.opencontainers.image.source": "https://github.com/aurotrone/kunomax",
               "org.opencontainers.image.version": "0.23.3+12.g1a2b3c4",
-              "com.nousresearch.kunomax-agent.preview.pr": "1234",
-              "com.nousresearch.kunomax-agent.preview.variant": which,
-              "com.nousresearch.kunomax-agent.preview.base": "0.23.3"}
+              "com.kunomaxagent.kunomax-agent.preview.pr": "1234",
+              "com.kunomaxagent.kunomax-agent.preview.variant": which,
+              "com.kunomaxagent.kunomax-agent.preview.base": "0.23.3"}
     config = {"os": "linux", "architecture": "amd64", "config": {"Labels": labels}}
     for key, value in changes.items():
         if key.startswith("label:"):
@@ -83,7 +83,7 @@ class Registry:
             assert "Authorization" not in headers
             return registry.Response(200, {}, b'{"access_token": "anon"}')
         assert headers.get("Authorization") == "Bearer anon"
-        kind, _, ref = url.removeprefix(f"{ORIGIN}/v2/nousresearch/kunomax-agent/").partition("/")
+        kind, _, ref = url.removeprefix(f"{ORIGIN}/v2/ghcr.io/aurotrone/kunomax/").partition("/")
         self.events.append(("registry", method, kind))
         if kind == "manifests":
             state = self.tags[ref]
@@ -424,11 +424,11 @@ def test_an_existing_image_with_this_head_s_platform_and_six_labels_is_a_metadat
 
 CONFLICTS = {
     "revision": {"label:org.opencontainers.image.revision": "1a2b3c4" + "e" * 33},
-    "pr": {"label:com.nousresearch.kunomax-agent.preview.pr": "1235"},
-    "variant-label": {"label:com.nousresearch.kunomax-agent.preview.variant": "desktop"},
+    "pr": {"label:com.kunomaxagent.kunomax-agent.preview.pr": "1235"},
+    "variant-label": {"label:com.kunomaxagent.kunomax-agent.preview.variant": "desktop"},
     "source": {"label:org.opencontainers.image.source": "https://github.com/someone/kunomax-agent"},
     "version": {"label:org.opencontainers.image.version": "0.23.3+13.g1a2b3c4"},
-    "base": {"label:com.nousresearch.kunomax-agent.preview.base": "0.23.2"},
+    "base": {"label:com.kunomaxagent.kunomax-agent.preview.base": "0.23.2"},
     "os": {"os": "windows"},
     "architecture": {"architecture": "arm64"},
     "arch-variant": {"variant": "v8"},
@@ -602,8 +602,8 @@ def test_g3_to_g6_another_pr_commit_arch_or_variant_is_refused(world, variant, t
     refused_before_anything(world, publish.copy(copy_ctx(world, **{variant: tag}), variant, tag))
 
 
-@pytest.mark.parametrize("destination", ["docker://docker.io/nousresearch/kunomax-sandbox",
-                                         "docker://index.docker.io/nousresearch/kunomax-agent"])
+@pytest.mark.parametrize("destination", ["docker://docker.io/ghcr.io/aurotrone/kunomax-sandbox",
+                                         "docker://index.docker.io/ghcr.io/aurotrone/kunomax"])
 def test_g7_another_destination_is_refused(world, monkeypatch, destination):
     monkeypatch.setattr(publish, "DESTINATION", destination)
     world["skopeo"].fail.add("--version")
@@ -615,20 +615,20 @@ def test_this_run_s_preview_is_copied_to_exactly_the_checked_destination(world):
 
     assert out.outcome == "published"
     stage, tag = [argv for argv, _, _ in world["skopeo"].calls if argv[1] == "copy"]
-    assert stage[-1] == "docker://docker.io/nousresearch/kunomax-agent@" + LOCAL["slim"]
-    assert tag[-2:] == [stage[-1], "docker://docker.io/nousresearch/kunomax-agent:" + SLIM]
+    assert stage[-1] == "docker://docker.io/ghcr.io/aurotrone/kunomax@" + LOCAL["slim"]
+    assert tag[-2:] == [stage[-1], "docker://docker.io/ghcr.io/aurotrone/kunomax:" + SLIM]
 
 
 # The by-digest write has no visible tag, but it still writes blobs and a manifest into a
 # repository the credential can push: only this run's validated build, only into the preview one.
 @pytest.mark.parametrize("destination", [
-    f"docker://docker.io/nousresearch/kunomax-sandbox@{LOCAL['slim']}",
-    f"docker://index.docker.io/nousresearch/kunomax-agent@{LOCAL['slim']}",
-    f"docker://docker.io/nousresearch/kunomax-agent-preview@{LOCAL['slim']}",
-    f"docker://docker.io/nousresearch/kunomax-agent@{LOCAL['desktop']}",
-    "docker://docker.io/nousresearch/kunomax-agent@sha256:" + "0" * 64,
-    "docker://docker.io/nousresearch/kunomax-agent",
-    f"docker://docker.io/nousresearch/kunomax-agent:{SLIM}@{LOCAL['slim']}",
+    f"docker://docker.io/ghcr.io/aurotrone/kunomax-sandbox@{LOCAL['slim']}",
+    f"docker://index.docker.io/ghcr.io/aurotrone/kunomax@{LOCAL['slim']}",
+    f"docker://docker.io/ghcr.io/aurotrone/kunomax-preview@{LOCAL['slim']}",
+    f"docker://docker.io/ghcr.io/aurotrone/kunomax@{LOCAL['desktop']}",
+    "docker://docker.io/ghcr.io/aurotrone/kunomax@sha256:" + "0" * 64,
+    "docker://docker.io/ghcr.io/aurotrone/kunomax",
+    f"docker://docker.io/ghcr.io/aurotrone/kunomax:{SLIM}@{LOCAL['slim']}",
 ], ids=["g8a-sandbox", "g8b-index-host", "g8c-other-repo", "g8d-other-variant-build", "g8e-other-digest",
         "g8f-no-reference", "g8g-tag-and-digest"])
 def test_g8_a_by_digest_write_other_than_this_run_s_build_in_the_preview_repository_is_refused(world, destination):

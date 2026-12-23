@@ -842,7 +842,7 @@ Container resources are configurable in `~/.kunomax/config.yaml`:
 ```yaml
 terminal:
   backend: docker
-  docker_image: "nousresearch/kunomax-sandbox:desktop"
+  docker_image: "ghcr.io/aurotrone/kunomax-sandbox:desktop"
   docker_forward_env: []  # Explicit allowlist only; empty keeps secrets out of the container
   container_cpu: 1        # CPU cores
   container_memory: 5120  # MB (default 5GB)

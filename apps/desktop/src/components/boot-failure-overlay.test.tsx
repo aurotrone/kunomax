@@ -256,7 +256,7 @@ describe('BootFailureOverlay', () => {
   })
 
   it('recovers a cloud connection through the portal cascade instead of native OAuth', async () => {
-    const gatewayUrl = 'https://agent-1.agents.nousresearch.com'
+    const gatewayUrl = 'https://agent-1.agents.kunomaxagent.com'
     const logout = vi.fn().mockResolvedValue({ ok: true, connected: false })
     const nativeLogin = vi.fn().mockResolvedValue({ ok: true, connected: false })
     const cloudStatus = vi.fn().mockResolvedValue({ portalBaseUrl: 'https://portal.nousresearch.com', signedIn: false })
@@ -307,7 +307,7 @@ describe('BootFailureOverlay', () => {
     remoteAuthMode: 'oauth',
     remoteOauthConnected: false,
     remoteTokenSet: false,
-    remoteUrl: 'https://agent-1.agents.nousresearch.com'
+    remoteUrl: 'https://agent-1.agents.kunomaxagent.com'
   }
 
   const cloudReauthDeps = (cloud: Record<string, unknown>) => ({
@@ -452,7 +452,7 @@ describe('BootFailureOverlay', () => {
   it('shows the Nous Cloud down recovery when the backend flags isCloudBackendDown', async () => {
     const restore = stubDesktop(remoteToken)
     $desktopBoot.set({
-      error: 'Nous Cloud agent ares-3009.agents.nousresearch.com is down (HTTP 503: server-side fault).',
+      error: 'Nous Cloud agent ares-3009.agents.kunomaxagent.com is down (HTTP 503: server-side fault).',
       fakeMode: false,
       isCloudBackendDown: true,
       message: 'boot failed',
@@ -519,7 +519,7 @@ describe('BootFailureOverlay', () => {
 
       fireEvent.click(screen.getByRole('button', { name: /reinstall the app/i }))
       await waitFor(() =>
-        expect(openExternal).toHaveBeenCalledWith('https://kunomax-agent.nousresearch.com/docs/user-guide/desktop')
+        expect(openExternal).toHaveBeenCalledWith('https://kunomaxagent.com/docs/user-guide/desktop')
       )
     } finally {
       restore()

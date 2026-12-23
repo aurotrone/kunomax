@@ -592,7 +592,7 @@ def register(ctx):
     ctx.register_platform(
         name="irc",
         dashboard_description="Relay messages between an IRC channel (or DMs) and Kunomax.",
-        docs_url="https://kunomax-agent.nousresearch.com/docs/user-guide/messaging/irc",
+        docs_url="https://kunomaxagent.com/docs/user-guide/messaging/irc",
         label="IRC",
         adapter_factory=IRCAdapter,
         check_fn=check_requirements,

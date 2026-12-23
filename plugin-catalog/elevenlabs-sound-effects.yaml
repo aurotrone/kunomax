@@ -1,5 +1,5 @@
 name: elevenlabs-sound-effects
-repo: https://github.com/NousResearch/kunomax-official-plugins
+repo: https://github.com/aurotrone/kunomax-official-plugins
 sha: 29d4315d151fed9cd4c8c4e196f3dc5007ad4167
 subdir: elevenlabs-sound-effects
 title: ElevenLabs Sound Effects
@@ -19,7 +19,7 @@ category: tools
 requires_kunomax: ">=0.22.0"
 version: "1.2.1"
 image: https://raw.githubusercontent.com/NousResearch/kunomax-official-plugins/29d4315d151fed9cd4c8c4e196f3dc5007ad4167/assets/elevenlabs-sound-effects.jpg
-docs_url: https://github.com/NousResearch/kunomax-official-plugins/tree/main/elevenlabs-sound-effects
+docs_url: https://github.com/aurotrone/kunomax-official-plugins/tree/main/elevenlabs-sound-effects
 platforms: []
 capabilities:
   provides_tools:

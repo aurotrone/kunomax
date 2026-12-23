@@ -84,7 +84,7 @@ on:
         description: 'Bootstrap installer to install OLD with. Default: the latest published one — what a user downloads today.'
         required: false
         type: string
-        default: https://kunomax-assets.nousresearch.com/Kunomax-Setup.exe
+        default: https://assets.kunomaxagent.com/Kunomax-Setup.exe
       timeout-minutes:
         description: 'Job timeout. The install leg does real toolchain work and the update leg a full Electron rebuild.'
         required: false
@@ -274,7 +274,7 @@ jobs:
           $setupExeUrl = $env:SETUP_EXE_URL
           $ahkZipUrl = 'https://github.com/AutoHotkey/AutoHotkey/releases/download/v2.0.19/AutoHotkey_2.0.19.zip'
           $shared = Join-Path $env:RUNNER_TEMP 'e2e-inputs'
-          if ($setupExeUrl -eq 'https://kunomax-assets.nousresearch.com/Kunomax-Setup.exe' -and (Test-Path -LiteralPath (Join-Path $shared 'Kunomax-Setup.exe'))) {
+          if ($setupExeUrl -eq 'https://assets.kunomaxagent.com/Kunomax-Setup.exe' -and (Test-Path -LiteralPath (Join-Path $shared 'Kunomax-Setup.exe'))) {
             $setupExeUrl = ([System.Uri](Join-Path $shared 'Kunomax-Setup.exe')).AbsoluteUri
           }
           if (Test-Path -LiteralPath (Join-Path $shared 'AutoHotkey_2.0.19.zip')) {

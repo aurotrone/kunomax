@@ -228,13 +228,13 @@ describe('setBackendUpdateChannel', () => {
     await expect(setBackendUpdateChannel('canary')).rejects.toThrow(/cannot change its update channel/i)
 
     setConnection({
-      baseUrl: 'https://lab.agents.nousresearch.com',
+      baseUrl: 'https://lab.agents.kunomaxagent.com',
       isFullscreen: false,
       mode: 'remote',
       remoteKind: 'cloud',
       nativeOverlayWidth: 0,
       token: 't',
-      wsUrl: 'wss://lab.agents.nousresearch.com',
+      wsUrl: 'wss://lab.agents.kunomaxagent.com',
       logs: [],
       windowButtonPosition: null
     })

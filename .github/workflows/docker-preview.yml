@@ -1,6 +1,6 @@
 # Builds a preview image of a pull request when an active member of the all-of-nous team
 # comments exactly `/preview <full SHA of the PR head>` on it, and publishes it to Docker Hub as
-# nousresearch/kunomax-agent:v<base>-pr<N>-<sha7> (slim) and the same tag with -desktop.
+# ghcr.io/aurotrone/kunomax:v<base>-pr<N>-<sha7> (slim) and the same tag with -desktop.
 #
 # issue_comment runs this file and every tool from the default branch (github.workflow_sha),
 # never from the PR. The PR's files are only data: they are built inside BuildKit on a runner
@@ -335,9 +335,9 @@ jobs:
             --label "org.opencontainers.image.revision=$HEAD_SHA" \
             --label "org.opencontainers.image.source=https://github.com/aurotrone/kunomax" \
             --label "org.opencontainers.image.version=$VERSION" \
-            --label "com.nousresearch.kunomax-agent.preview.pr=$PR" \
-            --label "com.nousresearch.kunomax-agent.preview.variant=$VARIANT" \
-            --label "com.nousresearch.kunomax-agent.preview.base=$BASE" \
+            --label "com.kunomaxagent.kunomax-agent.preview.pr=$PR" \
+            --label "com.kunomaxagent.kunomax-agent.preview.variant=$VARIANT" \
+            --label "com.kunomaxagent.kunomax-agent.preview.base=$BASE" \
             --output "type=oci,dest=$RUNNER_TEMP/out/$VARIANT.oci.tar" \
             "$SOURCE_DIR"
 

@@ -32,9 +32,9 @@ def labels(variant="slim"):
         "org.opencontainers.image.revision": HEAD,
         "org.opencontainers.image.source": "https://github.com/aurotrone/kunomax",
         "org.opencontainers.image.version": "0.23.3+12.g1a2b3c4",
-        "com.nousresearch.kunomax-agent.preview.pr": "1234",
-        "com.nousresearch.kunomax-agent.preview.variant": variant,
-        "com.nousresearch.kunomax-agent.preview.base": "0.23.3",
+        "com.kunomaxagent.kunomax-agent.preview.pr": "1234",
+        "com.kunomaxagent.kunomax-agent.preview.variant": variant,
+        "com.kunomaxagent.kunomax-agent.preview.base": "0.23.3",
         "org.opencontainers.image.title": "from the base image",
     }
 
@@ -204,10 +204,10 @@ ARCHIVE_REFUSALS = {
     "label-revision": {"config": set_label("org.opencontainers.image.revision", "f" * 40)},
     "label-source": {"config": set_label("org.opencontainers.image.source", "https://github.com/someone/kunomax-agent")},
     "label-version": {"config": set_label("org.opencontainers.image.version", "0.23.3")},
-    "label-pr": {"config": set_label("com.nousresearch.kunomax-agent.preview.pr", "1235")},
-    "label-variant": {"config": set_label("com.nousresearch.kunomax-agent.preview.variant", "desktop")},
-    "label-base": {"config": set_label("com.nousresearch.kunomax-agent.preview.base", "0.23.2")},
-    "label-missing": {"config": set_label("com.nousresearch.kunomax-agent.preview.pr", delete=True)},
+    "label-pr": {"config": set_label("com.kunomaxagent.kunomax-agent.preview.pr", "1235")},
+    "label-variant": {"config": set_label("com.kunomaxagent.kunomax-agent.preview.variant", "desktop")},
+    "label-base": {"config": set_label("com.kunomaxagent.kunomax-agent.preview.base", "0.23.2")},
+    "label-missing": {"config": set_label("com.kunomaxagent.kunomax-agent.preview.pr", delete=True)},
     "labels-null": {"config": set_config("config", "Labels", value=None)},
     "config-too-big": {"config": set_config("padding", value="x" * (1024 * 1024))},
 }

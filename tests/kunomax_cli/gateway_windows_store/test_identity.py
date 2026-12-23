@@ -41,7 +41,7 @@ def test_the_identity_check_accepts_this_install_s_alias(store, program):
 @pytest.mark.parametrize("program", [
     SHARED,  # whichever package claimed the name last
     rf"{ALIASES}\kunomax-canary-acp.exe",
-    rf"{ALIASES}\NousResearchInc.KunomaxAgent_sznbd6dv1j3v4\kunomax-canary-acp.exe",  # another launcher of the package
+    rf"{ALIASES}\KunomaxAgentInc.KunomaxAgent_sznbd6dv1j3v4\kunomax-canary-acp.exe",  # another launcher of the package
     rf"{ALIASES}\Contoso.Other_8wekyb3d8bbwe\kunomax-canary.exe",  # another package's alias folder
     r"C:\Temp\kunomax-canary.exe",
 ])
