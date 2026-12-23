@@ -7,7 +7,7 @@ import { backendScopePrefix, LOCAL_CONNECTION_ID, resolveRegistryLocalRoute } fr
 // A Cloud primary on another profile with a remote override saved for `default`: the Kunomax auth host
 // (the local gateway minting the Cloud pass) must still be this machine, never delegated to the
 // primary's route, which is the Cloud boot waiting on that very pass.
-test('the Nous auth host is this machine even under a remote override or a remote primary', () => {
+test('the Kunomax auth host is this machine even under a remote override or a remote primary', () => {
   const forced = { delegate: false, poolKey: `${backendScopePrefix(LOCAL_CONNECTION_ID)}default` }
 
   assert.deepEqual(resolveRegistryLocalRoute('default', { authHost: true, profileRemoteOverride: true }), forced)

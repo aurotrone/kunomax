@@ -203,7 +203,7 @@ describe('settings helpers', () => {
       expect(voices).not.toContain('marin')
     })
 
-    it('keeps the managed Nous subscription selectable for TTS and STT', () => {
+    it('keeps the managed Kunomax subscription selectable for TTS and STT', () => {
       // The runtime routes ``nous`` through its OpenAI audio path, so it is a
       // real selection even though it is not a native OpenAI provider name.
       // Without it in the display list, switching away from Kunomax erased the
@@ -334,8 +334,8 @@ describe('settings helpers', () => {
     })
   })
 
-  describe('voiceFieldVisible — managed Nous subscription', () => {
-    it('shows the openai TTS fields while Nous is selected', () => {
+  describe('voiceFieldVisible — managed Kunomax subscription', () => {
+    it('shows the openai TTS fields while Kunomax is selected', () => {
       const config: KunomaxConfigRecord = {
         tts: { provider: 'nous', openai: { model: 'gpt-4o-mini-tts', voice: 'alloy' }, edge: {} }
       }
@@ -345,7 +345,7 @@ describe('settings helpers', () => {
       expect(voiceFieldVisible('tts.edge.voice', config)).toBe(false)
     })
 
-    it('shows the openai STT fields while Nous is selected', () => {
+    it('shows the openai STT fields while Kunomax is selected', () => {
       const config: KunomaxConfigRecord = {
         stt: { enabled: true, provider: 'nous', openai: { model: 'whisper-1' }, local: {} }
       }
@@ -356,7 +356,7 @@ describe('settings helpers', () => {
       expect(voiceFieldVisible('stt.local.model', config)).toBe(false)
     })
 
-    it('still hides every STT sub-field when Nous is selected but STT is off', () => {
+    it('still hides every STT sub-field when Kunomax is selected but STT is off', () => {
       const config: KunomaxConfigRecord = { stt: { enabled: false, provider: 'nous', openai: {} } }
 
       expect(voiceFieldVisible('stt.openai.model', config)).toBe(false)

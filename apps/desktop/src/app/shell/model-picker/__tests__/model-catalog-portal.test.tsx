@@ -272,7 +272,7 @@ describe('the portal picker filters the displayed catalog', () => {
       providers: [
         {
           models: ['zeta', 'alpha', 'beta'],
-          name: 'Nous',
+          name: 'Kunomax',
           slug: 'nous',
           taskRanks: { alpha: { coding: 1 }, zeta: { coding: 2 } }
         }
@@ -304,7 +304,7 @@ describe('the portal picker filters the displayed catalog', () => {
       providers: [
         {
           models: ['zeta', 'alpha', 'beta'],
-          name: 'Nous',
+          name: 'Kunomax',
           slug: 'nous',
           taskRanks: { alpha: { coding: 2 }, beta: { coding: 1 }, zeta: { coding: 3 } }
         }

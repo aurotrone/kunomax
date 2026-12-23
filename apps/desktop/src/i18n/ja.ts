@@ -227,7 +227,7 @@ export const jaOverrides = {
       autoFallback: (engine, vendor, next) => `${engine} はお使いの ${vendor} アカウントで開始できなかったため、この通話では自動で${next}を使います。`,
       authFallbackQuota: (engine, account, vendor) => `${account} の音声枠を使い切ったため、この ${engine} 通話は ${vendor} API キーで行います（分単位で課金）。`,
       authFallbackRefused: (engine, account, vendor) => `${account} プランで ${engine} が拒否されたため、この通話は ${vendor} API キーで行います（分単位で課金）。`,
-      authFallbackToNous: (engine, account, vendor, fromKey) => (fromKey ? `${vendor} API キーではこの ${engine} 通話を受けられなかったため、Nous クレジットで通話します（秒単位で課金）。` : `${account} プランではこの ${engine} 通話を受けられなかったため、Nous クレジットで通話します（秒単位で課金）。`),
+      authFallbackToNous: (engine, account, vendor, fromKey) => (fromKey ? `${vendor} API キーではこの ${engine} 通話を受けられなかったため、Kunomax クレジットで通話します（秒単位で課金）。` : `${account} プランではこの ${engine} 通話を受けられなかったため、Kunomax クレジットで通話します（秒単位で課金）。`),
       subscriptionRefused: (engine, account, vendor, hasKey) => hasKey ? `${account} プランで ${engine} を開始できませんでした。音声枠を使い切ったか、プランに音声が含まれていません。続けるには ${engine} を ${vendor} API キーに切り替えてください。` : `${account} プランで ${engine} を開始できませんでした。音声枠を使い切ったか、プランに音声が含まれていません。続けるには ${vendor} API キーを追加してください。`,
       useApiKey: vendor => `${vendor} API キーを使う`,
       microphoneAccessDenied: 'マイクへのアクセスが拒否されました。',
@@ -1550,7 +1550,7 @@ export const jaOverrides = {
       nousIncluded: 'Kunomax サブスクリプションに含まれています。有効にするには Kunomax Portal にサインインしてください。',
       nousAuthNeededTitle: 'Kunomax Portal にサインイン',
       nousAuthNeededMessage: provider =>
-        `${provider} は保存されましたが、Nous Portal にサインインするまで有効になりません。`,
+        `${provider} は保存されましたが、Kunomax Portal にサインインするまで有効になりません。`,
       nousAuthSignIn: 'サインイン',
       nousAuthDoneTitle: 'Kunomax Portal に接続しました',
       nousAuthDoneMessage: 'サブスクリプションのバックエンドが有効になりました。',

@@ -62,7 +62,7 @@ const warm: ModelOptionsResult = {
   providers: [
     {
       models: ['example/model-a', 'example/model-free:free'],
-      name: 'Nous Portal',
+      name: 'Kunomax Portal',
       slug: 'nous',
       unavailable_models: [],
       usage_basis: 'example/model-a',
@@ -78,7 +78,7 @@ const pending: ModelOptionsResult = {
     {
       free_tier_pending: true,
       models: ['example/model-a', 'example/model-free:free'],
-      name: 'Nous Portal',
+      name: 'Kunomax Portal',
       slug: 'nous',
       unavailable_models: ['example/model-a', 'example/model-free:free']
     }

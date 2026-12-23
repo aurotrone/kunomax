@@ -47,7 +47,7 @@ vi.mock('@/kunomax', async importOriginal => ({
   getGlobalModelInfo: vi.fn(async () => ({ model: 'google/gemini-4-neon', provider: 'nous' })),
   getGlobalModelOptions: vi.fn(async () => ({
     providers: [
-      { authenticated: true, models: ['google/gemini-4-neon'], name: 'Nous Portal', slug: 'nous' },
+      { authenticated: true, models: ['google/gemini-4-neon'], name: 'Kunomax Portal', slug: 'nous' },
       { authenticated: true, models: ['claude-sonnet-4-6'], name: 'Anthropic', slug: 'anthropic' },
       { authenticated: true, models: ['gpt-5.4'], name: 'OpenAI', slug: 'openai' }
     ]

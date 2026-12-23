@@ -485,7 +485,7 @@ describe('free-tier Sign in in every interface mode', () => {
     available,
     enabled: true,
     has_guest: available,
-    label: 'Nous · free tier',
+    label: 'Kunomax · free tier',
     model: 'nous/welcome',
     notice_pending: false
   })
@@ -528,7 +528,7 @@ describe('free-tier Sign in in every interface mode', () => {
     const chip = [...leftStatusbarItems, ...statusbarItems].find(item => item.id === 'free-tier')
 
     expect(signInChipVisible()).toBe(true)
-    expect(chip?.title).toBe('Nous')
+    expect(chip?.title).toBe('Kunomax')
   })
 
   it('holds the chip while onboarding is open and brings it back after', () => {
@@ -795,7 +795,7 @@ const WINDOW_PLAN: PlanUsage = {
 }
 
 function cachedNousModels(planUsage: null | PlanUsage): ModelOptionsResult {
-  return { providers: [{ name: 'Nous', plan_usage: planUsage, slug: 'nous' }] } as unknown as ModelOptionsResult
+  return { providers: [{ name: 'Kunomax', plan_usage: planUsage, slug: 'nous' }] } as unknown as ModelOptionsResult
 }
 
 function planItem() {
@@ -872,7 +872,7 @@ describe('plan usage chip', () => {
       ({
         provider: 'openai-codex',
         providers: [
-          { name: 'Nous', plan_usage: WINDOW_PLAN, slug: 'nous' },
+          { name: 'Kunomax', plan_usage: WINDOW_PLAN, slug: 'nous' },
           { name: 'OpenAI Codex', slug: 'openai-codex', usage: { windows: [{ label: 'Session', used_percent: used }] } }
         ]
       }) as unknown as ModelOptionsResult
@@ -881,7 +881,7 @@ describe('plan usage chip', () => {
       provider: 'custom:local',
       providers: [
         { is_user_defined: true, name: 'Local', slug: 'custom:local' },
-        { name: 'Nous', plan_usage: WINDOW_PLAN, slug: 'nous' }
+        { name: 'Kunomax', plan_usage: WINDOW_PLAN, slug: 'nous' }
       ]
     } as unknown as ModelOptionsResult
 

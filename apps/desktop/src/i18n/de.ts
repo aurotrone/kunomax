@@ -526,7 +526,7 @@ export const deOverrides = {
       autoFallback: (engine, vendor, next) => `${engine} ist mit deinem ${vendor}-Konto nicht gestartet, daher nutzt Auto für diesen Anruf ${next}.`,
       authFallbackQuota: (engine, account, vendor) => `Dein ${account}-Sprachkontingent ist aufgebraucht, daher läuft dieser ${engine}-Anruf über deinen ${vendor}-API-Schlüssel (minutengenau abgerechnet).`,
       authFallbackRefused: (engine, account, vendor) => `Dein ${account}-Abo hat ${engine} abgelehnt, daher läuft dieser Anruf über deinen ${vendor}-API-Schlüssel (minutengenau abgerechnet).`,
-      authFallbackToNous: (engine, account, vendor, fromKey) => (fromKey ? `Dein ${vendor}-API-Schlüssel konnte diesen ${engine}-Anruf nicht übernehmen, daher läuft er über deine Nous-Credits (sekundengenau abgerechnet).` : `Dein ${account}-Abo konnte diesen ${engine}-Anruf nicht übernehmen, daher läuft er über deine Nous-Credits (sekundengenau abgerechnet).`),
+      authFallbackToNous: (engine, account, vendor, fromKey) => (fromKey ? `Dein ${vendor}-API-Schlüssel konnte diesen ${engine}-Anruf nicht übernehmen, daher läuft er über deine Kunomax-Credits (sekundengenau abgerechnet).` : `Dein ${account}-Abo konnte diesen ${engine}-Anruf nicht übernehmen, daher läuft er über deine Kunomax-Credits (sekundengenau abgerechnet).`),
       subscriptionRefused: (engine, account, vendor, hasKey) => hasKey ? `${engine} konnte mit deinem ${account}-Abo nicht starten: Das Sprachkontingent ist aufgebraucht oder Sprache ist nicht enthalten. Stelle ${engine} auf deinen ${vendor}-API-Schlüssel um, um weiterzusprechen.` : `${engine} konnte mit deinem ${account}-Abo nicht starten: Das Sprachkontingent ist aufgebraucht oder Sprache ist nicht enthalten. Füge einen ${vendor}-API-Schlüssel hinzu, um weiterzusprechen.`,
       useApiKey: vendor => `${vendor}-API-Schlüssel nutzen`,
       microphoneAccessDenied: 'Mikrofonzugriff verweigert.',
@@ -2563,7 +2563,7 @@ export const deOverrides = {
       nousIncluded: 'In einem Kunomax-Abo enthalten – melden Sie sich im Kunomax Portal an, um es zu aktivieren.',
       nousAuthNeededTitle: 'Im Kunomax Portal anmelden',
       nousAuthNeededMessage: provider =>
-        `${provider} ist gespeichert, wird aber erst aktiviert, wenn Sie sich im Nous Portal anmelden.`,
+        `${provider} ist gespeichert, wird aber erst aktiviert, wenn Sie sich im Kunomax Portal anmelden.`,
       nousAuthSignIn: 'Anmelden',
       nousAuthDoneTitle: 'Kunomax Portal verbunden',
       nousAuthDoneMessage: 'Ihre Abo-Backends sind jetzt aktiv.',
@@ -4853,7 +4853,7 @@ export const deOverrides = {
     openModelPicker: 'Modellauswahl öffnen',
     dismiss: 'Ausblenden',
     providerName: 'Kunomax',
-    statusLabel: model => `Nous · ${model}`,
+    statusLabel: model => `Kunomax · ${model}`,
     signIn: 'Anmelden',
     signInHeading: 'Melden Sie sich mit einem Kunomax-Konto an, um mehr Modelle und Tools freizuschalten.',
     settingUp: 'Kostenlose Inferenz wird eingerichtet…',
@@ -4879,7 +4879,7 @@ export const deOverrides = {
     errorBody: 'Die Anmeldung wurde nicht abgeschlossen; starten Sie sie erneut.',
     busyHeading: 'Fast geschafft',
     busyBody: wait =>
-      `Kunomax konnte Ihre Anmeldung nicht abschließen, weil der Nous-Dienst ausgelastet ist. Versuchen Sie es in ${wait} erneut. Ihre Session bleibt so lange erhalten.`,
+      `Kunomax konnte Ihre Anmeldung nicht abschließen, weil der Kunomax-Dienst ausgelastet ist. Versuchen Sie es in ${wait} erneut. Ihre Session bleibt so lange erhalten.`,
     unreachableBody:
       'Kunomax konnte den Kunomax-Dienst nicht erreichen, um Ihre Anmeldung abzuschließen. Prüfen Sie Ihre Internetverbindung und versuchen Sie es erneut. Ihre Session bleibt erhalten.',
     alreadySignedInHeading: 'Bereits angemeldet.',

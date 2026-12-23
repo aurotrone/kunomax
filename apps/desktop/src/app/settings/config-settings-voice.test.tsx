@@ -157,7 +157,7 @@ describe('ConfigSettings voice providers', () => {
       name: 'stt',
       has_category: true,
       providers: [
-        { name: 'Nous Subscription', managed_nous_feature: 'openai_audio', env_vars: [], status: 'needs_auth' },
+        { name: 'Kunomax Subscription', managed_nous_feature: 'openai_audio', env_vars: [], status: 'needs_auth' },
         { name: 'Groq', env_vars: [], status: 'ready' }
       ]
     })
@@ -214,7 +214,7 @@ describe('ConfigSettings voice providers', () => {
 
   it('names the credential autodetect bills, an off state when STT is disabled, and an unentitled plan', async () => {
     const rows = [
-      sttRow('Nous Subscription', 'openai', 'ready', { managed_nous_feature: 'stt' }),
+      sttRow('Kunomax Subscription', 'openai', 'ready', { managed_nous_feature: 'stt' }),
       sttRow('OpenAI', 'openai', 'ready')
     ]
 
@@ -232,7 +232,7 @@ describe('ConfigSettings voice providers', () => {
     await waitFor(() => expect(picker.textContent).toBe('Automatic: OpenAI'))
     view.unmount()
     ;({ picker, view } = await show({ enabled: true }, 'nous'))
-    await waitFor(() => expect(picker.textContent).toBe('Automatic: Nous Subscription'))
+    await waitFor(() => expect(picker.textContent).toBe('Automatic: Kunomax Subscription'))
     view.unmount()
 
     // Speech-to-text off: an off state, no "nothing ready" warning or setup.
@@ -245,23 +245,23 @@ describe('ConfigSettings voice providers', () => {
 
     // A signed-in user whose plan lacks it: the dropdown tag says so, not "Needs sign-in".
     ;({ picker } = await show({ enabled: true, provider: 'groq' }, '', [
-      sttRow('Nous Subscription', 'openai', 'needs_auth', { managed_nous_feature: 'stt', auth_detail: 'not_entitled' }),
+      sttRow('Kunomax Subscription', 'openai', 'needs_auth', { managed_nous_feature: 'stt', auth_detail: 'not_entitled' }),
       sttRow('Groq', 'groq', 'ready')
     ]))
     fireEvent.pointerDown(picker, { button: 0, ctrlKey: false, pointerType: 'mouse' })
-    const option = await screen.findByRole('option', { name: /Nous Subscription/ })
+    const option = await screen.findByRole('option', { name: /Kunomax Subscription/ })
     expect(option.textContent).toContain('Not in your plan')
     expect(option.textContent).not.toContain('sign-in')
   })
 
-  it('offers plans, not sign-in, to a signed-in Nous user whose plan lacks it; xAI also takes a key', async () => {
+  it('offers plans, not sign-in, to a signed-in Kunomax user whose plan lacks it; xAI also takes a key', async () => {
     getKunomaxConfigRecord.mockResolvedValue({ stt: { enabled: true, provider: 'nous' } })
     getToolsetConfig.mockResolvedValue({
       name: 'stt',
       has_category: true,
       stt_auto_provider: null,
       providers: [
-        sttRow('Nous Subscription', 'openai', 'needs_auth', {
+        sttRow('Kunomax Subscription', 'openai', 'needs_auth', {
           managed_nous_feature: 'stt',
           auth_detail: 'not_entitled'
         })

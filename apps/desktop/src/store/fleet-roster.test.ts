@@ -75,7 +75,7 @@ describe('fleet roster recovery', () => {
           kind: 'cloud',
           reachable: false,
           needsSignIn: true,
-          error: 'Sign in to Nous again'
+          error: 'Sign in to Kunomax again'
         }
       ]
     }

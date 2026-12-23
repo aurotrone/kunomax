@@ -52,7 +52,7 @@ const provider: OAuthProvider = {
   docs_url: '',
   flow: 'device_code',
   id: 'nous',
-  name: 'Nous Portal',
+  name: 'Kunomax Portal',
   status: { logged_in: true }
 }
 

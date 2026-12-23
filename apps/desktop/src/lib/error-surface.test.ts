@@ -351,7 +351,7 @@ describe('limit reset (#98852)', () => {
 })
 
 describe('out of credits (not a window plan)', () => {
-  it('offers Billing, then another provider, for Nous and other providers alike', () => {
+  it('offers Billing, then another provider, for Kunomax and other providers alike', () => {
     for (const provider of ['nous', 'example']) {
       const surface = parseErrorSurface({ code: 'billing', layer: 'billing', provider, retryable: false })
 
@@ -443,7 +443,7 @@ describe('error card actions: one main action, at most one second option', () =>
 describe('signed-out OAuth provider auth surfaces (HADESK-207)', () => {
   it('routes OAuth-only providers to sign-in even when an older backend omitted auth_kind', () => {
     for (const [provider, label] of [
-      ['nous', 'Nous Portal'],
+      ['nous', 'Kunomax Portal'],
       ['openai-codex', 'ChatGPT or Codex Subscription'],
       ['xai-oauth', 'xAI Grok'],
       ['minimax-oauth', 'MiniMax']
@@ -456,10 +456,10 @@ describe('signed-out OAuth provider auth surfaces (HADESK-207)', () => {
     }
   })
 
-  it('recovers Nous and sibling OAuth sign-in from a bare older-backend auth surface using the error text', () => {
+  it('recovers Kunomax and sibling OAuth sign-in from a bare older-backend auth surface using the error text', () => {
     const bare = { code: 'auth_permanent', layer: 'auth', retryable: false }
-    const nous = parseErrorSurface(bare, '⚠️ Kunomax is not logged into Nous Portal.')!
-    expect(nous).toMatchObject({ authKind: 'oauth', provider: 'nous', providerLabel: 'Nous Portal' })
+    const nous = parseErrorSurface(bare, '⚠️ Kunomax is not logged into Kunomax Portal.')!
+    expect(nous).toMatchObject({ authKind: 'oauth', provider: 'nous', providerLabel: 'Kunomax Portal' })
     expect(errorCardActions(nous)).toEqual({ primary: 'sign_in_again', secondary: 'retry' })
     expect(errorCardText(en.assistant.thread, nous).title).not.toMatch(/API key/i)
 
@@ -478,7 +478,7 @@ describe('signed-out OAuth provider auth surfaces (HADESK-207)', () => {
     // Control: an explicit backend auth_kind='api_key' is never overridden.
     const explicitKey = parseErrorSurface(
       { ...bare, auth_kind: 'api_key', provider: 'openrouter' },
-      'Kunomax is not logged into Nous Portal.'
+      'Kunomax is not logged into Kunomax Portal.'
     )!
     expect(explicitKey.authKind).toBe('api_key')
     expect(errorCardActions(explicitKey)).toEqual({ primary: 'update_api_key', secondary: 'retry' })

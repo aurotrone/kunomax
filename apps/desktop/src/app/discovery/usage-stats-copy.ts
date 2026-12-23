@@ -39,7 +39,7 @@ const en: UsageStatsCopy = {
     title: 'Share usage stats?',
     body: 'Help improve your experience by sharing Kunomax usage.',
     details: 'Details',
-    share: 'Share with Nous',
+    share: 'Share with Kunomax',
     decline: 'No thanks',
     later: 'Move to notifications'
   },
@@ -65,7 +65,7 @@ const fr: UsageStatsCopy = {
     title: 'Partager les statistiques d’utilisation ?',
     body: 'Aidez à améliorer votre expérience en partageant votre utilisation de Kunomax.',
     details: 'Détails',
-    share: 'Partager avec Nous',
+    share: 'Partager avec Kunomax',
     decline: 'Non merci',
     later: 'Déplacer vers les notifications'
   },
@@ -92,7 +92,7 @@ const de: UsageStatsCopy = {
     title: 'Nutzungsstatistiken teilen?',
     body: 'Helfen Sie, Ihr Erlebnis zu verbessern, indem Sie Ihre Kunomax-Nutzung teilen.',
     details: 'Details',
-    share: 'Mit Nous teilen',
+    share: 'Mit Kunomax teilen',
     decline: 'Nein, danke',
     later: 'In die Benachrichtigungen verschieben'
   },
@@ -119,7 +119,7 @@ const es: UsageStatsCopy = {
     title: '¿Compartir estadísticas de uso?',
     body: 'Ayuda a mejorar tu experiencia compartiendo el uso de Kunomax.',
     details: 'Detalles',
-    share: 'Compartir con Nous',
+    share: 'Compartir con Kunomax',
     decline: 'No, gracias',
     later: 'Mover a notificaciones'
   },
@@ -146,7 +146,7 @@ const ja: UsageStatsCopy = {
     title: '利用統計を共有しますか？',
     body: 'Kunomax の利用状況を共有して、使い心地の改善にご協力ください。',
     details: '詳細',
-    share: 'Nous と共有する',
+    share: 'Kunomax と共有する',
     decline: '共有しない',
     later: '通知に移動'
   },
@@ -173,7 +173,7 @@ const zh: UsageStatsCopy = {
     title: '分享使用统计？',
     body: '分享 Kunomax 的使用情况，帮助改进你的体验。',
     details: '详情',
-    share: '分享给 Nous',
+    share: '分享给 Kunomax',
     decline: '不用了',
     later: '移到通知'
   },
@@ -199,7 +199,7 @@ const zhHant: UsageStatsCopy = {
     title: '分享使用統計？',
     body: '分享 Kunomax 的使用情況，協助改善你的體驗。',
     details: '詳情',
-    share: '分享給 Nous',
+    share: '分享給 Kunomax',
     decline: '不用了',
     later: '移到通知'
   },
@@ -225,7 +225,7 @@ const ru: UsageStatsCopy = {
     title: 'Делиться статистикой использования?',
     body: 'Помогите сделать работу удобнее, поделившись статистикой использования Kunomax.',
     details: 'Подробнее',
-    share: 'Делиться с Nous',
+    share: 'Делиться с Kunomax',
     decline: 'Нет, спасибо',
     later: 'Перенести в уведомления'
   },
@@ -252,7 +252,7 @@ const ar: UsageStatsCopy = {
     title: 'مشاركة إحصاءات الاستخدام؟',
     body: 'ساعد في تحسين تجربتك بمشاركة استخدامك لـ Kunomax.',
     details: 'التفاصيل',
-    share: 'المشاركة مع Nous',
+    share: 'المشاركة مع Kunomax',
     decline: 'لا، شكرًا',
     later: 'نقل إلى الإشعارات'
   },

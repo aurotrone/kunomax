@@ -22,7 +22,7 @@ it('reads a sleeping (deferred) Kunomax Cloud machine as available, like any rea
 
 // A Cloud machine as the window's own (primary) whose pass this Kunomax login is refused: parked on the
 // Sign in again prompt, it reads available like any waiting Cloud machine, never "Loading…" forever.
-it("the window's Cloud machine waiting on a Nous sign-in reads available, not loading", () => {
+it("the window's Cloud machine waiting on a Kunomax sign-in reads available, not loading", () => {
   const roster = { sources: [{ connectionId: 'night-owl', kind: 'remote', needsSignIn: true, reachable: true }] }
 
   expect(machineState('night-owl', true, 'idle', roster)).toBe('open')

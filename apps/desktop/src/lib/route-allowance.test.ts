@@ -27,7 +27,7 @@ describe('routeAllowance', () => {
   it("reads the session route's own row, never another provider's allowance", () => {
     const options = catalog('openai-codex', [
       {
-        name: 'Nous',
+        name: 'Kunomax',
         plan_usage: {
           gauges: [{ label: 'day', left_fraction: 0.1, style: 'red' }],
           kind: 'usage_window'

@@ -77,7 +77,7 @@ beforeEach(() => {
   getGlobalModelOptions.mockResolvedValue({
     providers: [
       {
-        name: 'Nous',
+        name: 'Kunomax',
         slug: 'nous',
         models: ['hermes-4', 'hermes-4-mini'],
         authenticated: true,
@@ -299,7 +299,7 @@ describe('ModelSettings', () => {
       .mockResolvedValueOnce({
         providers: [
           {
-            name: 'Nous',
+            name: 'Kunomax',
             slug: 'nous',
             models: ['hermes-4'],
             authenticated: true,
@@ -316,7 +316,7 @@ describe('ModelSettings', () => {
     })
 
     await waitFor(() => expect(getGlobalModelInfo).toHaveBeenCalledTimes(2))
-    await waitFor(() => expect(screen.getAllByRole('combobox')[0].textContent).toContain('Nous'))
+    await waitFor(() => expect(screen.getAllByRole('combobox')[0].textContent).toContain('Kunomax'))
     expect(screen.queryByRole('button', { name: 'Set up provider' })).toBeNull()
   })
 
@@ -324,7 +324,7 @@ describe('ModelSettings', () => {
     getGlobalModelOptions.mockResolvedValueOnce({
       providers: [
         {
-          name: 'Nous',
+          name: 'Kunomax',
           slug: 'nous',
           models: ['hermes-4'],
           authenticated: true
@@ -424,7 +424,7 @@ describe('ModelSettings', () => {
     getGlobalModelOptions.mockResolvedValueOnce({
       providers: [
         {
-          name: 'Nous',
+          name: 'Kunomax',
           slug: 'nous',
           models: ['hermes-4'],
           authenticated: true,
@@ -575,7 +575,7 @@ describe('ModelSettings', () => {
     await waitFor(() => expect(screen.getByText('Model metadata request timed out')).toBeTruthy())
     // The main-model selector still resolves from the config-backed auxiliary
     // read, so the page is interactive, not just an error shell.
-    await waitFor(() => expect(screen.getAllByRole('combobox')[0].textContent).toContain('Nous'))
+    await waitFor(() => expect(screen.getAllByRole('combobox')[0].textContent).toContain('Kunomax'))
   })
 
   it('carries the user-defined endpoint when an aux slot is set to a local main model', async () => {
@@ -744,7 +744,7 @@ describe('ModelSettings provider switch', () => {
   it('clears the selected model when the user switches provider', async () => {
     getGlobalModelOptions.mockResolvedValue({
       providers: [
-        { name: 'Nous', slug: 'nous', models: ['hermes-4'], authenticated: true },
+        { name: 'Kunomax', slug: 'nous', models: ['hermes-4'], authenticated: true },
         {
           name: 'Custom endpoint',
           slug: 'custom:lab',
@@ -775,7 +775,7 @@ describe('ModelSettings provider switch', () => {
   it('probes an empty custom provider with a refresh-scoped options fetch on switch', async () => {
     getGlobalModelOptions.mockResolvedValue({
       providers: [
-        { name: 'Nous', slug: 'nous', models: ['hermes-4'], authenticated: true },
+        { name: 'Kunomax', slug: 'nous', models: ['hermes-4'], authenticated: true },
         {
           name: 'Lab',
           slug: 'custom:lab',
@@ -794,7 +794,7 @@ describe('ModelSettings provider switch', () => {
     // The refresh-scoped fetch repopulates the empty provider's models.
     getGlobalModelOptions.mockResolvedValueOnce({
       providers: [
-        { name: 'Nous', slug: 'nous', models: ['hermes-4'], authenticated: true },
+        { name: 'Kunomax', slug: 'nous', models: ['hermes-4'], authenticated: true },
         {
           name: 'Lab',
           slug: 'custom:lab',
@@ -854,7 +854,7 @@ describe('ModelSettings MoA preset editor', () => {
     getGlobalModelOptions.mockResolvedValue({
       providers: [
         {
-          name: 'Nous',
+          name: 'Kunomax',
           slug: 'nous',
           models: ['hermes-4', 'hermes-4-mini'],
           authenticated: true,
@@ -994,7 +994,7 @@ describe('ModelSettings MoA slots on providers that are not set up', () => {
     enabled: true
   }
 
-  const nous = { name: 'Nous', slug: 'nous', models: ['hermes-4'], authenticated: true }
+  const nous = { name: 'Kunomax', slug: 'nous', models: ['hermes-4'], authenticated: true }
   // The setup skeleton the backend lists for a provider that is not connected.
   const skeleton = (slug: string, name: string, auth_type = 'api_key') => ({
     name,

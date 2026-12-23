@@ -115,7 +115,7 @@ test('redesigned web app stays usable on touch screens and restores the classic 
       const consent = page.locator('[data-slot="usage-stats-offer"]')
       await expect(consent).toBeVisible()
 
-      for (const name of ['Share with Nous', 'No thanks', 'Details']) {
+      for (const name of ['Share with Kunomax', 'No thanks', 'Details']) {
         const choice = consent.getByRole('button', { name, exact: true })
         await expect(choice).toBeVisible()
         // Measure both rects atomically while polling so the sheet's slide-in animation cannot

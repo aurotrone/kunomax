@@ -50,7 +50,7 @@ describe('handleDeferredPickEvent', () => {
     { event: { connectionId: 'remote', profile: 'beta', type: 'session.updated' } })
     handleDeferredPickEvent(ctx)
     const toast = notify.mock.lastCall?.[0]
-    expect(toast).toMatchObject({ message: detail ?? 'Your session expired. Reconnect to resume.', title: 'Nous Portal sign-in expired' })
+    expect(toast).toMatchObject({ message: detail ?? 'Your session expired. Reconnect to resume.', title: 'Kunomax Portal sign-in expired' })
     toast.action.onClick()
     expect(startManualProviderOAuth).toHaveBeenCalledWith('nous', { connectionId: 'remote', profile: 'beta' })
   })

@@ -31,7 +31,7 @@ const { $desktopOnboarding } = await import('@/store/onboarding')
 
 const nousSignInSucceeds = () => {
   const before = $desktopOnboarding.get()
-  $desktopOnboarding.set({ ...before, flow: { provider: { id: 'nous', name: 'Nous' }, status: 'success' } as never })
+  $desktopOnboarding.set({ ...before, flow: { provider: { id: 'nous', name: 'Kunomax' }, status: 'success' } as never })
   $desktopOnboarding.set(before)
 }
 
@@ -41,7 +41,7 @@ afterEach(() => {
   delete (window as { kunomaxDesktop?: unknown }).kunomaxDesktop
 })
 
-it("a pop-out's Sign in to Nous runs in the main window, which starts the Nous sign-in", async () => {
+it("a pop-out's Sign in to Kunomax runs in the main window, which starts the Kunomax sign-in", async () => {
   const requestCloudSignIn = vi.fn()
   const queue = { pending: false }
   let poke: (() => void) | null = null
@@ -110,7 +110,7 @@ it("the main window's successful sign-in redials the pop-out parked on the refus
 // window's prompt. Whichever ran it, a successful Kunomax sign-in is the one signal: every window
 // retires its stale Sign in again prompt (which would otherwise stop the redial before it starts)
 // and the window parked on the refusal redials.
-it('a Nous sign-in from any entry point retires the stale prompt and redials the parked window', async () => {
+it('a Kunomax sign-in from any entry point retires the stale prompt and redials the parked window', async () => {
   let signedIn: (() => void) | null = null
   const cloudSignInDone = vi.fn(() => signedIn!())
   ;(window as { kunomaxDesktop?: unknown }).kunomaxDesktop = {

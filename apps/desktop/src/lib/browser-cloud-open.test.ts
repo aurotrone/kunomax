@@ -99,7 +99,7 @@ it('waits out a sleeping Cloud machine’s cold start past the socket’s 15 s b
   expect(fetchMock.mock.calls.length).toBe(calls)
 })
 
-it('turns the relay’s refused Nous login into a sign-in on the serving gateway, whichever connection is shown', async () => {
+it('turns the relay’s refused Kunomax login into a sign-in on the serving gateway, whichever connection is shown', async () => {
   const { relays } = relaysAnswering(() => Promise.resolve(refused()))
 
   const api = vi.fn(async (_request: KunomaxApiRequest) => ({ providers: [] }))
@@ -111,7 +111,7 @@ it('turns the relay’s refused Nous login into a sign-in on the serving gateway
   await expect(reachCloudMachine(relays, 'owl')).rejects.toBeInstanceOf(CloudSignInRequiredError)
   const prompt = $notifications.get().find(n => n.id === 'cloud-signin:owl')
   expect(prompt?.title).toBe('Sign in again')
-  expect(prompt?.action?.label).toBe('Sign in to Nous')
+  expect(prompt?.action?.label).toBe('Sign in to Kunomax')
 
   prompt?.action?.onClick()
   await vi.waitFor(() => expect(api).toHaveBeenCalled())
@@ -121,7 +121,7 @@ it('turns the relay’s refused Nous login into a sign-in on the serving gateway
   closeManualOnboarding()
 })
 
-it('meets a refused Nous login on any relayed request the user makes with one prompt worded for its cause', async () => {
+it('meets a refused Kunomax login on any relayed request the user makes with one prompt worded for its cause', async () => {
   const { relays } = relaysAnswering(() => Promise.resolve(refused('portal_signin_required')))
   await relays.gateways()
 
@@ -195,7 +195,7 @@ it.each(['insufficient_scope', 'portal_signin_required', 'org_selection_required
 
     expect(desktopPrompt).toEqual(webappPrompt)
     expect(desktopPrompt).toEqual([
-      expect.objectContaining({ id: 'cloud-signin:owl', label: 'Sign in to Nous', title: 'Sign in again' })
+      expect.objectContaining({ id: 'cloud-signin:owl', label: 'Sign in to Kunomax', title: 'Sign in again' })
     ])
     $notifications.get()[0].action!.onClick()
     expect($desktopOnboarding.get().targetScope).toEqual({ connectionId: 'local', profile: 'default' })

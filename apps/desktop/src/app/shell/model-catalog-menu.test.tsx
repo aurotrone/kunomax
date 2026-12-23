@@ -161,7 +161,7 @@ describe('usage-window plan rows', () => {
         {
           authenticated: true,
           models: ['example/model-b', 'example/model-free:free'],
-          name: 'Nous',
+          name: 'Kunomax',
           plan_usage: {
             gauges: [{ label: 'day', left_fraction: 0, scope: 'all', style: 'red' }],
             kind: 'usage_window'
@@ -189,7 +189,7 @@ describe('usage-window plan rows', () => {
         {
           authenticated: true,
           models: ['example/model-b', 'example/model-a', 'example/model-free:free'],
-          name: 'Nous',
+          name: 'Kunomax',
           plan_usage: {
             credits_pay: true,
             gauges: [
@@ -226,7 +226,7 @@ describe('usage-window plan sections', () => {
         {
           authenticated: true,
           models: ['example/model-a', 'example/model-b'],
-          name: 'Nous',
+          name: 'Kunomax',
           plan_usage: {
             featured_model_ids: ['example/model-a'],
             gauges: [{ label: 'day', left_fraction: 0.5, scope: 'all', style: 'green' }],
@@ -963,7 +963,7 @@ describe('the catalog renders per-model pricing', () => {
       providers: [
         {
           models: ['anthropic/claude-sonnet-5', 'nous/hermes-4'],
-          name: 'Nous Portal',
+          name: 'Kunomax Portal',
           slug: 'nous',
           pricing: {
             'anthropic/claude-sonnet-5': { input: '$1.60', output: '$8.00', cache: '$0.16', free: false },
@@ -991,7 +991,7 @@ describe('the catalog renders per-model pricing', () => {
         {
           authenticated: true,
           models: ['example/model-b', 'example/model-free:free'],
-          name: 'Nous',
+          name: 'Kunomax',
           plan_usage: {
             gauges: [{ label: 'day', left_fraction: 0.5, scope: 'all', style: 'green' }],
             kind: 'usage_window'
@@ -1027,7 +1027,7 @@ describe('the catalog renders per-model pricing', () => {
       providers: [
         {
           models: ['anthropic/claude-sonnet-5'],
-          name: 'Nous Portal',
+          name: 'Kunomax Portal',
           slug: 'nous',
           pricing: {
             'anthropic/claude-sonnet-5': {
@@ -1053,7 +1053,7 @@ describe('the catalog renders per-model pricing', () => {
       providers: [
         {
           models: ['anthropic/claude-sonnet-5'],
-          name: 'Nous Portal',
+          name: 'Kunomax Portal',
           slug: 'nous',
           pricing: {
             'anthropic/claude-sonnet-5': {
@@ -1080,7 +1080,7 @@ describe('the catalog renders per-model pricing', () => {
       providers: [
         {
           models: ['anthropic/claude-sonnet-5', 'anthropic/claude-sonnet-5-fast'],
-          name: 'Nous Portal',
+          name: 'Kunomax Portal',
           slug: 'nous',
           pricing: {
             'anthropic/claude-sonnet-5-fast': {
@@ -1104,7 +1104,7 @@ describe('the catalog renders per-model pricing', () => {
       providers: [
         {
           models: ['anthropic/claude-sonnet-5'],
-          name: 'Nous Portal',
+          name: 'Kunomax Portal',
           slug: 'nous'
         }
       ]

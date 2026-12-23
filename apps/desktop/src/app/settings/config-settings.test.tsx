@@ -526,7 +526,7 @@ it('adopts an externally saved voice config into a clean draft', async () => {
 
   // The retained draft adopts the saved record instead of showing the old
   // provider, and the managed Kunomax selection exposes its OpenAI audio fields.
-  await waitFor(() => expect(voiceProviderRow()).toContain('Nous'))
+  await waitFor(() => expect(voiceProviderRow()).toContain('Kunomax'))
   expect(globalThis.document.getElementById('setting-field-tts.openai.model')).toBeTruthy()
 })
 

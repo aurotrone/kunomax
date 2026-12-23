@@ -175,7 +175,7 @@ describe('model sheet', () => {
     const onClose = vi.fn()
     modelOptions.current = {
       providers: [
-        { models: ['anthropic/claude-opus-5.5', 'openai/gpt-6.3-astra'], name: 'Nous Portal', slug: 'nous' },
+        { models: ['anthropic/claude-opus-5.5', 'openai/gpt-6.3-astra'], name: 'Kunomax Portal', slug: 'nous' },
         { models: ['llama3.3:70b'], name: 'Ollama', slug: 'ollama' }
       ]
     }

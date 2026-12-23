@@ -84,7 +84,7 @@ afterEach(() => {
   Reflect.deleteProperty(window.navigator, 'mediaDevices')
 })
 
-describe('GPT-Live release on Nous credits', () => {
+describe('GPT-Live release on Kunomax credits', () => {
   it('releases the gateway session once when the user hangs up', async () => {
     const rig = install({ release_id: 'olg_1', session: { id: 'olg_1' } })
     const onClosed = vi.fn()

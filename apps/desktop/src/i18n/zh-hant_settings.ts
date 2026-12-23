@@ -1816,7 +1816,7 @@ export const zhHantSettings = {
       useBackend: '使用此後端',
       nousIncluded: '包含在 Kunomax 訂閱中；登入 Kunomax Portal 即可啟用。',
       nousAuthNeededTitle: '登入 Kunomax Portal',
-      nousAuthNeededMessage: provider => `已儲存 ${provider}，但在登入 Nous Portal 之前不會啟用。`,
+      nousAuthNeededMessage: provider => `已儲存 ${provider}，但在登入 Kunomax Portal 之前不會啟用。`,
       nousAuthSignIn: '登入',
       nousAuthDoneTitle: '已連接 Kunomax Portal',
       nousAuthDoneMessage: '訂閱後端現已啟用。',

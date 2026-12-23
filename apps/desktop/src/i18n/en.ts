@@ -484,7 +484,7 @@ export const en: Translations = {
       autoFallback: (engine, vendor, next) => `${engine} didn't start with your ${vendor} account, so Auto is using ${next} for this call.`,
       authFallbackQuota: (engine, account, vendor) => `Your ${account} voice allowance is used up, so this ${engine} call runs on your ${vendor} API key (billed per minute).`,
       authFallbackRefused: (engine, account, vendor) => `Your ${account} plan refused ${engine}, so this call runs on your ${vendor} API key (billed per minute).`,
-      authFallbackToNous: (engine, account, vendor, fromKey) => (fromKey ? `Your ${vendor} API key couldn't take this ${engine} call, so it runs on your Kunomax credits (billed per second).` : `Your ${account} plan couldn't take this ${engine} call, so it runs on your Nous credits (billed per second).`),
+      authFallbackToNous: (engine, account, vendor, fromKey) => (fromKey ? `Your ${vendor} API key couldn't take this ${engine} call, so it runs on your Kunomax credits (billed per second).` : `Your ${account} plan couldn't take this ${engine} call, so it runs on your Kunomax credits (billed per second).`),
       subscriptionRefused: (engine, account, vendor, hasKey) => hasKey ? `${engine} couldn't start on your ${account} plan: its voice allowance is used up or voice isn't included. Switch ${engine} to your ${vendor} API key to keep talking.` : `${engine} couldn't start on your ${account} plan: its voice allowance is used up or voice isn't included. Add an ${vendor} API key to keep talking.`,
       useApiKey: vendor => `Use ${vendor} API key`,
       microphoneAccessDenied: 'Microphone access denied.',
@@ -2086,7 +2086,7 @@ export const en: Translations = {
       nousIncluded: 'Included with a Kunomax subscription — sign in with your Kunomax account to activate.',
       nousAuthNeededTitle: 'Sign in with your Kunomax account',
       nousAuthNeededMessage: provider =>
-        `${provider} is saved but will only work once you sign in with your Nous account.`,
+        `${provider} is saved but will only work once you sign in with your Kunomax account.`,
       nousAuthSignIn: 'Sign in',
       nousAuthDoneTitle: 'Kunomax account connected',
       nousAuthDoneMessage: 'Your subscription backends are now active.',
@@ -4337,7 +4337,7 @@ export const en: Translations = {
     openModelPicker: 'Open model picker',
     dismiss: 'Dismiss',
     providerName: 'Kunomax',
-    statusLabel: model => `Nous · ${model}`,
+    statusLabel: model => `Kunomax · ${model}`,
     signIn: 'Sign in',
     signInHeading: 'Sign in with a Kunomax account to unlock more models and tools.',
     settingUp: 'Setting up free inference…',
@@ -4363,7 +4363,7 @@ export const en: Translations = {
     errorBody: "Sign-in didn't finish. Try again whenever you're ready.",
     busyHeading: 'Almost there',
     busyBody: wait =>
-      `Kunomax couldn't finish signing you in because the Nous service is busy. Try again in ${wait}. Your session is still here in the meantime.`,
+      `Kunomax couldn't finish signing you in because the Kunomax service is busy. Try again in ${wait}. Your session is still here in the meantime.`,
     unreachableBody:
       "Kunomax couldn't reach the Kunomax service to finish signing you in. Check your internet connection and try again. Your session is still here.",
     alreadySignedInHeading: 'Already signed in.',

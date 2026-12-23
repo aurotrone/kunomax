@@ -94,7 +94,7 @@ const COPY: Record<BundledLocale, SettingsPagesCopy> = {
       hide: 'Hide archive'
     },
     intro: {
-      account: 'Your Nous account: plan, credits and payment. The same on every device you sign in to.',
+      account: 'Your Kunomax account: plan, credits and payment. The same on every device you sign in to.',
       gateways:
         'Where your agents run, and the machines Kunomax can reach. Agents are discovered from the machines you connect.',
       sessions: 'Chat history and where new chats start, across all agents.',
@@ -179,7 +179,7 @@ const COPY: Record<BundledLocale, SettingsPagesCopy> = {
     },
     intro: {
       account:
-        'Votre compte Nous : forfait, crédits et paiement. Identique sur chaque appareil où vous vous connectez.',
+        'Votre compte Kunomax : forfait, crédits et paiement. Identique sur chaque appareil où vous vous connectez.',
       gateways:
         'Où vos agents s’exécutent, et les machines que Kunomax peut joindre. Les agents sont découverts via les machines connectées.',
       sessions: 'L’historique des discussions et le point de départ des nouvelles discussions, pour tous les agents.',
@@ -263,7 +263,7 @@ const COPY: Record<BundledLocale, SettingsPagesCopy> = {
       hide: 'Archiv ausblenden'
     },
     intro: {
-      account: 'Dein Nous-Konto: Tarif, Guthaben und Zahlung. Auf jedem Gerät gleich, auf dem du angemeldet bist.',
+      account: 'Dein Kunomax-Konto: Tarif, Guthaben und Zahlung. Auf jedem Gerät gleich, auf dem du angemeldet bist.',
       gateways:
         'Wo deine Agenten laufen und welche Rechner Kunomax erreicht. Agenten werden über die verbundenen Rechner gefunden.',
       sessions: 'Chatverlauf und wo neue Chats starten, für alle Agenten.',
@@ -344,7 +344,7 @@ const COPY: Record<BundledLocale, SettingsPagesCopy> = {
       hide: 'Ocultar archivo'
     },
     intro: {
-      account: 'Tu cuenta de Nous: plan, créditos y pago. Igual en cada dispositivo donde inicies sesión.',
+      account: 'Tu cuenta de Kunomax: plan, créditos y pago. Igual en cada dispositivo donde inicies sesión.',
       gateways:
         'Dónde se ejecutan tus agentes y qué máquinas puede alcanzar Kunomax. Los agentes se descubren desde las máquinas que conectas.',
       sessions: 'El historial de chats y dónde empiezan los chats nuevos, en todos los agentes.',
@@ -425,7 +425,7 @@ const COPY: Record<BundledLocale, SettingsPagesCopy> = {
       hide: 'アーカイブを隠す'
     },
     intro: {
-      account: 'Nous アカウント：プラン、クレジット、支払い。サインインしたどのデバイスでも同じです。',
+      account: 'Kunomax アカウント：プラン、クレジット、支払い。サインインしたどのデバイスでも同じです。',
       gateways:
         'エージェントが動く場所と、Kunomax が接続できるマシン。エージェントは接続したマシンから検出されます。',
       sessions: 'すべてのエージェントのチャット履歴と、新しいチャットの開始場所。',
@@ -502,7 +502,7 @@ const COPY: Record<BundledLocale, SettingsPagesCopy> = {
       hide: '隐藏归档'
     },
     intro: {
-      account: '你的 Nous 账户：套餐、额度和付款。在你登录的每台设备上都一样。',
+      account: '你的 Kunomax 账户：套餐、额度和付款。在你登录的每台设备上都一样。',
       gateways: '你的智能体在哪里运行，以及 Kunomax 能连接的机器。智能体从你连接的机器中发现。',
       sessions: '所有智能体的对话记录，以及新对话的起始位置。',
       about: '此应用和你的机器的版本信息。'
@@ -578,7 +578,7 @@ const COPY: Record<BundledLocale, SettingsPagesCopy> = {
       hide: '隱藏封存'
     },
     intro: {
-      account: '你的 Nous 帳戶：方案、點數和付款。在你登入的每部裝置上都相同。',
+      account: '你的 Kunomax 帳戶：方案、點數和付款。在你登入的每部裝置上都相同。',
       gateways: '你的智慧體在哪裡執行，以及 Kunomax 能連線的機器。智慧體會從你連線的機器中找到。',
       sessions: '所有智慧體的對話紀錄，以及新對話的起始位置。',
       about: '此 App 與你的機器的版本資訊。'
@@ -654,7 +654,7 @@ const COPY: Record<BundledLocale, SettingsPagesCopy> = {
       hide: 'Скрыть архив'
     },
     intro: {
-      account: 'Ваш аккаунт Nous: тариф, кредиты и оплата. Одинаков на всех устройствах, где вы вошли.',
+      account: 'Ваш аккаунт Kunomax: тариф, кредиты и оплата. Одинаков на всех устройствах, где вы вошли.',
       gateways: 'Где работают ваши агенты и какие компьютеры доступны Kunomax. Агенты обнаруживаются на подключённых вами компьютерах.',
       sessions: 'История чатов и место, где начинаются новые чаты, для всех агентов.',
       about: 'Версии этого приложения и ваших компьютеров.'
@@ -737,7 +737,7 @@ const COPY: Record<BundledLocale, SettingsPagesCopy> = {
       hide: 'إخفاء الأرشيف'
     },
     intro: {
-      account: 'حسابك في Nous: الخطة والأرصدة والدفع. هو نفسه على كل جهاز تسجّل الدخول منه.',
+      account: 'حسابك في Kunomax: الخطة والأرصدة والدفع. هو نفسه على كل جهاز تسجّل الدخول منه.',
       gateways: 'أين تعمل وكلاؤك، والأجهزة التي يصل إليها Kunomax. يُكتشف الوكلاء من الأجهزة التي توصلها.',
       sessions: 'سجل المحادثات وأين تبدأ المحادثات الجديدة، لكل الوكلاء.',
       about: 'تفاصيل إصدار هذا التطبيق وأجهزتك.'

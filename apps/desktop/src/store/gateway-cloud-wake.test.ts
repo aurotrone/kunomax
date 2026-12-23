@@ -130,7 +130,7 @@ it('the user’s Reconnect on the machine on screen is their open too: its redia
   expect(dials).toEqual([expect.objectContaining({ connectionId: 'owl', wake: true })])
 })
 
-it('parks a machine whose Nous login was refused: focus and wake never redial it, the user’s next open does', async () => {
+it('parks a machine whose Kunomax login was refused: focus and wake never redial it, the user’s next open does', async () => {
   answerDial = async () => {
     throw new CloudSignInRequiredError('owl')
   }

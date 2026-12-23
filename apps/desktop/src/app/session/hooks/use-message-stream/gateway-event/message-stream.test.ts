@@ -252,13 +252,13 @@ describe('message.complete and open approvals', () => {
 })
 
 describe('message.complete auth error surface enrichment', () => {
-  it('enriches a bare older-backend auth surface for a signed-out Nous turn from its error text', () => {
+  it('enriches a bare older-backend auth surface for a signed-out Kunomax turn from its error text', () => {
     const ctx = context('message.complete')
     ctx.payload = {
-      error: '⚠️ Kunomax is not logged into Nous Portal.',
+      error: '⚠️ Kunomax is not logged into Kunomax Portal.',
       error_surface: { code: 'auth_permanent', layer: 'auth', retryable: false },
       status: 'error',
-      text: '⚠️ Kunomax is not logged into Nous Portal.'
+      text: '⚠️ Kunomax is not logged into Kunomax Portal.'
     }
 
     expect(handleMessageStreamEvent(ctx)).toBe(true)
@@ -268,7 +268,7 @@ describe('message.complete auth error surface enrichment', () => {
       code: 'auth_permanent',
       layer: 'auth',
       provider: 'nous',
-      providerLabel: 'Nous Portal'
+      providerLabel: 'Kunomax Portal'
     })
   })
 })

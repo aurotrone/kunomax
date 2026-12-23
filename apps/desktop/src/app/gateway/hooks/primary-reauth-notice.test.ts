@@ -85,7 +85,7 @@ it('applies a saved startup reauth error on finishBootOverlay for foreground pri
 
 // A Cloud machine as the window's primary: its refused Kunomax login (Desktop's IPC message) stops the
 // automatic redials as a sign-in verdict and shows the one Sign in again prompt, not a lost connection.
-it("latches a Cloud machine's refused Nous login on the primary and offers the Nous sign-in", async () => {
+it("latches a Cloud machine's refused Kunomax login on the primary and offers the Kunomax sign-in", async () => {
   const { listenForCloudSignIn } = await import('@/lib/cloud-signin')
   const stop = listenForCloudSignIn(() => undefined)
   const reauth = createPrimaryReauthState({
@@ -104,7 +104,7 @@ it("latches a Cloud machine's refused Nous login on the primary and offers the N
   const latched = reauth.recordFailure(rejection)
 
   expect(latched).toMatchObject({ connectionId: 'owl', name: 'CloudSignInRequiredError' })
-  expect($notifications.get().map(n => [n.id, n.action?.label])).toEqual([['cloud-signin:owl', 'Sign in to Nous']])
+  expect($notifications.get().map(n => [n.id, n.action?.label])).toEqual([['cloud-signin:owl', 'Sign in to Kunomax']])
   // Parked: every automatic redial reads this verdict and stays off until the user's own open.
   expect(reauth.getError()).toBeTruthy()
   expect(reauth.getCauseError()).toBe(latched)

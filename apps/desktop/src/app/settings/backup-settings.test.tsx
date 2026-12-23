@@ -208,7 +208,7 @@ describe('Transfer to Kunomax Cloud', () => {
     expect(await screen.findByText(/The agents this transfer added to Agent One are removed/)).toBeTruthy()
   })
 
-  it('uses this Kunomax\'s own Nous login: no sign-in card, its machines listed straight away', async () => {
+  it('uses this Kunomax\'s own Kunomax login: no sign-in card, its machines listed straight away', async () => {
     mocks.signedIn = false // the desktop's own portal session is absent: it must not be asked for
     const account = { id: 'acct', label: 'me@example.com' }
     mocks.machines = {
@@ -258,7 +258,7 @@ describe('Transfer to Kunomax Cloud', () => {
 
   it('shows a failed machine listing as an error with Retry, never as an account with no machines', async () => {
     const failed = {
-      accounts: [{ account: { id: 'acct' }, error: 'Nous Portal is unreachable', errorCode: 'portal_unreachable',
+      accounts: [{ account: { id: 'acct' }, error: 'Kunomax Portal is unreachable', errorCode: 'portal_unreachable',
                    listedAt: null, machines: [], state: 'error' }],
       portalBaseUrl: '',
       self: { machineId: null }
@@ -266,14 +266,14 @@ describe('Transfer to Kunomax Cloud', () => {
     mocks.machines = { refresh: async () => failed, snapshot: async () => failed }
     renderPage()
 
-    expect(await screen.findByText('Nous Portal is unreachable')).toBeTruthy()
+    expect(await screen.findByText('Kunomax Portal is unreachable')).toBeTruthy()
     expect(screen.getByRole('button', { name: 'Retry' })).toBeTruthy()
     expect(screen.queryByText('No cloud machines yet')).toBeNull()
   })
 
   it('leaves the error behind once Retry lists the machines', async () => {
     const failed = {
-      accounts: [{ account: { id: 'acct' }, error: 'Nous Portal is unreachable', errorCode: 'portal_unreachable',
+      accounts: [{ account: { id: 'acct' }, error: 'Kunomax Portal is unreachable', errorCode: 'portal_unreachable',
                    listedAt: null, machines: [], state: 'error' }],
       portalBaseUrl: '',
       self: { machineId: null }
@@ -292,7 +292,7 @@ describe('Transfer to Kunomax Cloud', () => {
     fireEvent.click(retry)
 
     expect(await screen.findByRole('button', { name: /Agent One/ })).toBeTruthy()
-    expect(screen.queryByText('Nous Portal is unreachable')).toBeNull()
+    expect(screen.queryByText('Kunomax Portal is unreachable')).toBeNull()
   })
 
   it('opens the one agent a copy added, not the machine\'s own default', async () => {

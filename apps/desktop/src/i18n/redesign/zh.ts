@@ -12,7 +12,7 @@ export const zhRedesign: RedesignOverlay = {
     collectedMilestones: '设置：完成了哪些步骤、提供商连接，以及技能、插件和例行任务的数量',
     collectedUsage: '智能体质量：未成功的编辑、出错的工具调用、卡住的循环、每个任务的成本',
     sending:
-      '如果你选择分享，Kunomax 每天向 Nous 发送一次统计数据，并附带此智能体的随机 ID。除了一条 Kunomax 已安装的一次性记录之外，你同意之前的统计数据永远不会被发送。你可以随时在设置中更改。',
+      '如果你选择分享，Kunomax 每天向 Kunomax 发送一次统计数据，并附带此智能体的随机 ID。除了一条 Kunomax 已安装的一次性记录之外，你同意之前的统计数据永远不会被发送。你可以随时在设置中更改。',
     sendDesc: '仅包含计数，每天发送一次，并附带此智能体的随机 ID。绝不包含你的消息、文件、路径或错误文本。',
     consentBody:
       'Kunomax 可以统计你的使用情况：对话时长、运行了哪些模型和工具，以及何时出错。它绝不会记录你的消息、文件、路径或错误文本。',
@@ -40,9 +40,9 @@ export const zhRedesign: RedesignOverlay = {
       remoteSignInHint: signInLabel =>
         `先退出已保存的远程浏览器对话，然后打开${signInLabel}。也可以使用本地机器切换到随应用提供的后端。`,
       remoteFailureHint: '在“机器设置”中检查机器 URL 和登录，或切换到本地机器。',
-      cloudDownTitle: 'Nous Cloud 智能体已宕机',
+      cloudDownTitle: 'Kunomax Cloud 智能体已宕机',
       cloudDownDescription:
-        '此机器连接的 Nous 托管云智能体正在返回服务器错误。无法在此处重启——请检查其状态、切换到本地机器或获取支持。',
+        '此机器连接的 Kunomax 托管云智能体正在返回服务器错误。无法在此处重启——请检查其状态、切换到本地机器或获取支持。',
       signedInMessage: '正在重新连接远程机器…',
       signInToRemoteGateway: '登录远程机器'
     }
@@ -91,7 +91,7 @@ export const zhRedesign: RedesignOverlay = {
   },
   sendDiagnostics: {
     privacyNotice:
-      '这会将调试包上传到 Nous 内部存储（并非公开粘贴板）。内容包括系统信息（操作系统、版本、服务商、已配置的 API 密钥种类 — 绝不包含密钥本身）以及完整的智能体、Kunomax 服务和桌面端日志（每个最多 512 KB，很可能包含对话内容、工具输出与文件路径）。上传前会先脱敏。仅 Nous 员工与获准的 Discord 版主可查看，14 天后自动删除。',
+      '这会将调试包上传到 Kunomax 内部存储（并非公开粘贴板）。内容包括系统信息（操作系统、版本、服务商、已配置的 API 密钥种类 — 绝不包含密钥本身）以及完整的智能体、Kunomax 服务和桌面端日志（每个最多 512 KB，很可能包含对话内容、工具输出与文件路径）。上传前会先脱敏。仅 Kunomax 员工与获准的 Discord 版主可查看，14 天后自动删除。',
     doneDescription: '调试包已私密上传。在你的支持工单中分享以下链接，团队即可查看你的日志。'
   },
   keybinds: {
@@ -513,7 +513,7 @@ export const zhRedesign: RedesignOverlay = {
     relayLink: {
       managedNote: (platform: string) =>
         `此实例的消息由 Team Gateway 承载，因此 Kunomax 每次启动都会关闭 ${platform} 的直连。若要与中继同时使用，请在 Kunomax 环境中设置 GATEWAY_RELAY_ALLOW_DIRECT_PLATFORMS=true（直连会使实例无法缩容到零，并可能重复投递消息）。`,
-      managedIntro: '此智能体的账号在 Nous Portal 中关联。'
+      managedIntro: '此智能体的账号在 Kunomax Portal 中关联。'
     },
     telegramQr: {
       savedRestarting: 'Telegram 已保存；Kunomax 正在重启…',
@@ -864,7 +864,7 @@ export const zhRedesign: RedesignOverlay = {
         },
         free_tier_disabled: {
           title: '登录以继续对话',
-          body: '使用 Nous 账户登录即可继续对话，完全免费。'
+          body: '使用 Kunomax 账户登录即可继续对话，完全免费。'
         },
         free_tier_refused: {
           title: '登录以继续对话'

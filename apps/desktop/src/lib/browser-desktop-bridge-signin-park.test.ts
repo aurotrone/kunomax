@@ -68,7 +68,7 @@ afterEach(() => {
   vi.unstubAllGlobals()
 })
 
-it('asks a re-pointed connection again in the background after its old target refused the Nous login', async () => {
+it('asks a re-pointed connection again in the background after its old target refused the Kunomax login', async () => {
   let row: DesktopRegistryConnection = { ...MINI, cloudAccountId: 'acct', cloudMachineId: 'm1', id: 'owl-edit', kind: 'cloud' }
   let refuses = true
   const polls: string[] = []

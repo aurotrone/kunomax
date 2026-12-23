@@ -22,11 +22,11 @@ const snapshot = (entry: Partial<CloudMachinesSnapshot['accounts'][number]>): Cl
 
 describe('installLogin', () => {
   it('reports a failed first listing as an error to retry, never as an account with no machines', async () => {
-    const failed = snapshot({ error: 'Nous Portal is unreachable', errorCode: 'portal_unreachable', state: 'error' })
+    const failed = snapshot({ error: 'Kunomax Portal is unreachable', errorCode: 'portal_unreachable', state: 'error' })
     const refresh = vi.fn(async () => failed)
     const bridge = { refresh, snapshot: async () => failed } as unknown as CloudMachinesBridge
 
-    expect(await installLogin(bridge)).toEqual({ kind: 'error', message: 'Nous Portal is unreachable' })
+    expect(await installLogin(bridge)).toEqual({ kind: 'error', message: 'Kunomax Portal is unreachable' })
     expect(refresh).toHaveBeenCalledTimes(1) // Retry lists again: a failed listing is run once more
   })
 

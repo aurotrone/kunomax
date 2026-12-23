@@ -15,7 +15,7 @@ export const enRedesign: RedesignOverlay = {
       'App health: crashes, startup and reply speed, updates, messaging connections, how many machines of each type you connect to, how they sign in and start up, and whether connecting works',
     collectedMilestones: 'Setup: which steps finished, provider connections, how many skills, plugins and routines',
     sending:
-      'If you share, Kunomax sends stats to Nous once a day with a random ID for this agent. Apart from a one-time note that Kunomax was installed, stats from before you opt in are never sent. Change this anytime in Settings.',
+      'If you share, Kunomax sends stats to Kunomax once a day with a random ID for this agent. Apart from a one-time note that Kunomax was installed, stats from before you opt in are never sent. Change this anytime in Settings.',
     sendDesc:
       'Counts only, sent once a day with a random ID for this agent. Never your messages, files, paths or error text.',
     consentBody:
@@ -69,14 +69,14 @@ export const enRedesign: RedesignOverlay = {
     },
     dialog: {
       disconnectBody:
-        'This disconnects the account for all agents using the same Nous account, not just this agent. You can connect again at any time.',
+        'This disconnects the account for all agents using the same Kunomax account, not just this agent. You can connect again at any time.',
       appSwitch: (name: string) => `The agent can use ${name}`,
-      nousLine: 'Nous apps follow your account, not the agent.',
+      nousLine: 'Kunomax apps follow your account, not the agent.',
       rulesSignIn: 'Sign in to change what the agent may do here.'
     },
     accounts: {
       removeBody:
-        'This removes the connected account for all agents using the same Nous account, not just this agent. Your other accounts stay connected.'
+        'This removes the connected account for all agents using the same Kunomax account, not just this agent. Your other accounts stay connected.'
     },
     tools: {
       summaryTitle: (name: string) => `What the agent may do with ${name}`,
@@ -102,7 +102,7 @@ export const enRedesign: RedesignOverlay = {
         `Signs out of the saved remote browser session, then opens ${signInLabel}. Use this machine to switch to the bundled backend instead.`,
       remoteFailureHint: 'Check the machine URL and sign-in under Machine settings, or switch to the local machine.',
       cloudDownDescription:
-        'The Nous-managed cloud agent you are connected to is returning a server error. It cannot be restarted from here — check its status, switch to the local machine, or get support.',
+        'The Kunomax-managed cloud agent you are connected to is returning a server error. It cannot be restarted from here — check its status, switch to the local machine, or get support.',
       signedInMessage: 'Reconnecting to the remote machine…',
       signInToRemoteGateway: 'Sign in to remote machine'
     }
@@ -152,7 +152,7 @@ export const enRedesign: RedesignOverlay = {
   },
   sendDiagnostics: {
     privacyNotice:
-      'This uploads a debug bundle to Nous-internal storage (not a public paste). It includes system info (OS, versions, provider, which API keys are configured — never the keys themselves) and full agent, Kunomax service, and desktop logs (up to 512 KB each), which likely contain conversation content, tool outputs, and file paths. Secrets are redacted before upload. The bundle is viewable only by Nous staff and allowlisted Discord moderators, and auto-deletes after 14 days.'
+      'This uploads a debug bundle to Kunomax-internal storage (not a public paste). It includes system info (OS, versions, provider, which API keys are configured — never the keys themselves) and full agent, Kunomax service, and desktop logs (up to 512 KB each), which likely contain conversation content, tool outputs, and file paths. Secrets are redacted before upload. The bundle is viewable only by Kunomax staff and allowlisted Discord moderators, and auto-deletes after 14 days.'
   },
   keybinds: {
     categories: {
@@ -1037,11 +1037,11 @@ export const enRedesign: RedesignOverlay = {
   },
   freeTier: {
     busyBody: wait =>
-      `Kunomax couldn't finish signing you in because the Nous service is busy. Try again in ${wait}. Your chat is still here in the meantime.`,
+      `Kunomax couldn't finish signing you in because the Kunomax service is busy. Try again in ${wait}. Your chat is still here in the meantime.`,
     unreachableBody:
-      "Kunomax couldn't reach the Nous service to finish signing you in. Check your internet connection and try again. Your chat is still here.",
+      "Kunomax couldn't reach the Kunomax service to finish signing you in. Check your internet connection and try again. Your chat is still here.",
     setupFailed: {
-      locked: "This chat can't continue without signing in. Sign in or create a free Nous account to keep going."
+      locked: "This chat can't continue without signing in. Sign in or create a free Kunomax account to keep going."
     }
   },
   zones: {

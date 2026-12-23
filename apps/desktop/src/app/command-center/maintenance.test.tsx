@@ -137,7 +137,7 @@ describe('MaintenancePanel debug share', () => {
 
   // `kunomax debug share --nous`, never the public paste: the consent the request carries is the
   // Kunomax one, so an older backend (whose route only knows `consent`) refuses instead of pasting.
-  it('asks for Nous-private consent and sends only that consent', async () => {
+  it('asks for Kunomax-private consent and sends only that consent', async () => {
     const actual = await vi.importActual<typeof KunomaxApi>('@/kunomax')
     const api = vi.fn(async (_request: { body?: unknown; path: string }) => NOUS_SHARE)
     vi.stubGlobal('kunomaxDesktop', { api })
@@ -147,7 +147,7 @@ describe('MaintenancePanel debug share', () => {
       render(<MaintenancePanel />)
 
       await act(async () => void fireEvent.click(button('Debug share')))
-      expect($confirmRequest.get()?.title).toBe('Send debug report privately to the Nous team?')
+      expect($confirmRequest.get()?.title).toBe('Send debug report privately to the Kunomax team?')
       expect($confirmRequest.get()?.description).toMatch(/not a public paste/)
       await act(async () => settleConfirm(true))
 
@@ -158,13 +158,13 @@ describe('MaintenancePanel debug share', () => {
     }
   })
 
-  it('shows the private Nous reference, not public paste links', async () => {
+  it('shows the private Kunomax reference, not public paste links', async () => {
     render(<MaintenancePanel />)
 
     await act(async () => void fireEvent.click(button('Debug share')))
     await act(async () => settleConfirm(true))
 
-    expect(await screen.findByText('Sent privately to the Nous team')).toBeTruthy()
+    expect(await screen.findByText('Sent privately to the Kunomax team')).toBeTruthy()
     expect(screen.getByText('Staff link: https://portal.example/diag/diag-123')).toBeTruthy()
     expect(screen.getByText('Reference ID: diag-123')).toBeTruthy()
     expect(screen.getByRole('button', { name: 'Copy ID' })).toBeTruthy()

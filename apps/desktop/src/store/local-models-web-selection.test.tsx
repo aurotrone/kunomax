@@ -51,7 +51,7 @@ const LOCAL_MENU_ROW = /Qwen3\.6 27B/i
 const OPTIONS: ModelOptionsResult = {
   providers: [
     { slug: 'llamacpp', name: 'Local', models: [LOCAL_MODEL], authenticated: true },
-    { slug: 'nous', name: 'Nous', models: ['fixture-remote-model'], authenticated: true }
+    { slug: 'nous', name: 'Kunomax', models: ['fixture-remote-model'], authenticated: true }
   ]
 }
 

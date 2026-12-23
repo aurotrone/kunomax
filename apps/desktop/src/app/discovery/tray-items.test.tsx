@@ -252,7 +252,7 @@ describe('the Kunomax Mobile item in the notifications tray', () => {
       $connection.set({ ...local })
     })
 
-  it('offers a paid Nous Portal subscriber the app and a transfer to the Kunomax Cloud their plan includes', async () => {
+  it('offers a paid Kunomax Portal subscriber the app and a transfer to the Kunomax Cloud their plan includes', async () => {
     const openExternal = renderWithPlan(paid)
 
     expect(bell().getAttribute('aria-description')).toBe(copy.tray.unseen)
@@ -278,7 +278,7 @@ describe('the Kunomax Mobile item in the notifications tray', () => {
 
   it.each([
     ['on Free', free, null, 1],
-    ['not signed in to Nous Portal', paid, signedOut, 0],
+    ['not signed in to Kunomax Portal', paid, signedOut, 0],
     ['on the free-tier route', paid, freeTierRoute, 0],
     ['whose agent already runs on Kunomax Cloud', paid, cloud, 0],
     ['when the read is refused', refused, null, 2],

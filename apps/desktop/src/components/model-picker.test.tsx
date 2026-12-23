@@ -48,7 +48,7 @@ const OPTIONS: ModelOptionsResult = {
     },
     {
       slug: 'nous',
-      name: 'Nous',
+      name: 'Kunomax',
       models: ['Hermes-4.5'],
       authenticated: true
     }
@@ -363,7 +363,7 @@ describe('ModelPickerDialog plan usage', () => {
       providers: [
         {
           slug: 'nous',
-          name: 'Nous',
+          name: 'Kunomax',
           models: ['example/model-d', 'example/model-b', 'example/model-free:free'],
           authenticated: true,
           plan_usage: WINDOW_USAGE,
@@ -402,7 +402,7 @@ describe('ModelPickerDialog plan usage', () => {
       providers: [
         {
           slug: 'nous',
-          name: 'Nous',
+          name: 'Kunomax',
           models: ['example/model-d'],
           authenticated: true,
           plan_usage: {
@@ -424,7 +424,7 @@ describe('ModelPickerDialog plan usage', () => {
       providers: [
         {
           slug: 'nous',
-          name: 'Nous',
+          name: 'Kunomax',
           models: ['example/model-d'],
           authenticated: true,
           plan_usage: {
@@ -449,7 +449,7 @@ describe('ModelPickerDialog plan usage', () => {
       providers: [
         {
           slug: 'nous',
-          name: 'Nous',
+          name: 'Kunomax',
           models: ['example/model-d', 'example/model-b', 'example/model-free:free'],
           authenticated: true,
           plan_usage: {
@@ -479,7 +479,7 @@ describe('ModelPickerDialog plan usage', () => {
       providers: [
         {
           slug: 'nous',
-          name: 'Nous',
+          name: 'Kunomax',
           models: ['example/model-d', 'example/model-b', 'example/model-free:free'],
           authenticated: true,
           plan_usage: {
@@ -507,7 +507,7 @@ describe('ModelPickerDialog plan usage', () => {
       providers: [
         {
           slug: 'nous',
-          name: 'Nous',
+          name: 'Kunomax',
           models: ['example/model-d', 'example/model-b', 'example/model-free:free'],
           authenticated: true,
           plan_usage: {
@@ -532,7 +532,7 @@ describe('ModelPickerDialog plan usage', () => {
       providers: [
         {
           slug: 'nous',
-          name: 'Nous',
+          name: 'Kunomax',
           models: ['example/model-d', 'example/model-b', 'example/model-free:free'],
           authenticated: true,
           plan_usage: {
@@ -562,7 +562,7 @@ describe('ModelPickerDialog plan usage', () => {
       providers: [
         {
           slug: 'nous',
-          name: 'Nous',
+          name: 'Kunomax',
           models: ['example/model-d'],
           authenticated: true,
           pricing: {
@@ -584,7 +584,7 @@ describe('ModelPickerDialog plan usage', () => {
       providers: [
         {
           slug: 'nous',
-          name: 'Nous',
+          name: 'Kunomax',
           models: ['example/model-b', 'example/model-d', 'example/model-free:free'],
           authenticated: true,
           plan_usage: { ...WINDOW_USAGE, featured_model_ids: ['example/model-b'] },
@@ -604,7 +604,7 @@ describe('ModelPickerDialog plan usage', () => {
       providers: [
         {
           slug: 'nous',
-          name: 'Nous',
+          name: 'Kunomax',
           models: ['example/model-d'],
           authenticated: true,
           pricing: { 'example/model-d': { input: '$1.00', output: '$5.00', free: false } },
@@ -627,7 +627,7 @@ describe('ModelPickerDialog plan usage', () => {
       providers: [
         {
           slug: 'nous',
-          name: 'Nous',
+          name: 'Kunomax',
           models: ['example/model-b', 'example/model-free:free'],
           authenticated: true,
           plan_usage: WINDOW_USAGE,
@@ -648,7 +648,7 @@ describe('ModelPickerDialog plan usage', () => {
       providers: [
         {
           slug: 'nous',
-          name: 'Nous',
+          name: 'Kunomax',
           models: ['example/model-a'],
           authenticated: true,
           plan_usage: WINDOW_USAGE,
@@ -670,7 +670,7 @@ describe('ModelPickerDialog plan usage', () => {
       providers: [
         {
           slug: 'nous',
-          name: 'Nous',
+          name: 'Kunomax',
           models: ['example/model-a', 'example/model-b', 'example/model-c', 'example/model-d'],
           authenticated: true,
           plan_usage: WINDOW_USAGE,
@@ -700,7 +700,7 @@ describe('ModelPickerDialog plan usage', () => {
       providers: [
         {
           slug: 'nous',
-          name: 'Nous',
+          name: 'Kunomax',
           models: ['example/model-d', 'example/model-b', 'example/model-free:free'],
           authenticated: true,
           plan_usage: WINDOW_USAGE,
@@ -764,7 +764,7 @@ describe('ModelPickerDialog search ranking', () => {
 
   it('orders model rows exactly as the shared fuzzyRank does', async () => {
     vi.mocked(requestModelOptions).mockResolvedValue({
-      providers: [{ slug: 'nous', name: 'Nous', models: MODELS, authenticated: true }]
+      providers: [{ slug: 'nous', name: 'Kunomax', models: MODELS, authenticated: true }]
     })
     renderPicker({ currentModel: 'gpt-4o', currentProvider: 'nous' })
     await screen.findByText('gpt-4o')
@@ -793,7 +793,7 @@ describe('ModelPickerDialog search ranking', () => {
     const catalog = ['gpt-4o', 'claude-3-opus', 'qwen3.8-flash']
 
     vi.mocked(requestModelOptions).mockResolvedValue({
-      providers: [{ slug: 'nous', name: 'Nous', models: catalog, authenticated: true }]
+      providers: [{ slug: 'nous', name: 'Kunomax', models: catalog, authenticated: true }]
     })
     renderPicker({ currentModel: 'gpt-4o', currentProvider: 'nous' })
     await screen.findByText('gpt-4o')
@@ -812,8 +812,8 @@ describe('Enter with no query', () => {
   // The provider order changed (Kunomax first, then alphabetical); Enter must still keep the
   // current model instead of committing whichever row the new order put on top.
   it.each([
-    ['without Nous', []],
-    ['with Nous connected', [{ slug: 'nous', name: 'Nous Portal', models: ['kunomax-test'], authenticated: true }]]
+    ['without Kunomax', []],
+    ['with Kunomax connected', [{ slug: 'nous', name: 'Kunomax Portal', models: ['kunomax-test'], authenticated: true }]]
   ])('keeps the current model %s', async (_label, extra) => {
     vi.mocked(requestModelOptions).mockResolvedValue({
       model: 'gemini-test',

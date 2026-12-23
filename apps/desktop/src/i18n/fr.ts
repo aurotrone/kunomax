@@ -526,7 +526,7 @@ export const frOverrides = {
       autoFallback: (engine, vendor, next) => `${engine} n'a pas démarré avec votre compte ${vendor} : Auto utilise ${next} pour cet appel.`,
       authFallbackQuota: (engine, account, vendor) => `Votre quota vocal ${account} est épuisé : cet appel ${engine} utilise votre clé API ${vendor} (facturée à la minute).`,
       authFallbackRefused: (engine, account, vendor) => `Votre forfait ${account} a refusé ${engine} : cet appel utilise votre clé API ${vendor} (facturée à la minute).`,
-      authFallbackToNous: (engine, account, vendor, fromKey) => (fromKey ? `Votre clé API ${vendor} n’a pas pu prendre cet appel ${engine} : il utilise vos crédits Nous (facturés à la seconde).` : `Votre forfait ${account} n’a pas pu prendre cet appel ${engine} : il utilise vos crédits Nous (facturés à la seconde).`),
+      authFallbackToNous: (engine, account, vendor, fromKey) => (fromKey ? `Votre clé API ${vendor} n’a pas pu prendre cet appel ${engine} : il utilise vos crédits Kunomax (facturés à la seconde).` : `Votre forfait ${account} n’a pas pu prendre cet appel ${engine} : il utilise vos crédits Kunomax (facturés à la seconde).`),
       subscriptionRefused: (engine, account, vendor, hasKey) => hasKey ? `${engine} n'a pas pu démarrer avec votre forfait ${account} : le quota vocal est épuisé ou la voix n'est pas incluse. Passez ${engine} sur votre clé API ${vendor} pour continuer.` : `${engine} n'a pas pu démarrer avec votre forfait ${account} : le quota vocal est épuisé ou la voix n'est pas incluse. Ajoutez une clé API ${vendor} pour continuer.`,
       useApiKey: vendor => `Utiliser la clé API ${vendor}`,
       microphoneAccessDenied: 'Accès au microphone refusé.',
@@ -2566,7 +2566,7 @@ export const frOverrides = {
       nousIncluded: 'Inclus avec un abonnement Kunomax — connectez-vous au portail Kunomax pour activer.',
       nousAuthNeededTitle: 'Se connecter au portail Kunomax',
       nousAuthNeededMessage: provider =>
-        `${provider} est enregistré mais ne s'activera pas tant que vous ne vous serez pas connecté au portail Nous.`,
+        `${provider} est enregistré mais ne s'activera pas tant que vous ne vous serez pas connecté au portail Kunomax.`,
       nousAuthSignIn: 'Se connecter',
       nousAuthDoneTitle: 'Portail Kunomax connecté',
       nousAuthDoneMessage: "Vos backends d'abonnement sont maintenant actifs.",
@@ -4861,7 +4861,7 @@ export const frOverrides = {
     openModelPicker: 'Ouvrir le sélecteur de modèle',
     dismiss: 'Fermer',
     providerName: 'Kunomax',
-    statusLabel: model => `Nous · ${model}`,
+    statusLabel: model => `Kunomax · ${model}`,
     signIn: 'Se connecter',
     signInHeading: 'Connectez-vous avec un compte Kunomax pour débloquer davantage de modèles et outils.',
     settingUp: "Configuration de l'inférence gratuite…",
@@ -4887,7 +4887,7 @@ export const frOverrides = {
     errorBody: "La connexion n'a pas abouti ; relancez-la.",
     busyHeading: 'Presque terminé',
     busyBody: wait =>
-      `Kunomax n'a pas pu terminer votre connexion car le service Nous est occupé. Réessayez dans ${wait}. Votre session reste disponible entre-temps.`,
+      `Kunomax n'a pas pu terminer votre connexion car le service Kunomax est occupé. Réessayez dans ${wait}. Votre session reste disponible entre-temps.`,
     unreachableBody:
       "Kunomax n'a pas pu joindre le service Kunomax pour terminer votre connexion. Vérifiez votre connexion Internet et réessayez. Votre session reste disponible.",
     alreadySignedInHeading: 'Déjà connecté.',

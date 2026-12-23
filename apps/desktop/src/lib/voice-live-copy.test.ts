@@ -19,19 +19,19 @@ describe('a call Auto moved to another credential', () => {
     expect(parseAuthFallback(null)).toBeNull()
   })
 
-  it('says a call the OpenAI key could not take runs on Nous credits, billed per second', () => {
+  it('says a call the OpenAI key could not take runs on Kunomax credits, billed per second', () => {
     const message = notice({ detail: 'Incorrect API key provided', from: 'api_key', reason: 'refused', to: 'nous' })
 
     expect(message).toContain('OpenAI API key')
-    expect(message).toContain('Nous credits (billed per second)')
+    expect(message).toContain('Kunomax credits (billed per second)')
     expect(message).not.toContain('ChatGPT')
   })
 
-  it('says a call the ChatGPT plan could not take runs on Nous credits', () => {
+  it('says a call the ChatGPT plan could not take runs on Kunomax credits', () => {
     const message = notice({ detail: 'Voice is unavailable', from: 'subscription', reason: 'quota', to: 'nous' })
 
     expect(message).toContain('ChatGPT plan')
-    expect(message).toContain('Nous credits (billed per second)')
+    expect(message).toContain('Kunomax credits (billed per second)')
   })
 
   it('keeps the plan-to-key notice for a spent or refused plan', () => {

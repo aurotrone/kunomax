@@ -529,7 +529,7 @@ export const esOverrides = {
       autoFallback: (engine, vendor, next) => `${engine} no se inició con tu cuenta de ${vendor}, así que Auto usa ${next} en esta llamada.`,
       authFallbackQuota: (engine, account, vendor) => `Se agotó tu cupo de voz de ${account}, así que esta llamada de ${engine} usa tu clave API de ${vendor} (se cobra por minuto).`,
       authFallbackRefused: (engine, account, vendor) => `Tu plan de ${account} rechazó ${engine}, así que esta llamada usa tu clave API de ${vendor} (se cobra por minuto).`,
-      authFallbackToNous: (engine, account, vendor, fromKey) => (fromKey ? `Tu clave API de ${vendor} no pudo atender esta llamada de ${engine}, así que usa tus créditos de Nous (se cobra por segundo).` : `Tu plan de ${account} no pudo atender esta llamada de ${engine}, así que usa tus créditos de Nous (se cobra por segundo).`),
+      authFallbackToNous: (engine, account, vendor, fromKey) => (fromKey ? `Tu clave API de ${vendor} no pudo atender esta llamada de ${engine}, así que usa tus créditos de Kunomax (se cobra por segundo).` : `Tu plan de ${account} no pudo atender esta llamada de ${engine}, así que usa tus créditos de Kunomax (se cobra por segundo).`),
       subscriptionRefused: (engine, account, vendor, hasKey) => hasKey ? `${engine} no pudo iniciarse con tu plan de ${account}: se agotó el cupo de voz o el plan no incluye voz. Cambia ${engine} a tu clave API de ${vendor} para seguir hablando.` : `${engine} no pudo iniciarse con tu plan de ${account}: se agotó el cupo de voz o el plan no incluye voz. Añade una clave API de ${vendor} para seguir hablando.`,
       useApiKey: vendor => `Usar clave API de ${vendor}`,
       microphoneAccessDenied: 'Acceso al micrófono denegado.',
@@ -2551,7 +2551,7 @@ export const esOverrides = {
       nousIncluded: 'Incluido con una suscripción de Kunomax: inicia sesión con tu cuenta de Kunomax para activarlo.',
       nousAuthNeededTitle: 'Inicia sesión con tu cuenta de Kunomax',
       nousAuthNeededMessage: (provider: string) =>
-        `${provider} está guardado, pero solo funcionará cuando inicies sesión con tu cuenta de Nous.`,
+        `${provider} está guardado, pero solo funcionará cuando inicies sesión con tu cuenta de Kunomax.`,
       nousAuthSignIn: 'Iniciar sesión',
       nousAuthDoneTitle: 'Cuenta de Kunomax conectada',
       nousAuthDoneMessage: 'Los backends de tu suscripción ya están activos.',
@@ -4843,7 +4843,7 @@ export const esOverrides = {
     openModelPicker: 'Abrir selector de modelos',
     dismiss: 'Descartar',
     providerName: 'Kunomax',
-    statusLabel: (model: string) => `Nous · ${model}`,
+    statusLabel: (model: string) => `Kunomax · ${model}`,
     signIn: 'Iniciar sesión',
     signInHeading: 'Inicia sesión con una cuenta de Kunomax para desbloquear más modelos y herramientas.',
     settingUp: 'Configurando la inferencia gratuita…',
@@ -4869,7 +4869,7 @@ export const esOverrides = {
     errorBody: 'No se completó el inicio de sesión. Vuelve a intentarlo cuando quieras.',
     busyHeading: 'Ya casi está',
     busyBody: (wait: string) =>
-      `Kunomax no pudo terminar de iniciar tu sesión porque el servicio de Nous está ocupado. Vuelve a intentarlo en ${wait}. Mientras tanto, tu sesión sigue aquí.`,
+      `Kunomax no pudo terminar de iniciar tu sesión porque el servicio de Kunomax está ocupado. Vuelve a intentarlo en ${wait}. Mientras tanto, tu sesión sigue aquí.`,
     unreachableBody:
       'Kunomax no pudo llegar al servicio de Kunomax para terminar de iniciar tu sesión. Comprueba tu conexión a internet y vuelve a intentarlo. Tu sesión sigue aquí.',
     alreadySignedInHeading: 'Ya has iniciado sesión.',

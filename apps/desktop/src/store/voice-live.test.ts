@@ -391,7 +391,7 @@ describe('autoFallbackMode', () => {
     voice: ''
   }
 
-  it('moves Auto onto the next engine that can start, GPT-Live on Nous credits included', () => {
+  it('moves Auto onto the next engine that can start, GPT-Live on Kunomax credits included', () => {
     expect(
       autoFallbackMode(
         status('grok-live', {
@@ -404,14 +404,14 @@ describe('autoFallbackMode', () => {
 })
 
 describe('liveEngineToStart', () => {
-  it('starts a chosen GPT-Live on an expired Nous login the call will refresh', () => {
+  it('starts a chosen GPT-Live on an expired Kunomax login the call will refresh', () => {
     const refreshable = {
       available: true,
       credentials: { apiKey: false, nous: true, subscription: false },
       model: 'gpt-live-1.1',
       nousLogin: 'refresh' as const,
       reason: null,
-      source: 'Nous subscription',
+      source: 'Kunomax subscription',
       voice: 'cedar'
     }
 

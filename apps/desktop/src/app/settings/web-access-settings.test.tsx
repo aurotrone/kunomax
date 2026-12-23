@@ -105,7 +105,7 @@ describe('Web Access (Portal shell)', () => {
 })
 
 describe('WebAccessSettings', () => {
-  it('offers Start only with a Nous account to sign in with', async () => {
+  it('offers Start only with a Kunomax account to sign in with', async () => {
     const signedOut = renderPane({ ...OFF, nous_signed_in: false })
 
     expect((await screen.findByRole('button', { name: 'Start' })).hasAttribute('disabled')).toBe(true)
@@ -479,7 +479,7 @@ describe('WebAccessSettings while Start runs', () => {
     })
     vi.advanceTimersByTime(1000)
 
-    expect(await screen.findByText('Setting up Nous sign-in for this address.')).toBeTruthy()
+    expect(await screen.findByText('Setting up Kunomax sign-in for this address.')).toBeTruthy()
   })
 
   it('shows a Start already running when the pane opens during it, and its result when it ends', async () => {

@@ -34,7 +34,7 @@ describe('createBillingApi', () => {
       min_usd: '10',
       monthly_cap: null,
       ok: true,
-      org_name: 'Nous',
+      org_name: 'Kunomax',
       portal_url: 'https://portal.nousresearch.com/billing',
       role: 'OWNER'
     } satisfies BillingStateResponse

@@ -12,7 +12,7 @@ export const zhHantRedesign: RedesignOverlay = {
     collectedMilestones: '設定：完成了哪些步驟、提供方連線、技能、外掛和例行任務的數量',
     collectedUsage: '智慧體品質：未成功的編輯、損壞的工具呼叫、卡住的迴圈、每個任務的成本',
     sending:
-      '如果你選擇分享，Kunomax 每天傳送一次統計資料給 Nous，並附帶此智慧體的隨機 ID。除了一則 Kunomax 已安裝的一次性記錄之外，你同意之前的統計資料永遠不會被傳送。你可以隨時在設定中變更。',
+      '如果你選擇分享，Kunomax 每天傳送一次統計資料給 Kunomax，並附帶此智慧體的隨機 ID。除了一則 Kunomax 已安裝的一次性記錄之外，你同意之前的統計資料永遠不會被傳送。你可以隨時在設定中變更。',
     sendDesc: '僅限計數，每天傳送一次，並附帶此智慧體的隨機 ID。絕不包含你的訊息、檔案、路徑或錯誤文字。',
     consentBody:
       'Kunomax 可以統計你的使用方式：對話長度、執行了哪些模型和工具，以及何時發生失敗。它絕不記錄你的訊息、檔案、路徑或錯誤文字。',
@@ -40,9 +40,9 @@ export const zhHantRedesign: RedesignOverlay = {
       remoteSignInHint: signInLabel =>
         `先登出已儲存的遠端瀏覽器工作階段，然後開啟${signInLabel}。使用本機可切換至內建後端。`,
       remoteFailureHint: '在「機器設定」中檢查機器 URL 與登入，或切換至本機。',
-      cloudDownTitle: 'Nous Cloud 智慧體已停機',
+      cloudDownTitle: 'Kunomax Cloud 智慧體已停機',
       cloudDownDescription:
-        '此機器連線的 Nous 託管雲端智慧體正在回傳伺服器錯誤。無法在此處重新啟動——請檢查其狀態、切換至本機，或取得支援。',
+        '此機器連線的 Kunomax 託管雲端智慧體正在回傳伺服器錯誤。無法在此處重新啟動——請檢查其狀態、切換至本機，或取得支援。',
       signedInMessage: '正在重新連線至遠端機器…',
       signInToRemoteGateway: '登入遠端機器'
     }
@@ -87,7 +87,7 @@ export const zhHantRedesign: RedesignOverlay = {
   },
   sendDiagnostics: {
     privacyNotice:
-      '這會將偵錯套件上傳到 Nous 內部儲存空間（並非公開貼上板）。內容包括系統資訊（作業系統、版本、服務商、已設定的 API 金鑰種類 — 絕不包含金鑰本身）以及完整的智慧體、Kunomax 服務與桌面端日誌（每個最多 512 KB，很可能包含對話內容、工具輸出與檔案路徑）。上傳前會先遮罩機密資訊。僅 Nous 員工與獲准的 Discord 版主可檢視，14 天後自動刪除。'
+      '這會將偵錯套件上傳到 Kunomax 內部儲存空間（並非公開貼上板）。內容包括系統資訊（作業系統、版本、服務商、已設定的 API 金鑰種類 — 絕不包含金鑰本身）以及完整的智慧體、Kunomax 服務與桌面端日誌（每個最多 512 KB，很可能包含對話內容、工具輸出與檔案路徑）。上傳前會先遮罩機密資訊。僅 Kunomax 員工與獲准的 Discord 版主可檢視，14 天後自動刪除。'
   },
   settings: {
     subpages: {
@@ -477,7 +477,7 @@ export const zhHantRedesign: RedesignOverlay = {
       linked: (platform: string) => `${platform} 帳號已連結。傳訊息給機器人就能和智慧體對話。`,
       managedNote: (platform: string) =>
         `此執行個體的訊息由 Team Gateway 承載，因此 Kunomax 每次啟動都會關閉 ${platform} 的直接連線。若要與中繼同時使用，請在 Kunomax 環境中設定 GATEWAY_RELAY_ALLOW_DIRECT_PLATFORMS=true（直接連線會使執行個體無法縮減到零，並可能重複傳遞訊息）。`,
-      managedIntro: '此智慧體的帳號在 Nous Portal 中連結。'
+      managedIntro: '此智慧體的帳號在 Kunomax Portal 中連結。'
     },
     telegramQr: {
       savedRestarting: 'Telegram 已儲存；Kunomax 正在重新啟動…',
@@ -815,7 +815,7 @@ export const zhHantRedesign: RedesignOverlay = {
         },
         free_tier_disabled: {
           title: '登入以繼續對話',
-          body: '使用 Nous 帳戶登入即可繼續對話，完全免費。'
+          body: '使用 Kunomax 帳戶登入即可繼續對話，完全免費。'
         },
         free_tier_refused: {
           title: '登入以繼續對話'

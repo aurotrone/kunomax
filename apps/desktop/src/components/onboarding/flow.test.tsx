@@ -20,7 +20,7 @@ vi.mock('@/kunomax', async importOriginal => ({
   getGlobalModelOptions: async () => ({
     providers: [
       { free_tier: false, models: ['gpt-5.6-terra'], name: 'OpenAI OAuth (ChatGPT)', slug: 'openai' },
-      { models: ['deepseek/deepseek-v4-flash-0731'], name: 'Nous Portal', slug: 'nous' }
+      { models: ['deepseek/deepseek-v4-flash-0731'], name: 'Kunomax Portal', slug: 'nous' }
     ]
   })
 }))
@@ -127,7 +127,7 @@ describe('ConfirmingModelPanel model pick', () => {
 
     if (flow.status === 'confirming_model') {
       expect(flow.providerSlug).toBe('nous')
-      expect(flow.label).toBe('Nous Portal')
+      expect(flow.label).toBe('Kunomax Portal')
     }
   })
 })

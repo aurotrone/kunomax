@@ -89,7 +89,7 @@ it('carries the usage-stats switch on the one Safety page only where its host as
     </MemoryRouter>
   )
 
-  expect(await screen.findByRole('switch', { name: /Share usage stats with Nous/ })).toBeTruthy()
+  expect(await screen.findByRole('switch', { name: /Share usage stats with Kunomax/ })).toBeTruthy()
   global.unmount()
 
   render(
@@ -97,5 +97,5 @@ it('carries the usage-stats switch on the one Safety page only where its host as
       <PortalSafetySettings {...props} />
     </MemoryRouter>
   )
-  expect(screen.queryByRole('switch', { name: /Share usage stats with Nous/ })).toBeNull()
+  expect(screen.queryByRole('switch', { name: /Share usage stats with Kunomax/ })).toBeNull()
 })

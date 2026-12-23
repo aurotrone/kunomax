@@ -82,7 +82,7 @@ describe('Classic Kunomax is an explicit Desktop pick, never inferred from stock
   it.each([
     ['display.skin: default', stockDefaultSkin],
     ['display.skin unset', null]
-  ])('a stock user (%s) with no Desktop pick paints Nous on boot, connect and relaunch', async (_label, local) => {
+  ])('a stock user (%s) with no Desktop pick paints Kunomax on boot, connect and relaunch', async (_label, local) => {
     let run = await launch(local)
     expect(run.bootPaint).toBe('nous')
     run.connect()
@@ -96,7 +96,7 @@ describe('Classic Kunomax is an explicit Desktop pick, never inferred from stock
     expect(paintedSkin()).toBe('nous')
   })
 
-  it('a Classic pick paints gold/navy (dark mode) and survives connect, reconnect and relaunch; a later Nous pick sticks', async () => {
+  it('a Classic pick paints gold/navy (dark mode) and survives connect, reconnect and relaunch; a later Kunomax pick sticks', async () => {
     let run = await launch(stockDefaultSkin)
     expect(run.api.theme?.availableThemes.find(t => t.name === 'classic')?.label).toBe('Classic Kunomax')
 
@@ -123,7 +123,7 @@ describe('Classic Kunomax is an explicit Desktop pick, never inferred from stock
     expect(paintedSkin()).toBe('nous')
   })
 
-  it('/skin gold and /skin kunomax select Classic; /skin default stays the Desktop default (Nous)', async () => {
+  it('/skin gold and /skin kunomax select Classic; /skin default stays the Desktop default (Kunomax)', async () => {
     const run = await launch(stockDefaultSkin)
 
     act(() => void run.api.skin?.('gold'))

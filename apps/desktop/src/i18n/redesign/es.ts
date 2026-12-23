@@ -11,7 +11,7 @@ export const esRedesign: RedesignOverlay = {
     collectedReliability:
       'Estado de la app: fallos, velocidad de inicio y de respuesta, actualizaciones, conexiones de mensajería, cuántas máquinas de cada tipo conectas, cómo inician sesión y arrancan, y si la conexión funciona',
     sending:
-      'Si compartes, Kunomax envía las estadísticas a Nous una vez al día con un ID aleatorio para este agente. Salvo un aviso único de que Kunomax se instaló, las estadísticas de antes de aceptar nunca se envían. Puedes cambiarlo cuando quieras en Configuración.',
+      'Si compartes, Kunomax envía las estadísticas a Kunomax una vez al día con un ID aleatorio para este agente. Salvo un aviso único de que Kunomax se instaló, las estadísticas de antes de aceptar nunca se envían. Puedes cambiarlo cuando quieras en Configuración.',
     sendDesc:
       'Solo recuentos, enviados una vez al día con un ID aleatorio para este agente. Nunca tus mensajes, archivos, rutas ni textos de error.',
     consentBody:
@@ -23,14 +23,14 @@ export const esRedesign: RedesignOverlay = {
   connectorsPage: {
     dialog: {
       disconnectBody:
-        'Esto desconecta la cuenta para todos los agentes que usan la misma cuenta de Nous, no solo para este agente. Puedes volver a conectarla cuando quieras.',
-      nousLine: 'Las apps de Nous siguen a tu cuenta, no al agente.',
+        'Esto desconecta la cuenta para todos los agentes que usan la misma cuenta de Kunomax, no solo para este agente. Puedes volver a conectarla cuando quieras.',
+      nousLine: 'Las apps de Kunomax siguen a tu cuenta, no al agente.',
       rulesSignIn: 'Inicia sesión para cambiar lo que el agente puede hacer aquí.',
       appSwitch: (name: string) => `El agente puede usar ${name}`,
     },
     accounts: {
       removeBody:
-        'Esto elimina la cuenta conectada para todos los agentes que usan la misma cuenta de Nous, no solo para este agente. Tus otras cuentas siguen conectadas.'
+        'Esto elimina la cuenta conectada para todos los agentes que usan la misma cuenta de Kunomax, no solo para este agente. Tus otras cuentas siguen conectadas.'
     },
     page: {
       noMatchBody: 'No hay coincidencias. Añade tu propio servidor MCP para dar más herramientas al agente.'
@@ -59,7 +59,7 @@ export const esRedesign: RedesignOverlay = {
         `Cierra la sesión guardada del navegador remoto y abre ${signInLabel}. Usa la máquina local para cambiar al backend incluido.`,
       remoteFailureHint: 'Revisa la URL e inicia sesión en Configuración de la máquina, o cambia a la máquina local.',
       cloudDownDescription:
-        'El agente en la nube administrado por Nous al que se conecta esta app devuelve un error de servidor. No se puede reiniciar desde aquí: revisa su estado, cambia a la máquina local o pide ayuda.',
+        'El agente en la nube administrado por Kunomax al que se conecta esta app devuelve un error de servidor. No se puede reiniciar desde aquí: revisa su estado, cambia a la máquina local o pide ayuda.',
       signedInMessage: 'Reconectando con la máquina remota…',
       signInToRemoteGateway: 'Iniciar sesión en la máquina remota'
     }
@@ -112,7 +112,7 @@ export const esRedesign: RedesignOverlay = {
   },
   sendDiagnostics: {
     privacyNotice:
-      'Esto sube un paquete de depuración a un almacenamiento interno de Nous (no a un sitio público). Incluye información del sistema (SO, versiones, proveedor y qué claves API están configuradas, nunca las claves en sí) y los registros completos del agente, del servicio Kunomax y de la app de escritorio (hasta 512 KB cada uno), que probablemente contengan contenido de conversaciones, salidas de herramientas y rutas de archivos. Los secretos se ocultan antes de subirlo. Solo el personal de Nous y los moderadores autorizados de Discord pueden ver el paquete, que se elimina automáticamente a los 14 días.'
+      'Esto sube un paquete de depuración a un almacenamiento interno de Kunomax (no a un sitio público). Incluye información del sistema (SO, versiones, proveedor y qué claves API están configuradas, nunca las claves en sí) y los registros completos del agente, del servicio Kunomax y de la app de escritorio (hasta 512 KB cada uno), que probablemente contengan contenido de conversaciones, salidas de herramientas y rutas de archivos. Los secretos se ocultan antes de subirlo. Solo el personal de Kunomax y los moderadores autorizados de Discord pueden ver el paquete, que se elimina automáticamente a los 14 días.'
   },
   keybinds: {
     categories: {
@@ -1015,13 +1015,13 @@ export const esRedesign: RedesignOverlay = {
   },
   freeTier: {
     unreachableBody:
-      'Kunomax no pudo llegar al servicio de Nous para terminar de iniciar tu sesión. Comprueba tu conexión a internet y vuelve a intentarlo. Tu chat sigue aquí.',
+      'Kunomax no pudo llegar al servicio de Kunomax para terminar de iniciar tu sesión. Comprueba tu conexión a internet y vuelve a intentarlo. Tu chat sigue aquí.',
     setupFailed: {
       locked:
-        'Este chat no puede continuar sin iniciar sesión. Inicia sesión o crea una cuenta gratuita de Nous para seguir.'
+        'Este chat no puede continuar sin iniciar sesión. Inicia sesión o crea una cuenta gratuita de Kunomax para seguir.'
     },
     busyBody: (wait: string) =>
-      `Kunomax no pudo terminar de iniciar tu sesión porque el servicio de Nous está ocupado. Vuelve a intentarlo en ${wait}. Mientras tanto, tu chat sigue aquí.`
+      `Kunomax no pudo terminar de iniciar tu sesión porque el servicio de Kunomax está ocupado. Vuelve a intentarlo en ${wait}. Mientras tanto, tu chat sigue aquí.`
   },
   interfaceMode: {
     hint: 'Cambia lo que se muestra, no lo que puede hacer el agente.',

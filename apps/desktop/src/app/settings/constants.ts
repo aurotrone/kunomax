@@ -47,8 +47,8 @@ export const CONTROL_TEXT = 'text-xs'
 export const PROVIDER_GROUPS: ProviderPrefix[] = [
   {
     prefix: 'NOUS_',
-    name: 'Nous Portal',
-    description: 'Hosted Kunomax & Nous-trained models',
+    name: 'Kunomax Portal',
+    description: 'Hosted Kunomax & Kunomax-trained models',
     docsUrl: 'https://portal.nousresearch.com',
     priority: 0
   },
@@ -723,7 +723,7 @@ export const FIELD_DESCRIPTIONS: Record<string, string> = defineFieldCopy({
       'When this app is connected to a remote Kunomax backend, it calls the speech-to-text and text-to-speech providers itself with that backend\'s settings and key, instead of passing audio through the backend. Off relays all audio through the backend.',
     autoTts: 'Automatically speak assistant responses.',
     voiceChatMode:
-      'Auto picks the first live voice below that can start (GPT-Live, then Grok Voice, then Gemini Live; a Nous sign-in with paid access makes GPT-Live ready), else Chained. Chained turns your speech into text for Kunomax, then reads the reply aloud with the providers below. GPT-Live, Grok Voice and Gemini Live talk with one live voice model that hands real tasks to Kunomax. GPT-Live runs on a ChatGPT sign-in, an OpenAI API key ($0.05 per minute for the voice layer) or a Nous account with paid access (its credits, billed per second; used last, when neither of the others is set up or can take the call), Grok Voice on a SuperGrok / X Premium+ sign-in or an xAI API key, and Gemini Live on a Gemini API key; the accounts below choose which one each uses. ElevenLabs Realtime is picked only when you choose it: it uses your ElevenLabs API key and plan credits ($0.08 per minute plus model tokens).',
+      'Auto picks the first live voice below that can start (GPT-Live, then Grok Voice, then Gemini Live; a Kunomax sign-in with paid access makes GPT-Live ready), else Chained. Chained turns your speech into text for Kunomax, then reads the reply aloud with the providers below. GPT-Live, Grok Voice and Gemini Live talk with one live voice model that hands real tasks to Kunomax. GPT-Live runs on a ChatGPT sign-in, an OpenAI API key ($0.05 per minute for the voice layer) or a Kunomax account with paid access (its credits, billed per second; used last, when neither of the others is set up or can take the call), Grok Voice on a SuperGrok / X Premium+ sign-in or an xAI API key, and Gemini Live on a Gemini API key; the accounts below choose which one each uses. ElevenLabs Realtime is picked only when you choose it: it uses your ElevenLabs API key and plan credits ($0.08 per minute plus model tokens).',
     greeting: 'The live voice says a short hello ("Hey, what can I do?") as soon as a call connects.',
     instructions:
       'How Kunomax should talk with you in every voice conversation, in your own words (language, detail, pronunciation). Sent with each spoken turn and added to the persona of every live voice; typed messages never see them.',
@@ -731,7 +731,7 @@ export const FIELD_DESCRIPTIONS: Record<string, string> = defineFieldCopy({
       'Ask for a few short, speakable sentences (no tables or code blocks) when the reply will be read aloud. Turn off to treat dictation like typed input.',
     gptLive: {
       model:
-        'OpenAI live voice model. Leave empty to use gpt-live-1.2 on Nous credits and gpt-live-1.1 on an OpenAI API key; a ChatGPT sign-in always uses its own model. gpt-live-1 is deprecated.',
+        'OpenAI live voice model. Leave empty to use gpt-live-1.2 on Kunomax credits and gpt-live-1.1 on an OpenAI API key; a ChatGPT sign-in always uses its own model. gpt-live-1 is deprecated.',
       voice: 'Voice for GPT-Live mode. Custom voice IDs are accepted.',
       instructions:
         'Extra sentences for the live voice persona (tone, pace, language). Kunomax keeps its own system prompt.'

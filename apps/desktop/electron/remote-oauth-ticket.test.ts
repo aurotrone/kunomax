@@ -144,7 +144,7 @@ describe('resolveRemoteOauthTicket', () => {
     }
   })
 
-  it("hands a Cloud machine's refused Nous login back as itself, never as the remote gateway's OAuth copy", async () => {
+  it("hands a Cloud machine's refused Kunomax login back as itself, never as the remote gateway's OAuth copy", async () => {
     const refusal = cloudSignInRequiredError('night-owl', 'insufficient_scope', 'Token lacks cloud_agents:manage')
 
     const error = await resolveRemoteOauthTicket(

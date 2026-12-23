@@ -206,18 +206,18 @@ describe('ModelMenuPanel search', () => {
     })
   })
 
-  it('lists Nous Portal first, then the rest alphabetically, whatever provider is current', async () => {
+  it('lists Kunomax Portal first, then the rest alphabetically, whatever provider is current', async () => {
     $currentProvider.set('google')
     $currentModel.set('gemini-3.1-pro')
     // The backend floats the current provider first; Kunomax is named to sort last alphabetically.
     getGlobalModelOptions.mockResolvedValue({
-      providers: [GOOGLE_PROVIDER, DEEPSEEK_PROVIDER, { models: ['kunomax-5'], name: 'Zz Nous Portal', slug: 'nous' }]
+      providers: [GOOGLE_PROVIDER, DEEPSEEK_PROVIDER, { models: ['kunomax-5'], name: 'Zz Kunomax Portal', slug: 'nous' }]
     })
     const { content } = renderPanel()
 
-    await content.findByText('Zz Nous Portal')
+    await content.findByText('Zz Kunomax Portal')
     const text = content.baseElement.textContent ?? ''
-    const order = ['Zz Nous Portal', 'DeepSeek', 'Google'].map(name => text.indexOf(name))
+    const order = ['Zz Kunomax Portal', 'DeepSeek', 'Google'].map(name => text.indexOf(name))
 
     expect(order.every(index => index >= 0)).toBe(true)
     expect([...order].sort((a, b) => a - b)).toEqual(order)

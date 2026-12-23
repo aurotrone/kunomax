@@ -93,9 +93,9 @@ const usd = (locale: string, amount: number) =>
 
 const en: CloudMachinesCopy = {
   title: 'Kunomax Cloud',
-  desc: 'Machines your Nous account runs on Kunomax Cloud. Each one is saved here, with its agents, as soon as it is ready.',
+  desc: 'Machines your Kunomax account runs on Kunomax Cloud. Each one is saved here, with its agents, as soon as it is ready.',
   editorSignedIn: 'Your Kunomax Cloud machines are saved automatically and listed under Kunomax Cloud on this page.',
-  accountProvider: "This Kunomax's own Nous sign-in",
+  accountProvider: "This Kunomax's own Kunomax sign-in",
   accountMenu: team => `Account options: ${team}`,
   refresh: 'Refresh',
   refreshFailed: 'Couldn’t refresh Kunomax Cloud machines',
@@ -119,18 +119,18 @@ const en: CloudMachinesCopy = {
   disconnectConfirmTitle: 'Disconnect machine',
   disconnectConfirmDesc: (label, active) =>
     active
-      ? `“${label}” will be disconnected from this app and this window will switch back to This device. Kunomax won’t add it back automatically, and you can reconnect it here anytime. Your Nous account stays signed in.`
-      : `“${label}” will be disconnected from this app. Kunomax won’t add it back automatically, and you can reconnect it here anytime. Your Nous account stays signed in.`,
+      ? `“${label}” will be disconnected from this app and this window will switch back to This device. Kunomax won’t add it back automatically, and you can reconnect it here anytime. Your Kunomax account stays signed in.`
+      : `“${label}” will be disconnected from this app. Kunomax won’t add it back automatically, and you can reconnect it here anytime. Your Kunomax account stays signed in.`,
   disconnectHandSavedDesc: (label, active) =>
     active
-      ? `“${label}” will be removed from this app and this window will switch back to This device. Your Nous account stays signed in.`
-      : `“${label}” will be removed from this app. Your Nous account stays signed in.`,
+      ? `“${label}” will be removed from this app and this window will switch back to This device. Your Kunomax account stays signed in.`
+      : `“${label}” will be removed from this app. Your Kunomax account stays signed in.`,
   reconnect: 'Reconnect',
   reconnectFailed: 'Couldn’t reconnect the machine',
   signInAgain: 'Sign in again',
   scopeRequiredHint:
-    'This sign-in predates Kunomax Cloud access. Sign in to Nous again (Providers settings, or `kunomax auth add nous`) to open machines from this account.',
-  signInNous: 'Sign in to Nous',
+    'This sign-in predates Kunomax Cloud access. Sign in to Kunomax again (Providers settings, or `kunomax auth add nous`) to open machines from this account.',
+  signInNous: 'Sign in to Kunomax',
   waking: label => `Waking ${label}… this can take up to a minute.`,
   rowTeam: team => `Kunomax Cloud · ${team}`,
   removeAutoDesc: (label, team) =>
@@ -145,47 +145,47 @@ const en: CloudMachinesCopy = {
     thisDevice: 'This device',
     thisDeviceDesc: 'The machine you are using right now. It is not saved as a connection.',
     signInDesc:
-      'Sign Kunomax in to Nous (Providers settings, or `kunomax auth add nous`) and every machine on that account appears here.'
+      'Sign Kunomax in to Kunomax (Providers settings, or `kunomax auth add nous`) and every machine on that account appears here.'
   },
   errors: {
     account_deletion_pending:
-      'Your Nous account is scheduled for deletion. Restore it on Nous Portal to start machines.',
+      'Your Kunomax account is scheduled for deletion. Restore it on Kunomax Portal to start machines.',
     agent_manage_forbidden: 'You can see this machine but can’t start it. Ask its owner or a team admin.',
     agent_not_found: 'This machine is no longer in this team. Refresh the list.',
     busy: 'This machine is busy with another change. Try again in a few seconds.',
     forbidden: 'Your account can’t manage Kunomax Cloud machines in this team. Ask a team admin for access.',
     insufficient_balance: min =>
       min === null
-        ? 'Your balance is too low to start a machine. Add credits on Nous Portal, then try again.'
-        : `Starting a machine needs a balance of at least ${usd('en', min)}. Add credits on Nous Portal, then try again.`,
+        ? 'Your balance is too low to start a machine. Add credits on Kunomax Portal, then try again.'
+        : `Starting a machine needs a balance of at least ${usd('en', min)}. Add credits on Kunomax Portal, then try again.`,
     insufficient_scope:
-      'This sign-in can’t start machines. Sign in to Nous again (Providers settings, or `kunomax auth add nous`), then try again.',
+      'This sign-in can’t start machines. Sign in to Kunomax again (Providers settings, or `kunomax auth add nous`), then try again.',
     internal_error: 'Kunomax Cloud hit an error. Try again.',
     invalid_agent_id: 'Kunomax Cloud doesn’t know this machine. Refresh the list.',
     migration_in_progress: 'This machine is being moved. Try again in a few minutes.',
     not_connectable: 'This machine isn’t ready to connect yet. Refresh the list once it finishes starting.',
     not_startable: 'This machine can’t be started in its current state. Refresh the list to see where it is.',
-    org_access_denied: 'You no longer have access to this team. Sign in to Nous again with an account in it.',
+    org_access_denied: 'You no longer have access to this team. Sign in to Kunomax again with an account in it.',
     org_not_found: 'This team no longer exists on Kunomax Cloud.',
-    org_selection_required: 'This sign-in isn’t pinned to one team. Sign in to Nous again and choose a team.',
+    org_selection_required: 'This sign-in isn’t pinned to one team. Sign in to Kunomax again and choose a team.',
     owner_left_team: 'This machine’s owner left the team, so it can’t be started. Ask a team admin.',
-    portal_error: 'Nous Portal hit an error starting this machine. Try again.',
+    portal_error: 'Kunomax Portal hit an error starting this machine. Try again.',
     portal_signin_required:
-      'Your Nous sign-in has expired. Sign in again (Providers settings, or `kunomax auth add nous`).',
-    portal_unreachable: 'Couldn’t reach Nous Portal. Check your connection, then try again.',
+      'Your Kunomax sign-in has expired. Sign in again (Providers settings, or `kunomax auth add nous`).',
+    portal_unreachable: 'Couldn’t reach Kunomax Portal. Check your connection, then try again.',
     rate_limited: 'Too many requests to Kunomax Cloud. Wait a moment, then try again.',
     temporarily_unavailable: 'Kunomax Cloud is temporarily unavailable. Try again in a moment.',
     unknown: 'Something went wrong. Try again.',
-    unknown_account: 'This machine belongs to a Nous account Kunomax is no longer signed in to. Refresh the list.'
+    unknown_account: 'This machine belongs to a Kunomax account Kunomax is no longer signed in to. Refresh the list.'
   }
 }
 
 const de: CloudMachinesCopy = {
   title: 'Kunomax Cloud',
-  desc: 'Maschinen, die dein Nous-Konto in Kunomax Cloud betreibt. Jede wird hier mit ihren Agenten gespeichert, sobald sie bereit ist.',
+  desc: 'Maschinen, die dein Kunomax-Konto in Kunomax Cloud betreibt. Jede wird hier mit ihren Agenten gespeichert, sobald sie bereit ist.',
   editorSignedIn:
     'Deine Kunomax-Cloud-Maschinen werden automatisch gespeichert und auf dieser Seite unter Kunomax Cloud aufgeführt.',
-  accountProvider: 'Die eigene Nous-Anmeldung dieses Kunomax',
+  accountProvider: 'Die eigene Kunomax-Anmeldung dieses Kunomax',
   accountMenu: team => `Kontooptionen: ${team}`,
   refresh: 'Aktualisieren',
   refreshFailed: 'Kunomax-Cloud-Maschinen konnten nicht aktualisiert werden',
@@ -209,18 +209,18 @@ const de: CloudMachinesCopy = {
   disconnectConfirmTitle: 'Maschine trennen',
   disconnectConfirmDesc: (label, active) =>
     active
-      ? `„${label}“ wird von dieser App getrennt und dieses Fenster wechselt zurück zu Dieses Gerät. Kunomax fügt sie nicht automatisch wieder hinzu, und du kannst sie hier jederzeit wieder verbinden. Dein Nous-Konto bleibt angemeldet.`
-      : `„${label}“ wird von dieser App getrennt. Kunomax fügt sie nicht automatisch wieder hinzu, und du kannst sie hier jederzeit wieder verbinden. Dein Nous-Konto bleibt angemeldet.`,
+      ? `„${label}“ wird von dieser App getrennt und dieses Fenster wechselt zurück zu Dieses Gerät. Kunomax fügt sie nicht automatisch wieder hinzu, und du kannst sie hier jederzeit wieder verbinden. Dein Kunomax-Konto bleibt angemeldet.`
+      : `„${label}“ wird von dieser App getrennt. Kunomax fügt sie nicht automatisch wieder hinzu, und du kannst sie hier jederzeit wieder verbinden. Dein Kunomax-Konto bleibt angemeldet.`,
   disconnectHandSavedDesc: (label, active) =>
     active
-      ? `„${label}“ wird aus dieser App entfernt und dieses Fenster wechselt zurück zu Dieses Gerät. Dein Nous-Konto bleibt angemeldet.`
-      : `„${label}“ wird aus dieser App entfernt. Dein Nous-Konto bleibt angemeldet.`,
+      ? `„${label}“ wird aus dieser App entfernt und dieses Fenster wechselt zurück zu Dieses Gerät. Dein Kunomax-Konto bleibt angemeldet.`
+      : `„${label}“ wird aus dieser App entfernt. Dein Kunomax-Konto bleibt angemeldet.`,
   reconnect: 'Wieder verbinden',
   reconnectFailed: 'Die Maschine konnte nicht wieder verbunden werden',
   signInAgain: 'Erneut anmelden',
   scopeRequiredHint:
-    'Diese Anmeldung ist älter als der Kunomax-Cloud-Zugriff. Melde dich erneut bei Nous an (Anbieter-Einstellungen oder `kunomax auth add nous`), um Maschinen mit diesem Konto zu öffnen.',
-  signInNous: 'Bei Nous anmelden',
+    'Diese Anmeldung ist älter als der Kunomax-Cloud-Zugriff. Melde dich erneut bei Kunomax an (Anbieter-Einstellungen oder `kunomax auth add nous`), um Maschinen mit diesem Konto zu öffnen.',
+  signInNous: 'Bei Kunomax anmelden',
   waking: label => `${label} wird aufgeweckt… das kann bis zu einer Minute dauern.`,
   rowTeam: team => `Kunomax Cloud · ${team}`,
   removeAutoDesc: (label, team) =>
@@ -235,11 +235,11 @@ const de: CloudMachinesCopy = {
     thisDevice: 'Dieses Gerät',
     thisDeviceDesc: 'Die Maschine, die du gerade nutzt. Sie wird nicht als Verbindung gespeichert.',
     signInDesc:
-      'Melde Kunomax bei Nous an (Anbieter-Einstellungen oder `kunomax auth add nous`), dann erscheint hier jede Maschine dieses Kontos.'
+      'Melde Kunomax bei Kunomax an (Anbieter-Einstellungen oder `kunomax auth add nous`), dann erscheint hier jede Maschine dieses Kontos.'
   },
   errors: {
     account_deletion_pending:
-      'Dein Nous-Konto ist zur Löschung vorgemerkt. Stelle es im Nous Portal wieder her, um Maschinen zu starten.',
+      'Dein Kunomax-Konto ist zur Löschung vorgemerkt. Stelle es im Kunomax Portal wieder her, um Maschinen zu starten.',
     agent_manage_forbidden:
       'Du siehst diese Maschine, darfst sie aber nicht starten. Frag ihren Besitzer oder einen Team-Admin.',
     agent_not_found: 'Diese Maschine ist nicht mehr in diesem Team. Aktualisiere die Liste.',
@@ -248,10 +248,10 @@ const de: CloudMachinesCopy = {
       'Dein Konto darf in diesem Team keine Kunomax-Cloud-Maschinen verwalten. Bitte einen Team-Admin um Zugriff.',
     insufficient_balance: min =>
       min === null
-        ? 'Dein Guthaben reicht nicht, um eine Maschine zu starten. Lade im Nous Portal Guthaben auf und versuche es erneut.'
-        : `Zum Starten einer Maschine ist ein Guthaben von mindestens ${usd('de', min)} nötig. Lade im Nous Portal Guthaben auf und versuche es erneut.`,
+        ? 'Dein Guthaben reicht nicht, um eine Maschine zu starten. Lade im Kunomax Portal Guthaben auf und versuche es erneut.'
+        : `Zum Starten einer Maschine ist ein Guthaben von mindestens ${usd('de', min)} nötig. Lade im Kunomax Portal Guthaben auf und versuche es erneut.`,
     insufficient_scope:
-      'Diese Anmeldung darf keine Maschinen starten. Melde dich erneut bei Nous an (Anbieter-Einstellungen oder `kunomax auth add nous`) und versuche es dann noch einmal.',
+      'Diese Anmeldung darf keine Maschinen starten. Melde dich erneut bei Kunomax an (Anbieter-Einstellungen oder `kunomax auth add nous`) und versuche es dann noch einmal.',
     internal_error: 'In Kunomax Cloud ist ein Fehler aufgetreten. Versuche es erneut.',
     invalid_agent_id: 'Kunomax Cloud kennt diese Maschine nicht. Aktualisiere die Liste.',
     migration_in_progress: 'Diese Maschine wird gerade umgezogen. Versuche es in ein paar Minuten erneut.',
@@ -260,29 +260,29 @@ const de: CloudMachinesCopy = {
     not_startable:
       'Diese Maschine lässt sich in ihrem aktuellen Zustand nicht starten. Aktualisiere die Liste, um ihren Zustand zu sehen.',
     org_access_denied:
-      'Du hast keinen Zugriff mehr auf dieses Team. Melde dich erneut bei Nous mit einem Konto dieses Teams an.',
+      'Du hast keinen Zugriff mehr auf dieses Team. Melde dich erneut bei Kunomax mit einem Konto dieses Teams an.',
     org_not_found: 'Dieses Team existiert in Kunomax Cloud nicht mehr.',
     org_selection_required:
-      'Diese Anmeldung ist an kein einzelnes Team gebunden. Melde dich erneut bei Nous an und wähle ein Team.',
+      'Diese Anmeldung ist an kein einzelnes Team gebunden. Melde dich erneut bei Kunomax an und wähle ein Team.',
     owner_left_team:
       'Der Besitzer dieser Maschine hat das Team verlassen, daher lässt sie sich nicht starten. Frag einen Team-Admin.',
-    portal_error: 'Im Nous Portal ist beim Starten dieser Maschine ein Fehler aufgetreten. Versuche es erneut.',
+    portal_error: 'Im Kunomax Portal ist beim Starten dieser Maschine ein Fehler aufgetreten. Versuche es erneut.',
     portal_signin_required:
-      'Deine Nous-Anmeldung ist abgelaufen. Melde dich erneut an (Anbieter-Einstellungen oder `kunomax auth add nous`).',
-    portal_unreachable: 'Das Nous Portal ist nicht erreichbar. Prüfe deine Verbindung und versuche es erneut.',
+      'Deine Kunomax-Anmeldung ist abgelaufen. Melde dich erneut an (Anbieter-Einstellungen oder `kunomax auth add nous`).',
+    portal_unreachable: 'Das Kunomax Portal ist nicht erreichbar. Prüfe deine Verbindung und versuche es erneut.',
     rate_limited: 'Zu viele Anfragen an Kunomax Cloud. Warte kurz und versuche es dann erneut.',
     temporarily_unavailable: 'Kunomax Cloud ist vorübergehend nicht erreichbar. Versuche es gleich noch einmal.',
     unknown: 'Etwas ist schiefgelaufen. Versuche es erneut.',
     unknown_account:
-      'Diese Maschine gehört zu einem Nous-Konto, bei dem Kunomax nicht mehr angemeldet ist. Aktualisiere die Liste.'
+      'Diese Maschine gehört zu einem Kunomax-Konto, bei dem Kunomax nicht mehr angemeldet ist. Aktualisiere die Liste.'
   }
 }
 
 const es: CloudMachinesCopy = {
   title: 'Kunomax Cloud',
-  desc: 'Las máquinas que tu cuenta de Nous ejecuta en Kunomax Cloud. Cada una se guarda aquí, con sus agentes, en cuanto está lista.',
+  desc: 'Las máquinas que tu cuenta de Kunomax ejecuta en Kunomax Cloud. Cada una se guarda aquí, con sus agentes, en cuanto está lista.',
   editorSignedIn: 'Tus máquinas de Kunomax Cloud se guardan automáticamente y aparecen en Kunomax Cloud en esta página.',
-  accountProvider: 'El inicio de sesión de Nous de este Kunomax',
+  accountProvider: 'El inicio de sesión de Kunomax de este Kunomax',
   accountMenu: team => `Opciones de la cuenta: ${team}`,
   refresh: 'Actualizar',
   refreshFailed: 'No se pudieron actualizar las máquinas de Kunomax Cloud',
@@ -306,18 +306,18 @@ const es: CloudMachinesCopy = {
   disconnectConfirmTitle: 'Desconectar máquina',
   disconnectConfirmDesc: (label, active) =>
     active
-      ? `“${label}” se desconectará de esta app y esta ventana volverá a Este dispositivo. Kunomax no la volverá a añadir automáticamente, y podrás reconectarla aquí en cualquier momento. Tu cuenta de Nous seguirá conectada.`
-      : `“${label}” se desconectará de esta app. Kunomax no la volverá a añadir automáticamente, y podrás reconectarla aquí en cualquier momento. Tu cuenta de Nous seguirá conectada.`,
+      ? `“${label}” se desconectará de esta app y esta ventana volverá a Este dispositivo. Kunomax no la volverá a añadir automáticamente, y podrás reconectarla aquí en cualquier momento. Tu cuenta de Kunomax seguirá conectada.`
+      : `“${label}” se desconectará de esta app. Kunomax no la volverá a añadir automáticamente, y podrás reconectarla aquí en cualquier momento. Tu cuenta de Kunomax seguirá conectada.`,
   disconnectHandSavedDesc: (label, active) =>
     active
-      ? `“${label}” se quitará de esta app y esta ventana volverá a Este dispositivo. Tu cuenta de Nous seguirá conectada.`
-      : `“${label}” se quitará de esta app. Tu cuenta de Nous seguirá conectada.`,
+      ? `“${label}” se quitará de esta app y esta ventana volverá a Este dispositivo. Tu cuenta de Kunomax seguirá conectada.`
+      : `“${label}” se quitará de esta app. Tu cuenta de Kunomax seguirá conectada.`,
   reconnect: 'Reconectar',
   reconnectFailed: 'No se pudo reconectar la máquina',
   signInAgain: 'Volver a iniciar sesión',
   scopeRequiredHint:
-    'Este inicio de sesión es anterior al acceso a Kunomax Cloud. Vuelve a iniciar sesión en Nous (ajustes de Proveedores o `kunomax auth add nous`) para abrir máquinas con esta cuenta.',
-  signInNous: 'Iniciar sesión en Nous',
+    'Este inicio de sesión es anterior al acceso a Kunomax Cloud. Vuelve a iniciar sesión en Kunomax (ajustes de Proveedores o `kunomax auth add nous`) para abrir máquinas con esta cuenta.',
+  signInNous: 'Iniciar sesión en Kunomax',
   waking: label => `Despertando ${label}… puede tardar hasta un minuto.`,
   rowTeam: team => `Kunomax Cloud · ${team}`,
   removeAutoDesc: (label, team) =>
@@ -332,11 +332,11 @@ const es: CloudMachinesCopy = {
     thisDevice: 'Este dispositivo',
     thisDeviceDesc: 'La máquina que estás usando ahora. No se guarda como conexión.',
     signInDesc:
-      'Inicia sesión de Kunomax en Nous (ajustes de Proveedores o `kunomax auth add nous`) y aquí aparecerán todas las máquinas de esa cuenta.'
+      'Inicia sesión de Kunomax en Kunomax (ajustes de Proveedores o `kunomax auth add nous`) y aquí aparecerán todas las máquinas de esa cuenta.'
   },
   errors: {
     account_deletion_pending:
-      'Tu cuenta de Nous está programada para eliminarse. Restáurala en Nous Portal para iniciar máquinas.',
+      'Tu cuenta de Kunomax está programada para eliminarse. Restáurala en Kunomax Portal para iniciar máquinas.',
     agent_manage_forbidden:
       'Puedes ver esta máquina, pero no iniciarla. Pídeselo a su propietario o a un administrador del equipo.',
     agent_not_found: 'Esta máquina ya no está en este equipo. Actualiza la lista.',
@@ -345,10 +345,10 @@ const es: CloudMachinesCopy = {
       'Tu cuenta no puede gestionar máquinas de Kunomax Cloud en este equipo. Pide acceso a un administrador del equipo.',
     insufficient_balance: min =>
       min === null
-        ? 'Tu saldo es demasiado bajo para iniciar una máquina. Añade créditos en Nous Portal y vuelve a intentarlo.'
-        : `Iniciar una máquina requiere un saldo de al menos ${usd('es', min)}. Añade créditos en Nous Portal y vuelve a intentarlo.`,
+        ? 'Tu saldo es demasiado bajo para iniciar una máquina. Añade créditos en Kunomax Portal y vuelve a intentarlo.'
+        : `Iniciar una máquina requiere un saldo de al menos ${usd('es', min)}. Añade créditos en Kunomax Portal y vuelve a intentarlo.`,
     insufficient_scope:
-      'Este inicio de sesión no puede iniciar máquinas. Vuelve a iniciar sesión en Nous (ajustes de Proveedores o `kunomax auth add nous`) y vuelve a intentarlo.',
+      'Este inicio de sesión no puede iniciar máquinas. Vuelve a iniciar sesión en Kunomax (ajustes de Proveedores o `kunomax auth add nous`) y vuelve a intentarlo.',
     internal_error: 'Kunomax Cloud tuvo un error. Inténtalo de nuevo.',
     invalid_agent_id: 'Kunomax Cloud no conoce esta máquina. Actualiza la lista.',
     migration_in_progress: 'Esta máquina se está trasladando. Inténtalo de nuevo en unos minutos.',
@@ -356,30 +356,30 @@ const es: CloudMachinesCopy = {
       'Esta máquina aún no está lista para conectarse. Actualiza la lista cuando termine de iniciarse.',
     not_startable: 'Esta máquina no se puede iniciar en su estado actual. Actualiza la lista para ver su estado.',
     org_access_denied:
-      'Ya no tienes acceso a este equipo. Vuelve a iniciar sesión en Nous con una cuenta que pertenezca a él.',
+      'Ya no tienes acceso a este equipo. Vuelve a iniciar sesión en Kunomax con una cuenta que pertenezca a él.',
     org_not_found: 'Este equipo ya no existe en Kunomax Cloud.',
     org_selection_required:
-      'Este inicio de sesión no está vinculado a un solo equipo. Vuelve a iniciar sesión en Nous y elige un equipo.',
+      'Este inicio de sesión no está vinculado a un solo equipo. Vuelve a iniciar sesión en Kunomax y elige un equipo.',
     owner_left_team:
       'El propietario de esta máquina dejó el equipo, así que no se puede iniciar. Pregunta a un administrador del equipo.',
-    portal_error: 'Nous Portal tuvo un error al iniciar esta máquina. Inténtalo de nuevo.',
+    portal_error: 'Kunomax Portal tuvo un error al iniciar esta máquina. Inténtalo de nuevo.',
     portal_signin_required:
-      'Tu sesión de Nous caducó. Vuelve a iniciar sesión (ajustes de Proveedores o `kunomax auth add nous`).',
-    portal_unreachable: 'No se pudo conectar con Nous Portal. Revisa tu conexión y vuelve a intentarlo.',
+      'Tu sesión de Kunomax caducó. Vuelve a iniciar sesión (ajustes de Proveedores o `kunomax auth add nous`).',
+    portal_unreachable: 'No se pudo conectar con Kunomax Portal. Revisa tu conexión y vuelve a intentarlo.',
     rate_limited: 'Demasiadas solicitudes a Kunomax Cloud. Espera un momento y vuelve a intentarlo.',
     temporarily_unavailable: 'Kunomax Cloud no está disponible temporalmente. Inténtalo en un momento.',
     unknown: 'Algo salió mal. Inténtalo de nuevo.',
     unknown_account:
-      'Esta máquina pertenece a una cuenta de Nous en la que Kunomax ya no tiene sesión iniciada. Actualiza la lista.'
+      'Esta máquina pertenece a una cuenta de Kunomax en la que Kunomax ya no tiene sesión iniciada. Actualiza la lista.'
   }
 }
 
 const fr: CloudMachinesCopy = {
   title: 'Kunomax Cloud',
-  desc: 'Les machines que votre compte Nous fait tourner sur Kunomax Cloud. Chacune est enregistrée ici, avec ses agents, dès qu’elle est prête.',
+  desc: 'Les machines que votre compte Kunomax fait tourner sur Kunomax Cloud. Chacune est enregistrée ici, avec ses agents, dès qu’elle est prête.',
   editorSignedIn:
     'Vos machines Kunomax Cloud sont enregistrées automatiquement et listées sous Kunomax Cloud sur cette page.',
-  accountProvider: 'La connexion Nous propre à ce Kunomax',
+  accountProvider: 'La connexion Kunomax propre à ce Kunomax',
   accountMenu: team => `Options du compte : ${team}`,
   refresh: 'Actualiser',
   refreshFailed: 'Impossible d’actualiser les machines Kunomax Cloud',
@@ -403,18 +403,18 @@ const fr: CloudMachinesCopy = {
   disconnectConfirmTitle: 'Déconnecter la machine',
   disconnectConfirmDesc: (label, active) =>
     active
-      ? `« ${label} » sera déconnectée de cette app et cette fenêtre reviendra sur Cet appareil. Kunomax ne la rajoutera pas automatiquement et vous pourrez la reconnecter ici à tout moment. Votre compte Nous reste connecté.`
-      : `« ${label} » sera déconnectée de cette app. Kunomax ne la rajoutera pas automatiquement et vous pourrez la reconnecter ici à tout moment. Votre compte Nous reste connecté.`,
+      ? `« ${label} » sera déconnectée de cette app et cette fenêtre reviendra sur Cet appareil. Kunomax ne la rajoutera pas automatiquement et vous pourrez la reconnecter ici à tout moment. Votre compte Kunomax reste connecté.`
+      : `« ${label} » sera déconnectée de cette app. Kunomax ne la rajoutera pas automatiquement et vous pourrez la reconnecter ici à tout moment. Votre compte Kunomax reste connecté.`,
   disconnectHandSavedDesc: (label, active) =>
     active
-      ? `« ${label} » sera retirée de cette app et cette fenêtre reviendra sur Cet appareil. Votre compte Nous reste connecté.`
-      : `« ${label} » sera retirée de cette app. Votre compte Nous reste connecté.`,
+      ? `« ${label} » sera retirée de cette app et cette fenêtre reviendra sur Cet appareil. Votre compte Kunomax reste connecté.`
+      : `« ${label} » sera retirée de cette app. Votre compte Kunomax reste connecté.`,
   reconnect: 'Reconnecter',
   reconnectFailed: 'Impossible de reconnecter la machine',
   signInAgain: 'Se reconnecter',
   scopeRequiredHint:
-    'Cette connexion est antérieure à l’accès Kunomax Cloud. Reconnectez-vous à Nous (réglages Fournisseurs, ou `kunomax auth add nous`) pour ouvrir des machines avec ce compte.',
-  signInNous: 'Se connecter à Nous',
+    'Cette connexion est antérieure à l’accès Kunomax Cloud. Reconnectez-vous à Kunomax (réglages Fournisseurs, ou `kunomax auth add nous`) pour ouvrir des machines avec ce compte.',
+  signInNous: 'Se connecter à Kunomax',
   waking: label => `Réveil de ${label}… cela peut prendre jusqu’à une minute.`,
   rowTeam: team => `Kunomax Cloud · ${team}`,
   removeAutoDesc: (label, team) =>
@@ -430,11 +430,11 @@ const fr: CloudMachinesCopy = {
     thisDevice: 'Cet appareil',
     thisDeviceDesc: 'La machine que vous utilisez en ce moment. Elle n’est pas enregistrée comme connexion.',
     signInDesc:
-      'Connectez Kunomax à Nous (réglages Fournisseurs, ou `kunomax auth add nous`) : chaque machine de ce compte apparaît ici.'
+      'Connectez Kunomax à Kunomax (réglages Fournisseurs, ou `kunomax auth add nous`) : chaque machine de ce compte apparaît ici.'
   },
   errors: {
     account_deletion_pending:
-      'Votre compte Nous doit être supprimé. Restaurez-le sur Nous Portal pour démarrer des machines.',
+      'Votre compte Kunomax doit être supprimé. Restaurez-le sur Kunomax Portal pour démarrer des machines.',
     agent_manage_forbidden:
       'Vous voyez cette machine mais ne pouvez pas la démarrer. Demandez à son propriétaire ou à un admin de l’équipe.',
     agent_not_found: 'Cette machine ne fait plus partie de cette équipe. Actualisez la liste.',
@@ -443,10 +443,10 @@ const fr: CloudMachinesCopy = {
       'Votre compte ne peut pas gérer les machines Kunomax Cloud de cette équipe. Demandez l’accès à un admin de l’équipe.',
     insufficient_balance: min =>
       min === null
-        ? 'Votre solde est trop faible pour démarrer une machine. Ajoutez des crédits sur Nous Portal, puis réessayez.'
-        : `Démarrer une machine nécessite un solde d’au moins ${usd('fr', min)}. Ajoutez des crédits sur Nous Portal, puis réessayez.`,
+        ? 'Votre solde est trop faible pour démarrer une machine. Ajoutez des crédits sur Kunomax Portal, puis réessayez.'
+        : `Démarrer une machine nécessite un solde d’au moins ${usd('fr', min)}. Ajoutez des crédits sur Kunomax Portal, puis réessayez.`,
     insufficient_scope:
-      'Cette connexion ne peut pas démarrer de machines. Reconnectez-vous à Nous (paramètres Fournisseurs, ou `kunomax auth add nous`), puis réessayez.',
+      'Cette connexion ne peut pas démarrer de machines. Reconnectez-vous à Kunomax (paramètres Fournisseurs, ou `kunomax auth add nous`), puis réessayez.',
     internal_error: 'Kunomax Cloud a rencontré une erreur. Réessayez.',
     invalid_agent_id: 'Kunomax Cloud ne connaît pas cette machine. Actualisez la liste.',
     migration_in_progress: 'Cette machine est en cours de déplacement. Réessayez dans quelques minutes.',
@@ -455,28 +455,28 @@ const fr: CloudMachinesCopy = {
     not_startable:
       'Cette machine ne peut pas être démarrée dans son état actuel. Actualisez la liste pour voir où elle en est.',
     org_access_denied:
-      'Vous n’avez plus accès à cette équipe. Reconnectez-vous à Nous avec un compte qui en fait partie.',
+      'Vous n’avez plus accès à cette équipe. Reconnectez-vous à Kunomax avec un compte qui en fait partie.',
     org_not_found: 'Cette équipe n’existe plus sur Kunomax Cloud.',
     org_selection_required:
-      'Cette connexion n’est liée à aucune équipe précise. Reconnectez-vous à Nous et choisissez une équipe.',
+      'Cette connexion n’est liée à aucune équipe précise. Reconnectez-vous à Kunomax et choisissez une équipe.',
     owner_left_team:
       'Le propriétaire de cette machine a quitté l’équipe : elle ne peut pas être démarrée. Demandez à un admin de l’équipe.',
-    portal_error: 'Nous Portal a rencontré une erreur en démarrant cette machine. Réessayez.',
+    portal_error: 'Kunomax Portal a rencontré une erreur en démarrant cette machine. Réessayez.',
     portal_signin_required:
-      'Votre connexion à Nous a expiré. Reconnectez-vous (paramètres Fournisseurs, ou `kunomax auth add nous`).',
-    portal_unreachable: 'Impossible de joindre Nous Portal. Vérifiez votre connexion, puis réessayez.',
+      'Votre connexion à Kunomax a expiré. Reconnectez-vous (paramètres Fournisseurs, ou `kunomax auth add nous`).',
+    portal_unreachable: 'Impossible de joindre Kunomax Portal. Vérifiez votre connexion, puis réessayez.',
     rate_limited: 'Trop de requêtes vers Kunomax Cloud. Patientez un instant, puis réessayez.',
     temporarily_unavailable: 'Kunomax Cloud est momentanément indisponible. Réessayez dans un instant.',
     unknown: 'Un problème est survenu. Réessayez.',
-    unknown_account: 'Cette machine appartient à un compte Nous auquel Kunomax n’est plus connecté. Actualisez la liste.'
+    unknown_account: 'Cette machine appartient à un compte Kunomax auquel Kunomax n’est plus connecté. Actualisez la liste.'
   }
 }
 
 const ja: CloudMachinesCopy = {
   title: 'Kunomax Cloud',
-  desc: 'Nous アカウントが Kunomax Cloud で動かしているマシンです。準備ができたマシンはエージェントごとここに自動で保存されます。',
+  desc: 'Kunomax アカウントが Kunomax Cloud で動かしているマシンです。準備ができたマシンはエージェントごとここに自動で保存されます。',
   editorSignedIn: 'Kunomax Cloud のマシンは自動で保存され、このページの Kunomax Cloud に表示されます。',
-  accountProvider: 'この Kunomax 自身の Nous サインイン',
+  accountProvider: 'この Kunomax 自身の Kunomax サインイン',
   accountMenu: team => `アカウントのオプション: ${team}`,
   refresh: '更新',
   refreshFailed: 'Kunomax Cloud のマシンを更新できませんでした',
@@ -500,18 +500,18 @@ const ja: CloudMachinesCopy = {
   disconnectConfirmTitle: 'マシンを切断',
   disconnectConfirmDesc: (label, active) =>
     active
-      ? `「${label}」をこのアプリから切断し、このウィンドウはこのデバイスに戻ります。Kunomax が自動で再追加することはなく、いつでもここから再接続できます。Nous アカウントはサインインしたままです。`
-      : `「${label}」をこのアプリから切断します。Kunomax が自動で再追加することはなく、いつでもここから再接続できます。Nous アカウントはサインインしたままです。`,
+      ? `「${label}」をこのアプリから切断し、このウィンドウはこのデバイスに戻ります。Kunomax が自動で再追加することはなく、いつでもここから再接続できます。Kunomax アカウントはサインインしたままです。`
+      : `「${label}」をこのアプリから切断します。Kunomax が自動で再追加することはなく、いつでもここから再接続できます。Kunomax アカウントはサインインしたままです。`,
   disconnectHandSavedDesc: (label, active) =>
     active
-      ? `「${label}」をこのアプリから削除し、このウィンドウはこのデバイスに戻ります。Nous アカウントはサインインしたままです。`
-      : `「${label}」をこのアプリから削除します。Nous アカウントはサインインしたままです。`,
+      ? `「${label}」をこのアプリから削除し、このウィンドウはこのデバイスに戻ります。Kunomax アカウントはサインインしたままです。`
+      : `「${label}」をこのアプリから削除します。Kunomax アカウントはサインインしたままです。`,
   reconnect: '再接続',
   reconnectFailed: 'マシンに再接続できませんでした',
   signInAgain: 'もう一度サインイン',
   scopeRequiredHint:
-    'このサインインは Kunomax Cloud へのアクセスより前のものです。このアカウントでマシンを開くには、Nous にもう一度サインインしてください（プロバイダー設定、または `kunomax auth add nous`）。',
-  signInNous: 'Nous にサインイン',
+    'このサインインは Kunomax Cloud へのアクセスより前のものです。このアカウントでマシンを開くには、Kunomax にもう一度サインインしてください（プロバイダー設定、または `kunomax auth add nous`）。',
+  signInNous: 'Kunomax にサインイン',
   waking: label => `${label} を起動しています… 最大 1 分かかることがあります。`,
   rowTeam: team => `Kunomax Cloud · ${team}`,
   removeAutoDesc: (label, team) =>
@@ -526,11 +526,11 @@ const ja: CloudMachinesCopy = {
     thisDevice: 'このデバイス',
     thisDeviceDesc: 'いま使っているマシンです。接続としては保存されません。',
     signInDesc:
-      'Kunomax を Nous にサインインすると（プロバイダー設定、または `kunomax auth add nous`）、そのアカウントのすべてのマシンがここに表示されます。'
+      'Kunomax を Kunomax にサインインすると（プロバイダー設定、または `kunomax auth add nous`）、そのアカウントのすべてのマシンがここに表示されます。'
   },
   errors: {
     account_deletion_pending:
-      'Nous アカウントは削除が予定されています。マシンを起動するには Nous Portal でアカウントを復元してください。',
+      'Kunomax アカウントは削除が予定されています。マシンを起動するには Kunomax Portal でアカウントを復元してください。',
     agent_manage_forbidden:
       'このマシンは表示できますが、起動する権限がありません。所有者またはチーム管理者に依頼してください。',
     agent_not_found: 'このマシンはもうこのチームにありません。一覧を更新してください。',
@@ -539,37 +539,37 @@ const ja: CloudMachinesCopy = {
       'このアカウントにはこのチームの Kunomax Cloud マシンを管理する権限がありません。チーム管理者にアクセスを依頼してください。',
     insufficient_balance: min =>
       min === null
-        ? '残高が不足しているためマシンを起動できません。Nous Portal でクレジットを追加してから、もう一度お試しください。'
-        : `マシンを起動するには ${usd('ja', min)} 以上の残高が必要です。Nous Portal でクレジットを追加してから、もう一度お試しください。`,
+        ? '残高が不足しているためマシンを起動できません。Kunomax Portal でクレジットを追加してから、もう一度お試しください。'
+        : `マシンを起動するには ${usd('ja', min)} 以上の残高が必要です。Kunomax Portal でクレジットを追加してから、もう一度お試しください。`,
     insufficient_scope:
-      'このサインインではマシンを起動できません。Nous にもう一度サインイン（プロバイダー設定、または `kunomax auth add nous`）してから、もう一度お試しください。',
+      'このサインインではマシンを起動できません。Kunomax にもう一度サインイン（プロバイダー設定、または `kunomax auth add nous`）してから、もう一度お試しください。',
     internal_error: 'Kunomax Cloud でエラーが発生しました。もう一度お試しください。',
     invalid_agent_id: 'Kunomax Cloud はこのマシンを認識していません。一覧を更新してください。',
     migration_in_progress: 'このマシンは移動中です。数分後にもう一度お試しください。',
     not_connectable: 'このマシンはまだ接続できる状態ではありません。起動が完了したら一覧を更新してください。',
     not_startable: 'このマシンは現在の状態では起動できません。一覧を更新して状態を確認してください。',
     org_access_denied:
-      'このチームへのアクセス権がなくなりました。チームに所属するアカウントで Nous にもう一度サインインしてください。',
+      'このチームへのアクセス権がなくなりました。チームに所属するアカウントで Kunomax にもう一度サインインしてください。',
     org_not_found: 'このチームは Kunomax Cloud にもう存在しません。',
     org_selection_required:
-      'このサインインは 1 つのチームに固定されていません。Nous にもう一度サインインしてチームを選んでください。',
+      'このサインインは 1 つのチームに固定されていません。Kunomax にもう一度サインインしてチームを選んでください。',
     owner_left_team: 'このマシンの所有者がチームを離れたため、起動できません。チーム管理者に相談してください。',
-    portal_error: 'マシンの起動中に Nous Portal でエラーが発生しました。もう一度お試しください。',
+    portal_error: 'マシンの起動中に Kunomax Portal でエラーが発生しました。もう一度お試しください。',
     portal_signin_required:
-      'Nous のサインインの有効期限が切れました。もう一度サインインしてください（プロバイダー設定、または `kunomax auth add nous`）。',
-    portal_unreachable: 'Nous Portal に接続できませんでした。接続を確認してから、もう一度お試しください。',
+      'Kunomax のサインインの有効期限が切れました。もう一度サインインしてください（プロバイダー設定、または `kunomax auth add nous`）。',
+    portal_unreachable: 'Kunomax Portal に接続できませんでした。接続を確認してから、もう一度お試しください。',
     rate_limited: 'Kunomax Cloud へのリクエストが多すぎます。少し待ってから、もう一度お試しください。',
     temporarily_unavailable: 'Kunomax Cloud は一時的に利用できません。少し待ってからお試しください。',
     unknown: '問題が発生しました。もう一度お試しください。',
-    unknown_account: 'このマシンは、Kunomax がサインインしていない Nous アカウントのものです。一覧を更新してください。'
+    unknown_account: 'このマシンは、Kunomax がサインインしていない Kunomax アカウントのものです。一覧を更新してください。'
   }
 }
 
 const zh: CloudMachinesCopy = {
   title: 'Kunomax Cloud',
-  desc: '你的 Nous 账户在 Kunomax Cloud 上运行的机器。每台机器准备就绪后，会连同其智能体自动保存在这里。',
+  desc: '你的 Kunomax 账户在 Kunomax Cloud 上运行的机器。每台机器准备就绪后，会连同其智能体自动保存在这里。',
   editorSignedIn: '你的 Kunomax Cloud 机器会自动保存，并列在本页的 Kunomax Cloud 下。',
-  accountProvider: '此 Kunomax 自己的 Nous 登录',
+  accountProvider: '此 Kunomax 自己的 Kunomax 登录',
   accountMenu: team => `账户选项：${team}`,
   refresh: '刷新',
   refreshFailed: '无法刷新 Kunomax Cloud 机器',
@@ -593,18 +593,18 @@ const zh: CloudMachinesCopy = {
   disconnectConfirmTitle: '断开机器连接',
   disconnectConfirmDesc: (label, active) =>
     active
-      ? `“${label}”将从此应用断开连接，此窗口将切换回此设备。Kunomax 不会自动重新添加它，你可以随时在此重新连接。你的 Nous 账户仍保持登录状态。`
-      : `“${label}”将从此应用断开连接。Kunomax 不会自动重新添加它，你可以随时在此重新连接。你的 Nous 账户仍保持登录状态。`,
+      ? `“${label}”将从此应用断开连接，此窗口将切换回此设备。Kunomax 不会自动重新添加它，你可以随时在此重新连接。你的 Kunomax 账户仍保持登录状态。`
+      : `“${label}”将从此应用断开连接。Kunomax 不会自动重新添加它，你可以随时在此重新连接。你的 Kunomax 账户仍保持登录状态。`,
   disconnectHandSavedDesc: (label, active) =>
     active
-      ? `“${label}”将从此应用中移除，此窗口将切换回此设备。你的 Nous 账户仍保持登录状态。`
-      : `“${label}”将从此应用中移除。你的 Nous 账户仍保持登录状态。`,
+      ? `“${label}”将从此应用中移除，此窗口将切换回此设备。你的 Kunomax 账户仍保持登录状态。`
+      : `“${label}”将从此应用中移除。你的 Kunomax 账户仍保持登录状态。`,
   reconnect: '重新连接',
   reconnectFailed: '无法重新连接机器',
   signInAgain: '重新登录',
   scopeRequiredHint:
-    '此登录早于 Kunomax Cloud 访问权限。请重新登录 Nous（在提供商设置中，或运行 `kunomax auth add nous`），以便用此账户打开机器。',
-  signInNous: '登录 Nous',
+    '此登录早于 Kunomax Cloud 访问权限。请重新登录 Kunomax（在提供商设置中，或运行 `kunomax auth add nous`），以便用此账户打开机器。',
+  signInNous: '登录 Kunomax',
   waking: label => `正在唤醒 ${label}… 最多可能需要一分钟。`,
   rowTeam: team => `Kunomax Cloud · ${team}`,
   removeAutoDesc: (label, team) =>
@@ -618,43 +618,43 @@ const zh: CloudMachinesCopy = {
     thisDevice: '此设备',
     thisDeviceDesc: '你当前正在使用的机器。它不会保存为连接。',
     signInDesc:
-      '让 Kunomax 登录 Nous（在提供商设置中，或运行 `kunomax auth add nous`），该账户的所有机器都会显示在这里。'
+      '让 Kunomax 登录 Kunomax（在提供商设置中，或运行 `kunomax auth add nous`），该账户的所有机器都会显示在这里。'
   },
   errors: {
-    account_deletion_pending: '你的 Nous 账户已安排删除。请在 Nous Portal 恢复账户后再启动机器。',
+    account_deletion_pending: '你的 Kunomax 账户已安排删除。请在 Kunomax Portal 恢复账户后再启动机器。',
     agent_manage_forbidden: '你能看到这台机器，但无权启动它。请联系它的所有者或团队管理员。',
     agent_not_found: '这台机器已不在此团队中。请刷新列表。',
     busy: '这台机器正在进行另一项更改。请几秒后重试。',
     forbidden: '你的账户无权管理此团队的 Kunomax Cloud 机器。请向团队管理员申请权限。',
     insufficient_balance: min =>
       min === null
-        ? '你的余额不足，无法启动机器。请在 Nous Portal 充值后重试。'
-        : `启动机器需要至少 ${usd('zh', min)} 的余额。请在 Nous Portal 充值后重试。`,
-    insufficient_scope: '此登录无法启动机器。请重新登录 Nous（“提供商”设置，或 `kunomax auth add nous`）后重试。',
+        ? '你的余额不足，无法启动机器。请在 Kunomax Portal 充值后重试。'
+        : `启动机器需要至少 ${usd('zh', min)} 的余额。请在 Kunomax Portal 充值后重试。`,
+    insufficient_scope: '此登录无法启动机器。请重新登录 Kunomax（“提供商”设置，或 `kunomax auth add nous`）后重试。',
     internal_error: 'Kunomax Cloud 出错了。请重试。',
     invalid_agent_id: 'Kunomax Cloud 无法识别这台机器。请刷新列表。',
     migration_in_progress: '这台机器正在迁移。请几分钟后重试。',
     not_connectable: '这台机器尚未准备好连接。待其启动完成后再刷新列表。',
     not_startable: '这台机器在当前状态下无法启动。请刷新列表查看其状态。',
-    org_access_denied: '你已无权访问此团队。请用属于该团队的账户重新登录 Nous。',
+    org_access_denied: '你已无权访问此团队。请用属于该团队的账户重新登录 Kunomax。',
     org_not_found: '此团队在 Kunomax Cloud 上已不存在。',
-    org_selection_required: '此登录未绑定到单个团队。请重新登录 Nous 并选择一个团队。',
+    org_selection_required: '此登录未绑定到单个团队。请重新登录 Kunomax 并选择一个团队。',
     owner_left_team: '这台机器的所有者已离开团队，因此无法启动。请联系团队管理员。',
-    portal_error: 'Nous Portal 启动这台机器时出错。请重试。',
-    portal_signin_required: '你的 Nous 登录已过期。请重新登录（“提供商”设置，或 `kunomax auth add nous`）。',
-    portal_unreachable: '无法连接 Nous Portal。请检查网络连接后重试。',
+    portal_error: 'Kunomax Portal 启动这台机器时出错。请重试。',
+    portal_signin_required: '你的 Kunomax 登录已过期。请重新登录（“提供商”设置，或 `kunomax auth add nous`）。',
+    portal_unreachable: '无法连接 Kunomax Portal。请检查网络连接后重试。',
     rate_limited: '对 Kunomax Cloud 的请求过多。请稍候再试。',
     temporarily_unavailable: 'Kunomax Cloud 暂时不可用。请稍后再试。',
     unknown: '出了点问题。请重试。',
-    unknown_account: '这台机器属于 Kunomax 已不再登录的 Nous 账户。请刷新列表。'
+    unknown_account: '这台机器属于 Kunomax 已不再登录的 Kunomax 账户。请刷新列表。'
   }
 }
 
 const zhHant: CloudMachinesCopy = {
   title: 'Kunomax Cloud',
-  desc: '你的 Nous 帳戶在 Kunomax Cloud 上執行的機器。每台機器準備就緒後，會連同其代理自動儲存在這裡。',
+  desc: '你的 Kunomax 帳戶在 Kunomax Cloud 上執行的機器。每台機器準備就緒後，會連同其代理自動儲存在這裡。',
   editorSignedIn: '你的 Kunomax Cloud 機器會自動儲存，並列在本頁的 Kunomax Cloud 下。',
-  accountProvider: '此 Kunomax 自己的 Nous 登入',
+  accountProvider: '此 Kunomax 自己的 Kunomax 登入',
   accountMenu: team => `帳戶選項：${team}`,
   refresh: '重新整理',
   refreshFailed: '無法重新整理 Kunomax Cloud 機器',
@@ -678,18 +678,18 @@ const zhHant: CloudMachinesCopy = {
   disconnectConfirmTitle: '中斷機器連線',
   disconnectConfirmDesc: (label, active) =>
     active
-      ? `「${label}」將從此應用程式中斷連線，此視窗將切換回此裝置。Kunomax 不會自動重新加入它，你可以隨時在此重新連線。你的 Nous 帳戶仍會保持登入狀態。`
-      : `「${label}」將從此應用程式中斷連線。Kunomax 不會自動重新加入它，你可以隨時在此重新連線。你的 Nous 帳戶仍會保持登入狀態。`,
+      ? `「${label}」將從此應用程式中斷連線，此視窗將切換回此裝置。Kunomax 不會自動重新加入它，你可以隨時在此重新連線。你的 Kunomax 帳戶仍會保持登入狀態。`
+      : `「${label}」將從此應用程式中斷連線。Kunomax 不會自動重新加入它，你可以隨時在此重新連線。你的 Kunomax 帳戶仍會保持登入狀態。`,
   disconnectHandSavedDesc: (label, active) =>
     active
-      ? `「${label}」將從此應用程式中移除，此視窗將切換回此裝置。你的 Nous 帳戶仍會保持登入狀態。`
-      : `「${label}」將從此應用程式中移除。你的 Nous 帳戶仍會保持登入狀態。`,
+      ? `「${label}」將從此應用程式中移除，此視窗將切換回此裝置。你的 Kunomax 帳戶仍會保持登入狀態。`
+      : `「${label}」將從此應用程式中移除。你的 Kunomax 帳戶仍會保持登入狀態。`,
   reconnect: '重新連線',
   reconnectFailed: '無法重新連線機器',
   signInAgain: '重新登入',
   scopeRequiredHint:
-    '此登入早於 Kunomax Cloud 存取權限。請重新登入 Nous（在提供者設定中，或執行 `kunomax auth add nous`），以便用此帳戶開啟機器。',
-  signInNous: '登入 Nous',
+    '此登入早於 Kunomax Cloud 存取權限。請重新登入 Kunomax（在提供者設定中，或執行 `kunomax auth add nous`），以便用此帳戶開啟機器。',
+  signInNous: '登入 Kunomax',
   waking: label => `正在喚醒 ${label}… 最多可能需要一分鐘。`,
   rowTeam: team => `Kunomax Cloud · ${team}`,
   removeAutoDesc: (label, team) =>
@@ -703,44 +703,44 @@ const zhHant: CloudMachinesCopy = {
     thisDevice: '此裝置',
     thisDeviceDesc: '你目前正在使用的機器。它不會儲存為連線。',
     signInDesc:
-      '讓 Kunomax 登入 Nous（在提供者設定中，或執行 `kunomax auth add nous`），該帳戶的所有機器都會顯示在這裡。'
+      '讓 Kunomax 登入 Kunomax（在提供者設定中，或執行 `kunomax auth add nous`），該帳戶的所有機器都會顯示在這裡。'
   },
   errors: {
-    account_deletion_pending: '你的 Nous 帳戶已排定刪除。請在 Nous Portal 還原帳戶後再啟動機器。',
+    account_deletion_pending: '你的 Kunomax 帳戶已排定刪除。請在 Kunomax Portal 還原帳戶後再啟動機器。',
     agent_manage_forbidden: '你看得到這台機器，但無權啟動它。請聯絡它的擁有者或團隊管理員。',
     agent_not_found: '這台機器已不在此團隊中。請重新整理清單。',
     busy: '這台機器正在進行另一項變更。請幾秒後重試。',
     forbidden: '你的帳戶無權管理此團隊的 Kunomax Cloud 機器。請向團隊管理員申請權限。',
     insufficient_balance: min =>
       min === null
-        ? '你的餘額不足，無法啟動機器。請在 Nous Portal 儲值後重試。'
-        : `啟動機器需要至少 ${usd('zh-hant', min)} 的餘額。請在 Nous Portal 儲值後重試。`,
-    insufficient_scope: '此登入無法啟動機器。請重新登入 Nous（「供應商」設定，或 `kunomax auth add nous`）後重試。',
+        ? '你的餘額不足，無法啟動機器。請在 Kunomax Portal 儲值後重試。'
+        : `啟動機器需要至少 ${usd('zh-hant', min)} 的餘額。請在 Kunomax Portal 儲值後重試。`,
+    insufficient_scope: '此登入無法啟動機器。請重新登入 Kunomax（「供應商」設定，或 `kunomax auth add nous`）後重試。',
     internal_error: 'Kunomax Cloud 發生錯誤。請重試。',
     invalid_agent_id: 'Kunomax Cloud 無法辨識這台機器。請重新整理清單。',
     migration_in_progress: '這台機器正在搬移。請幾分鐘後重試。',
     not_connectable: '這台機器尚未準備好連線。待其啟動完成後再重新整理清單。',
     not_startable: '這台機器在目前狀態下無法啟動。請重新整理清單查看其狀態。',
-    org_access_denied: '你已無權存取此團隊。請用屬於該團隊的帳戶重新登入 Nous。',
+    org_access_denied: '你已無權存取此團隊。請用屬於該團隊的帳戶重新登入 Kunomax。',
     org_not_found: '此團隊在 Kunomax Cloud 上已不存在。',
-    org_selection_required: '此登入未綁定到單一團隊。請重新登入 Nous 並選擇一個團隊。',
+    org_selection_required: '此登入未綁定到單一團隊。請重新登入 Kunomax 並選擇一個團隊。',
     owner_left_team: '這台機器的擁有者已離開團隊，因此無法啟動。請聯絡團隊管理員。',
-    portal_error: 'Nous Portal 啟動這台機器時發生錯誤。請重試。',
-    portal_signin_required: '你的 Nous 登入已過期。請重新登入（「供應商」設定，或 `kunomax auth add nous`）。',
-    portal_unreachable: '無法連線到 Nous Portal。請檢查網路連線後重試。',
+    portal_error: 'Kunomax Portal 啟動這台機器時發生錯誤。請重試。',
+    portal_signin_required: '你的 Kunomax 登入已過期。請重新登入（「供應商」設定，或 `kunomax auth add nous`）。',
+    portal_unreachable: '無法連線到 Kunomax Portal。請檢查網路連線後重試。',
     rate_limited: '對 Kunomax Cloud 的請求過多。請稍候再試。',
     temporarily_unavailable: 'Kunomax Cloud 暫時無法使用。請稍後再試。',
     unknown: '發生了問題。請重試。',
-    unknown_account: '這台機器屬於 Kunomax 已不再登入的 Nous 帳戶。請重新整理清單。'
+    unknown_account: '這台機器屬於 Kunomax 已不再登入的 Kunomax 帳戶。請重新整理清單。'
   }
 }
 
 const ru: CloudMachinesCopy = {
   title: 'Kunomax Cloud',
-  desc: 'Машины, которые ваш аккаунт Nous запускает в Kunomax Cloud. Каждая сохраняется здесь вместе со своими агентами, как только будет готова.',
+  desc: 'Машины, которые ваш аккаунт Kunomax запускает в Kunomax Cloud. Каждая сохраняется здесь вместе со своими агентами, как только будет готова.',
   editorSignedIn:
     'Ваши машины Kunomax Cloud сохраняются автоматически и показаны в разделе Kunomax Cloud на этой странице.',
-  accountProvider: 'Собственный вход Nous этого Kunomax',
+  accountProvider: 'Собственный вход Kunomax этого Kunomax',
   accountMenu: team => `Параметры аккаунта: ${team}`,
   refresh: 'Обновить',
   refreshFailed: 'Не удалось обновить машины Kunomax Cloud',
@@ -764,18 +764,18 @@ const ru: CloudMachinesCopy = {
   disconnectConfirmTitle: 'Отключить машину',
   disconnectConfirmDesc: (label, active) =>
     active
-      ? `«${label}» будет отключена от приложения, а это окно переключится обратно на Это устройство. Kunomax не добавит её снова автоматически, и вы сможете подключить её обратно в любой момент. Ваш аккаунт Nous останется в системе.`
-      : `«${label}» будет отключена от приложения. Kunomax не добавит её снова автоматически, и вы сможете подключить её обратно в любой момент. Ваш аккаунт Nous останется в системе.`,
+      ? `«${label}» будет отключена от приложения, а это окно переключится обратно на Это устройство. Kunomax не добавит её снова автоматически, и вы сможете подключить её обратно в любой момент. Ваш аккаунт Kunomax останется в системе.`
+      : `«${label}» будет отключена от приложения. Kunomax не добавит её снова автоматически, и вы сможете подключить её обратно в любой момент. Ваш аккаунт Kunomax останется в системе.`,
   disconnectHandSavedDesc: (label, active) =>
     active
-      ? `«${label}» будет удалена из приложения, а это окно переключится обратно на Это устройство. Ваш аккаунт Nous останется в системе.`
-      : `«${label}» будет удалена из приложения. Ваш аккаунт Nous останется в системе.`,
+      ? `«${label}» будет удалена из приложения, а это окно переключится обратно на Это устройство. Ваш аккаунт Kunomax останется в системе.`
+      : `«${label}» будет удалена из приложения. Ваш аккаунт Kunomax останется в системе.`,
   reconnect: 'Подключить снова',
   reconnectFailed: 'Не удалось подключить машину снова',
   signInAgain: 'Войти снова',
   scopeRequiredHint:
-    'Этот вход сделан до появления доступа к Kunomax Cloud. Войдите в Nous снова (настройки провайдеров или `kunomax auth add nous`), чтобы открывать машины с этого аккаунта.',
-  signInNous: 'Войти в Nous',
+    'Этот вход сделан до появления доступа к Kunomax Cloud. Войдите в Kunomax снова (настройки провайдеров или `kunomax auth add nous`), чтобы открывать машины с этого аккаунта.',
+  signInNous: 'Войти в Kunomax',
   waking: label => `Пробуждаем ${label}… это может занять до минуты.`,
   rowTeam: team => `Kunomax Cloud · ${team}`,
   removeAutoDesc: (label, team) =>
@@ -790,11 +790,11 @@ const ru: CloudMachinesCopy = {
     thisDevice: 'Это устройство',
     thisDeviceDesc: 'Машина, которой вы пользуетесь сейчас. Она не сохраняется как подключение.',
     signInDesc:
-      'Войдите в Nous в Kunomax (настройки провайдеров или `kunomax auth add nous`), и здесь появятся все машины этого аккаунта.'
+      'Войдите в Kunomax в Kunomax (настройки провайдеров или `kunomax auth add nous`), и здесь появятся все машины этого аккаунта.'
   },
   errors: {
     account_deletion_pending:
-      'Ваш аккаунт Nous запланирован к удалению. Восстановите его в Nous Portal, чтобы запускать машины.',
+      'Ваш аккаунт Kunomax запланирован к удалению. Восстановите его в Kunomax Portal, чтобы запускать машины.',
     agent_manage_forbidden:
       'Вы видите эту машину, но не можете её запустить. Обратитесь к её владельцу или администратору команды.',
     agent_not_found: 'Этой машины больше нет в команде. Обновите список.',
@@ -803,36 +803,36 @@ const ru: CloudMachinesCopy = {
       'Ваш аккаунт не может управлять машинами Kunomax Cloud в этой команде. Попросите доступ у администратора команды.',
     insufficient_balance: min =>
       min === null
-        ? 'Недостаточно средств для запуска машины. Пополните баланс в Nous Portal и попробуйте снова.'
-        : `Для запуска машины нужен баланс не меньше ${usd('ru', min)}. Пополните баланс в Nous Portal и попробуйте снова.`,
+        ? 'Недостаточно средств для запуска машины. Пополните баланс в Kunomax Portal и попробуйте снова.'
+        : `Для запуска машины нужен баланс не меньше ${usd('ru', min)}. Пополните баланс в Kunomax Portal и попробуйте снова.`,
     insufficient_scope:
-      'Этот вход не позволяет запускать машины. Войдите в Nous заново (настройки «Провайдеры» или `kunomax auth add nous`) и попробуйте снова.',
+      'Этот вход не позволяет запускать машины. Войдите в Kunomax заново (настройки «Провайдеры» или `kunomax auth add nous`) и попробуйте снова.',
     internal_error: 'В Kunomax Cloud произошла ошибка. Попробуйте снова.',
     invalid_agent_id: 'Kunomax Cloud не знает эту машину. Обновите список.',
     migration_in_progress: 'Машина переносится. Попробуйте снова через несколько минут.',
     not_connectable: 'Эта машина ещё не готова к подключению. Обновите список, когда она завершит запуск.',
     not_startable: 'Машину нельзя запустить в её текущем состоянии. Обновите список, чтобы увидеть её состояние.',
-    org_access_denied: 'У вас больше нет доступа к этой команде. Войдите в Nous заново с аккаунтом из неё.',
+    org_access_denied: 'У вас больше нет доступа к этой команде. Войдите в Kunomax заново с аккаунтом из неё.',
     org_not_found: 'Этой команды больше нет в Kunomax Cloud.',
-    org_selection_required: 'Этот вход не привязан к одной команде. Войдите в Nous заново и выберите команду.',
+    org_selection_required: 'Этот вход не привязан к одной команде. Войдите в Kunomax заново и выберите команду.',
     owner_left_team:
       'Владелец машины покинул команду, поэтому её нельзя запустить. Обратитесь к администратору команды.',
-    portal_error: 'Nous Portal выдал ошибку при запуске машины. Попробуйте снова.',
+    portal_error: 'Kunomax Portal выдал ошибку при запуске машины. Попробуйте снова.',
     portal_signin_required:
-      'Срок входа в Nous истёк. Войдите заново (настройки «Провайдеры» или `kunomax auth add nous`).',
-    portal_unreachable: 'Не удалось связаться с Nous Portal. Проверьте подключение и попробуйте снова.',
+      'Срок входа в Kunomax истёк. Войдите заново (настройки «Провайдеры» или `kunomax auth add nous`).',
+    portal_unreachable: 'Не удалось связаться с Kunomax Portal. Проверьте подключение и попробуйте снова.',
     rate_limited: 'Слишком много запросов к Kunomax Cloud. Подождите немного и попробуйте снова.',
     temporarily_unavailable: 'Kunomax Cloud временно недоступен. Попробуйте через минуту.',
     unknown: 'Что-то пошло не так. Попробуйте снова.',
-    unknown_account: 'Машина принадлежит аккаунту Nous, в котором Kunomax больше не авторизован. Обновите список.'
+    unknown_account: 'Машина принадлежит аккаунту Kunomax, в котором Kunomax больше не авторизован. Обновите список.'
   }
 }
 
 const ar: CloudMachinesCopy = {
   title: 'Kunomax Cloud',
-  desc: 'الأجهزة التي يشغّلها حساب Nous الخاص بك على Kunomax Cloud. يُحفظ كل جهاز هنا مع وكلائه بمجرد أن يصبح جاهزًا.',
+  desc: 'الأجهزة التي يشغّلها حساب Kunomax الخاص بك على Kunomax Cloud. يُحفظ كل جهاز هنا مع وكلائه بمجرد أن يصبح جاهزًا.',
   editorSignedIn: 'تُحفظ أجهزة Kunomax Cloud تلقائيًا وتظهر تحت Kunomax Cloud في هذه الصفحة.',
-  accountProvider: 'تسجيل دخول Nous الخاص بـ Kunomax هذا',
+  accountProvider: 'تسجيل دخول Kunomax الخاص بـ Kunomax هذا',
   accountMenu: team => `خيارات الحساب: ${team}`,
   refresh: 'تحديث',
   refreshFailed: 'تعذّر تحديث أجهزة Kunomax Cloud',
@@ -856,18 +856,18 @@ const ar: CloudMachinesCopy = {
   disconnectConfirmTitle: 'قطع الاتصال بالجهاز',
   disconnectConfirmDesc: (label, active) =>
     active
-      ? `سيُقطع اتصال «${label}» بهذا التطبيق وستعود هذه النافذة إلى هذا الجهاز. لن يعيد Kunomax إضافته تلقائيًا، ويمكنك إعادة الاتصال به هنا في أي وقت. سيبقى حساب Nous الخاص بك مسجّل الدخول.`
-      : `سيُقطع اتصال «${label}» بهذا التطبيق. لن يعيد Kunomax إضافته تلقائيًا، ويمكنك إعادة الاتصال به هنا في أي وقت. سيبقى حساب Nous الخاص بك مسجّل الدخول.`,
+      ? `سيُقطع اتصال «${label}» بهذا التطبيق وستعود هذه النافذة إلى هذا الجهاز. لن يعيد Kunomax إضافته تلقائيًا، ويمكنك إعادة الاتصال به هنا في أي وقت. سيبقى حساب Kunomax الخاص بك مسجّل الدخول.`
+      : `سيُقطع اتصال «${label}» بهذا التطبيق. لن يعيد Kunomax إضافته تلقائيًا، ويمكنك إعادة الاتصال به هنا في أي وقت. سيبقى حساب Kunomax الخاص بك مسجّل الدخول.`,
   disconnectHandSavedDesc: (label, active) =>
     active
-      ? `سيُزال «${label}» من هذا التطبيق وستعود هذه النافذة إلى هذا الجهاز. سيبقى حساب Nous الخاص بك مسجّل الدخول.`
-      : `سيُزال «${label}» من هذا التطبيق. سيبقى حساب Nous الخاص بك مسجّل الدخول.`,
+      ? `سيُزال «${label}» من هذا التطبيق وستعود هذه النافذة إلى هذا الجهاز. سيبقى حساب Kunomax الخاص بك مسجّل الدخول.`
+      : `سيُزال «${label}» من هذا التطبيق. سيبقى حساب Kunomax الخاص بك مسجّل الدخول.`,
   reconnect: 'إعادة الاتصال',
   reconnectFailed: 'تعذّرت إعادة الاتصال بالجهاز',
   signInAgain: 'تسجيل الدخول مجددًا',
   scopeRequiredHint:
-    'تسجيل الدخول هذا أقدم من صلاحية الوصول إلى Kunomax Cloud. سجّل الدخول إلى Nous مجددًا (من إعدادات المزوّدين، أو `kunomax auth add nous`) لفتح الأجهزة من هذا الحساب.',
-  signInNous: 'تسجيل الدخول إلى Nous',
+    'تسجيل الدخول هذا أقدم من صلاحية الوصول إلى Kunomax Cloud. سجّل الدخول إلى Kunomax مجددًا (من إعدادات المزوّدين، أو `kunomax auth add nous`) لفتح الأجهزة من هذا الحساب.',
+  signInNous: 'تسجيل الدخول إلى Kunomax',
   waking: label => `جارٍ إيقاظ ${label}… قد يستغرق ذلك حتى دقيقة.`,
   rowTeam: team => `Kunomax Cloud · ${team}`,
   removeAutoDesc: (label, team) =>
@@ -882,37 +882,37 @@ const ar: CloudMachinesCopy = {
     thisDevice: 'هذا الجهاز',
     thisDeviceDesc: 'الجهاز الذي تستخدمه الآن. لا يُحفظ كاتصال.',
     signInDesc:
-      'سجّل دخول Kunomax إلى Nous (من إعدادات المزوّدين، أو `kunomax auth add nous`) وستظهر هنا كل أجهزة ذلك الحساب.'
+      'سجّل دخول Kunomax إلى Kunomax (من إعدادات المزوّدين، أو `kunomax auth add nous`) وستظهر هنا كل أجهزة ذلك الحساب.'
   },
   errors: {
-    account_deletion_pending: 'حساب Nous الخاص بك مجدول للحذف. استعده من Nous Portal لتشغيل الأجهزة.',
+    account_deletion_pending: 'حساب Kunomax الخاص بك مجدول للحذف. استعده من Kunomax Portal لتشغيل الأجهزة.',
     agent_manage_forbidden: 'يمكنك رؤية هذا الجهاز لكن لا يمكنك تشغيله. اطلب ذلك من مالكه أو من مسؤول الفريق.',
     agent_not_found: 'لم يعد هذا الجهاز ضمن هذا الفريق. حدّث القائمة.',
     busy: 'هذا الجهاز مشغول بتغيير آخر. حاول مجددًا بعد بضع ثوانٍ.',
     forbidden: 'لا يمكن لحسابك إدارة أجهزة Kunomax Cloud في هذا الفريق. اطلب الوصول من مسؤول الفريق.',
     insufficient_balance: min =>
       min === null
-        ? 'رصيدك غير كافٍ لتشغيل جهاز. أضف رصيدًا من Nous Portal ثم حاول مجددًا.'
-        : `يتطلب تشغيل جهاز رصيدًا لا يقل عن ${usd('ar', min)}. أضف رصيدًا من Nous Portal ثم حاول مجددًا.`,
+        ? 'رصيدك غير كافٍ لتشغيل جهاز. أضف رصيدًا من Kunomax Portal ثم حاول مجددًا.'
+        : `يتطلب تشغيل جهاز رصيدًا لا يقل عن ${usd('ar', min)}. أضف رصيدًا من Kunomax Portal ثم حاول مجددًا.`,
     insufficient_scope:
-      'لا يمكن لتسجيل الدخول هذا تشغيل الأجهزة. سجّل الدخول إلى Nous مجددًا (إعدادات المزوّدين، أو `kunomax auth add nous`) ثم حاول مجددًا.',
+      'لا يمكن لتسجيل الدخول هذا تشغيل الأجهزة. سجّل الدخول إلى Kunomax مجددًا (إعدادات المزوّدين، أو `kunomax auth add nous`) ثم حاول مجددًا.',
     internal_error: 'حدث خطأ في Kunomax Cloud. حاول مجددًا.',
     invalid_agent_id: 'لا يعرف Kunomax Cloud هذا الجهاز. حدّث القائمة.',
     migration_in_progress: 'يجري نقل هذا الجهاز. حاول مجددًا بعد بضع دقائق.',
     not_connectable: 'هذا الجهاز ليس جاهزًا للاتصال بعد. حدّث القائمة بعد انتهاء تشغيله.',
     not_startable: 'لا يمكن تشغيل هذا الجهاز في حالته الحالية. حدّث القائمة لمعرفة حالته.',
-    org_access_denied: 'لم يعد لديك وصول إلى هذا الفريق. سجّل الدخول إلى Nous مجددًا بحساب ينتمي إليه.',
+    org_access_denied: 'لم يعد لديك وصول إلى هذا الفريق. سجّل الدخول إلى Kunomax مجددًا بحساب ينتمي إليه.',
     org_not_found: 'لم يعد هذا الفريق موجودًا في Kunomax Cloud.',
-    org_selection_required: 'تسجيل الدخول هذا غير مرتبط بفريق واحد. سجّل الدخول إلى Nous مجددًا واختر فريقًا.',
+    org_selection_required: 'تسجيل الدخول هذا غير مرتبط بفريق واحد. سجّل الدخول إلى Kunomax مجددًا واختر فريقًا.',
     owner_left_team: 'غادر مالك هذا الجهاز الفريق، لذا لا يمكن تشغيله. اسأل مسؤول الفريق.',
-    portal_error: 'حدث خطأ في Nous Portal أثناء تشغيل هذا الجهاز. حاول مجددًا.',
+    portal_error: 'حدث خطأ في Kunomax Portal أثناء تشغيل هذا الجهاز. حاول مجددًا.',
     portal_signin_required:
-      'انتهت صلاحية تسجيل دخولك إلى Nous. سجّل الدخول مجددًا (إعدادات المزوّدين، أو `kunomax auth add nous`).',
-    portal_unreachable: 'تعذّر الوصول إلى Nous Portal. تحقق من اتصالك ثم حاول مجددًا.',
+      'انتهت صلاحية تسجيل دخولك إلى Kunomax. سجّل الدخول مجددًا (إعدادات المزوّدين، أو `kunomax auth add nous`).',
+    portal_unreachable: 'تعذّر الوصول إلى Kunomax Portal. تحقق من اتصالك ثم حاول مجددًا.',
     rate_limited: 'طلبات كثيرة جدًا إلى Kunomax Cloud. انتظر قليلًا ثم حاول مجددًا.',
     temporarily_unavailable: 'Kunomax Cloud غير متاح مؤقتًا. حاول بعد قليل.',
     unknown: 'حدث خطأ ما. حاول مجددًا.',
-    unknown_account: 'ينتمي هذا الجهاز إلى حساب Nous لم يعد Kunomax مسجّل الدخول إليه. حدّث القائمة.'
+    unknown_account: 'ينتمي هذا الجهاز إلى حساب Kunomax لم يعد Kunomax مسجّل الدخول إليه. حدّث القائمة.'
   }
 }
 

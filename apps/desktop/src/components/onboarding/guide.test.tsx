@@ -28,7 +28,7 @@ const transport = vi.hoisted(() => ({ request: vi.fn(), ready: false }))
 
 vi.mock('@/kunomax', async importOriginal => ({
   ...(await importOriginal<typeof KunomaxApi>()),
-  listOAuthProviders: vi.fn(async () => ({ providers: [makeOAuthProvider('nous', 'Nous Portal')] })),
+  listOAuthProviders: vi.fn(async () => ({ providers: [makeOAuthProvider('nous', 'Kunomax Portal')] })),
   getGlobalModelOptions: vi.fn(async () => ({ providers: [] }))
 }))
 vi.mock('@/store/onboarding-scope', async importOriginal => ({
@@ -69,7 +69,7 @@ beforeEach(() => {
     configured: false,
     flow: { status: 'idle' },
     mode: 'oauth',
-    providers: [makeOAuthProvider('nous', 'Nous Portal')],
+    providers: [makeOAuthProvider('nous', 'Kunomax Portal')],
     reason: null,
     requested: false,
     firstRunSkipped: false,
@@ -147,7 +147,7 @@ it('puts Use free model last, after Check readiness and Connect a provider (HADE
           available: true,
           enabled: true,
           has_guest: false,
-          label: 'Nous · free tier',
+          label: 'Kunomax · free tier',
           model: 'free',
           notice_pending: false
         }

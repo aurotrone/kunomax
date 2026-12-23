@@ -601,7 +601,7 @@ const NOUS_FALLBACK: OAuthProvider = {
   docs_url: 'https://portal.nousresearch.com',
   flow: 'device_code',
   id: FEATURED_ID,
-  name: 'Nous Portal',
+  name: 'Kunomax Portal',
   status: { logged_in: false }
 }
 
